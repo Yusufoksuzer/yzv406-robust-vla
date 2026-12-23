@@ -102,8 +102,8 @@ def verify_staged_pairs(staging, plan, records):
         if rec["role"] == "clean":
             continue
         parent = parents[rec["source_id"]]
-        if rec["role"] == "blur" and rec["success"] != parent["success"]:
-            raise ValueError(f"Blur success differs from clean parent: {rec['id']}")
+        if rec["success"] != parent["success"]:
+            raise ValueError(f"Derived episode success differs from clean parent: {rec['id']}")
         if not rec["success"]:
             continue
         if not parent["success"]:
@@ -134,6 +134,8 @@ def verify_staged_pairs(staging, plan, records):
                 totals["max_camera_state_difference"], float(state_diff))
             totals["max_camera_wrist_pixel_difference"] = max(
                 totals["max_camera_wrist_pixel_difference"], int(wrist_diff))
+            if state_diff != 0 or wrist_diff != 0:
+                raise ValueError(f"Shared replay camera labels or wrist changed: {rec['id']}")
             totals["paired_camera"] += 1
     return totals
 

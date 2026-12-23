@@ -6,6 +6,8 @@ from pathlib import Path
 
 import numpy as np
 
+from .perturbations import calibrated_pose
+
 ROLES = ("clean", "cam", "blur")
 SPLITS = ("train", "val")
 
@@ -56,17 +58,26 @@ def validate_config(cfg):
     for section, key, minimum, maximum in (
         ("camera", "distance_scale", 1.01, 2),
         ("camera", "orbit_degrees", 15, 75),
-        ("camera", "orientation_degrees", 2, 10),
         ("blur", "sigma", 1, 10),
     ):
         lo, hi = cfg[section][key]
         if not minimum <= lo < hi <= maximum:
             raise ValueError(f"Invalid LIBERO-Plus range: {section}.{key}")
-    if cfg["camera"]["reference_distance"] <= 0:
-        raise ValueError("Invalid reference distance")
+    camera = cfg["camera"]
+    if camera["pivot"] != "table_plane" or camera["reference_distance"] <= 0:
+        raise ValueError("Invalid pivot or legacy diagnostic reference distance")
+    axes = camera["orientation_degrees_by_axis"]
+    if set(axes) != {"yaw", "pitch", "roll"}:
+        raise ValueError("Expected yaw, pitch and roll ranges")
+    for axis, (lo, hi) in axes.items():
+        if not 2 <= lo < hi <= 10:
+            raise ValueError(f"Invalid orientation range: {axis}")
+    lo, hi = camera["physical_elevation_degrees"]
+    if not 0 < lo < hi < 90 or not 0 < camera["min_table_clearance_m"]:
+        raise ValueError("Invalid physical camera bounds")
     if not cfg["blur"]["views"] or not set(cfg["blur"]["views"]) <= {"image", "wrist_image"}:
         raise ValueError("Invalid blur views")
-    if type(cfg["settle_steps"]) is not int or cfg["settle_steps"] < 0 or cfg["noop_threshold"] <= 0:
+    if type(cfg["settle_steps"]) is not int or cfg["settle_steps"] < 1 or cfg["noop_threshold"] <= 0:
         raise ValueError("Invalid replay settings")
     if not isinstance(cfg["excluded_test_configs"], list):
         raise ValueError("excluded_test_configs must be a list")
@@ -90,7 +101,7 @@ def perturbation_id(p):
     return fingerprint(p)
 
 
-def sample_perturbation(cfg, role, rng):
+def sample_perturbation(cfg, role, rng, geometry=None):
     def draw(bounds):
         return round(float(rng.uniform(*bounds)), 6)
 
@@ -98,15 +109,24 @@ def sample_perturbation(cfg, role, rng):
         return draw(bounds) * int(rng.choice([-1, 1]))
 
     if role == "cam":
+        if geometry is None:
+            raise ValueError("Camera sampling requires task geometry")
         kind = str(rng.choice(["distance", "orbit", "orientation"]))
         c = cfg["camera"]
-        if kind == "distance":
-            return {"kind": kind, "scale": draw(c["distance_scale"])}
+        axis = None
         if kind == "orbit":
-            return {"kind": kind, "axis": str(rng.choice(["azimuth", "elevation"])),
-                    "degrees": signed(c["orbit_degrees"])}
-        return {"kind": kind, "axis": str(rng.choice(["yaw", "pitch", "roll"])),
-                "degrees": signed(c["orientation_degrees"])}
+            axis = str(rng.choice(["azimuth", "elevation"]))
+        elif kind == "orientation":
+            axis = str(rng.choice(["yaw", "pitch", "roll"]))
+        for _ in range(512):
+            if kind == "distance":
+                spec = {"kind": kind, "scale": draw(c["distance_scale"])}
+            else:
+                bounds = c["orbit_degrees"] if kind == "orbit" else c["orientation_degrees_by_axis"][axis]
+                spec = {"kind": kind, "axis": axis, "degrees": signed(bounds)}
+            if calibrated_pose(geometry, spec, c)[2]["geometry_valid"]:
+                return spec
+        raise ValueError(f"No physically valid {kind}/{axis} sample for task geometry")
     if role == "blur":
         return {"kind": "gaussian", "sigma": draw(cfg["blur"]["sigma"]),
                 "views": sorted(cfg["blur"]["views"])}
@@ -139,7 +159,7 @@ def build_plan(cfg, tasks, pilot=False, limit=None):
                                 entropy = [namespace, SPLITS.index(split), task_id,
                                            demo_index, role_i, variant, attempt]
                                 rng = np.random.default_rng(np.random.SeedSequence(entropy))
-                                p = sample_perturbation(cfg, role, rng)
+                                p = sample_perturbation(cfg, role, rng, task.get("camera_geometry"))
                                 pid = perturbation_id(p)
                                 if pid not in seen:
                                     seen.add(pid)

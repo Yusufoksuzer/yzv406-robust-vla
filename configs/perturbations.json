@@ -5,17 +5,56 @@
   "validation_demos_per_task": 5,
   "train_variants": 2,
   "val_variants": 2,
-  "seeds": {"train": 406101, "val": 406202, "pilot": 406303, "test": 406404},
+  "seeds": {
+    "train": 406101,
+    "val": 406202,
+    "pilot": 406303,
+    "test": 406404
+  },
   "render_size": 256,
   "settle_steps": 10,
   "skip_noops": true,
   "noop_threshold": 0.0001,
   "camera": {
-    "distance_scale": [1.01, 2.0],
-    "orbit_degrees": [15.0, 75.0],
-    "orientation_degrees": [2.0, 10.0],
-    "reference_distance": 0.8
+    "distance_scale": [
+      1.01,
+      2.0
+    ],
+    "orbit_degrees": [
+      15.0,
+      75.0
+    ],
+    "reference_distance": 0.8,
+    "pivot": "table_plane",
+    "orientation_degrees_by_axis": {
+      "yaw": [
+        2.0,
+        5.0
+      ],
+      "pitch": [
+        2.0,
+        5.0
+      ],
+      "roll": [
+        2.0,
+        10.0
+      ]
+    },
+    "physical_elevation_degrees": [
+      20.0,
+      75.0
+    ],
+    "min_table_clearance_m": 0.05
   },
-  "blur": {"sigma": [1.0, 10.0], "views": ["image", "wrist_image"]},
+  "blur": {
+    "sigma": [
+      1.0,
+      10.0
+    ],
+    "views": [
+      "image",
+      "wrist_image"
+    ]
+  },
   "excluded_test_configs": []
 }
