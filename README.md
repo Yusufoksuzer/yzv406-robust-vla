@@ -66,11 +66,15 @@ python -c "from huggingface_hub import snapshot_download; snapshot_download('VLA
 python -c "from robust_vla.checkpoints import base_identity; import json; expected=json.load(open('configs/base_checkpoint.json'))['base_id']; actual=base_identity('../checkpoints/base'); print(actual); assert actual==expected, 'Base mismatch'"
 ```
 
+## Dataset generation
+
+The [dataset generation documentation](docs/DATA_GENERATION.md) describes the calibrated camera and Gaussian blur replay pipeline, original-demo split, RLDS export and resume behavior. Use [the full-generation Colab notebook](notebooks/dataset_generation_full.ipynb) with a verified NVIDIA EGL T4 and the completed GPU pilot. Full generation is provisional until exact official LIBERO-Plus test-configuration separation has been audited. The dataset and published manifests will be shared separately, not committed to Git.
+
 ## Inputs from the replay pipeline
 
 The replay owner delivers two datasets in the upstream RLDS/TFDS LIBERO format, each with train and val splits. The default illustrative names are libero_spatial_cam and libero_spatial_blur. The schema must match the original LIBERO image, wrist_image, state, action and language fields. Keep base-frame action labels; training and validation use the original base policy's action/proprio normalization. Do not normalize the raw replayed action labels a second time.
 
-Copy configs/datasets.example.json to configs/datasets.json. Replace every null with actual split transition and trajectory counts. Use the same finished manifest for both experts and the joint model. Each split must come from the planned original-demo split (last five demos per task held out); do not mix pilot, validation and test seeds/configurations. Combined images are never input to training or selection. These scripts do not generate or validate the simulator replay itself.
+Copy configs/datasets.example.json to configs/datasets.json. Replace every null with actual split transition and trajectory counts. Use the same finished manifest for both experts and the joint model. Each split must come from the planned original-demo split (last five demos per task held out); do not mix pilot, validation and test seeds/configurations. Combined images are never input to training or selection. The separate data-generation package handles replay and dataset validation.
 
 ## 1. Pilot and camera adaptation gate
 
@@ -181,7 +185,7 @@ External rollout harness contract (configs/rollouts.example.csv):
 | initial_state_id | shared initial simulator state identifier |
 | success | 0 or 1 |
 
-Use the same matched initial states and config pairings; run ten trials/task/condition for the main 8 models. Extend the preselected best masked merge and B3 on cam+blur to twenty trials/task, keeping the original ten. Share E1 single-condition outcomes rather than repeating them. The evaluator owner creates the combined condition by applying the same individual camera and blur settings simultaneously; keep validation and test configurations disjoint. The package does not contain a simulator or create perturbation settings itself.
+Use the same matched initial states and config pairings; run ten trials/task/condition for the main 8 models. Extend the preselected best masked merge and B3 on cam+blur to twenty trials/task, keeping the original ten. Share E1 single-condition outcomes rather than repeating them. The evaluator owner creates the combined condition by applying the same individual camera and blur settings simultaneously; keep validation and test configurations disjoint. The evaluation harness is separate from the dataset-generation package; evaluation settings must be agreed and audited independently.
 
 ```bash
 python -m robust_vla evaluate --rollouts ../runs/test_rollouts.csv --baseline B3 --best BEST_MASKED_ID --output ../runs/E2.json
