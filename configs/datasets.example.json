@@ -1,0 +1,16 @@
+{
+  "cam": {
+    "name": "libero_spatial_cam",
+    "train_transitions": null,
+    "train_trajectories": null,
+    "val_transitions": null,
+    "val_trajectories": null
+  },
+  "blur": {
+    "name": "libero_spatial_blur",
+    "train_transitions": null,
+    "train_trajectories": null,
+    "val_transitions": null,
+    "val_trajectories": null
+  }
+}

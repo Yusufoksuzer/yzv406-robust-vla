@@ -1,0 +1,157 @@
+{
+  "run_id": "20261223T170148_600072Z",
+  "model_id": "VLA-Adapter/LIBERO-Spatial",
+  "model_revision": "a04fd50220eb09385b0a3bee3cc21d450fdb572c",
+  "upstream_revision": "23fa0c9c159e2aa04341cdd3e924f44061311060",
+  "synthetic_adapters_only": true,
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "stages": {
+    "project_setup": {
+      "status": "PASS",
+      "seconds": 9.92,
+      "zip_sha256": "6800efb58556596cf9f9435f62b217fa311ceceddc782d1fe60b32059e028000",
+      "numpy": "2.4.6",
+      "scipy": "1.16.3",
+      "torch": "2.14.1+cu130",
+      "safetensors": "0.8.0",
+      "huggingface_hub": "1.33.0",
+      "local_free_gb": 252.94,
+      "cuda_available": true,
+      "gpu": "NVIDIA L4"
+    },
+    "starter_unit_tests": {
+      "status": "PASS",
+      "seconds": 1.01,
+      "tests_passed": 13
+    },
+    "download_and_verify_snapshot": {
+      "status": "PASS",
+      "seconds": 76.26,
+      "model_revision": "a04fd50220eb09385b0a3bee3cc21d450fdb572c",
+      "base_id": "3194b2813c3f31d144289ec4f07759b0fc522d539f7afc0ba77eaac6a37b7580",
+      "files": 18,
+      "size_gb": 2.723,
+      "reused_files": 18,
+      "file_sha256": {
+        "README.md": "0823757a4358a16f5caf235a55e8796a2cf8712c38be9de1215c3cd931026e48",
+        "action_head--checkpoint.pt": "587679b0388d6e559344ca67ce8d10fe167fccbfeb1945c8d3d01deda2107f6b",
+        "added_tokens.json": "58b54bbe36fc752f79a24a271ef66a0a0830054b4dfad94bde757d851968060b",
+        "config.json": "05978420d096033d0fe7b4905f0178edfcc964f58c67f8776293b81e93d9a7b6",
+        "configuration_prismatic.py": "87092aca7c0b91674bd837def049d9bf833beb1a99baf71a56a6c00628424dc4",
+        "dataset_statistics.json": "3f8b7854c8634ea6ccfd6ef6b8f983e3b30b067c2cdaf690b152c0899d5d9282",
+        "generation_config.json": "3758688f4151e51e3caeac30b12fa1cd0165595417dae110d20788133ea7b2a5",
+        "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+        "model.safetensors": "ff4549dd63f819f7da0ca174f60310f229f214b92c702407e983b3120ece2dea",
+        "modeling_prismatic.py": "8b1ed558ff19ffd7b9e1b36bccad1222b44b4288fe5964965e46c01202a2c0a2",
+        "preprocessor_config.json": "bd024783fb785cbdfe35b710b621c5e8678d4c157a9ba625675e67d40d1757da",
+        "processing_prismatic.py": "06563586bbc73d36501a14a231a3174904ede830d33174d0c625ece8e931ef1e",
+        "processor_config.json": "167e026d8121f6cb0bf5c18310b97ba8139152f970822bb3824213bd37dc7a76",
+        "proprio_projector--checkpoint.pt": "8481fa9895e1500037c7f059f8722f915055a9db1105a474edcdac18a2333364",
+        "special_tokens_map.json": "6676f091c8bc4d1b50146427cfde92073402866b87b6e39223227931b70083e9",
+        "tokenizer.json": "a8506e7111b80c6d8635951a02eab0f4e1a8e4e5772da83846579e97b16f61bf",
+        "tokenizer_config.json": "17095d1043538febf025746cc081d4d00fd269cc25f285491cf676214d565e31",
+        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      }
+    },
+    "real_checkpoint_schema": {
+      "status": "PASS",
+      "seconds": 0.43,
+      "llm": "qwen25-0_5b-extra",
+      "hidden_size": 896,
+      "llm_layers": 24,
+      "action_query_shape": [
+        64,
+        896
+      ],
+      "qwen_lora_targets": 168,
+      "all_tensors": 982,
+      "normalization_key": "libero_spatial_no_noops",
+      "auxiliary_components_verified": true
+    },
+    "synthetic_lora_and_extraction": {
+      "status": "PASS",
+      "seconds": 23.94,
+      "adapters": 2,
+      "adapted_real_matrices": 3,
+      "lora_rank": 4,
+      "dense_parameters_per_vector": 2408448,
+      "wrong_base_rejected": true
+    },
+    "merge_rules_on_checkpoint_shapes": {
+      "status": "PASS",
+      "seconds": 1.55,
+      "merge_methods": [
+        "B4",
+        "TA",
+        "TIES",
+        "MaskedTA",
+        "MaskedTIES",
+        "RandomMask"
+      ],
+      "pilot_candidates": 28,
+      "full_candidates": 126,
+      "random_mask_density_matched": true,
+      "in_memory_application_verified": true
+    },
+    "dense_export_and_frozen_weights": {
+      "status": "PASS",
+      "seconds": 23.34,
+      "total_tensors_verified": 982,
+      "frozen_tensors_unchanged": 979,
+      "changed_target_weights": [
+        "language_model.model.layers.0.self_attn.q_proj.weight",
+        "language_model.model.layers.12.self_attn.q_proj.weight",
+        "language_model.model.layers.23.self_attn.q_proj.weight"
+      ],
+      "metadata_files_identical": [
+        "dataset_statistics.json",
+        "preprocessor_config.json",
+        "configuration_prismatic.py",
+        "tokenizer.json",
+        "generation_config.json",
+        "config.json",
+        "modeling_prismatic.py",
+        "tokenizer_config.json",
+        "README.md",
+        "processor_config.json",
+        "action_head--checkpoint.pt",
+        "processing_prismatic.py",
+        "proprio_projector--checkpoint.pt",
+        "added_tokens.json",
+        "merges.txt",
+        "special_tokens_map.json",
+        "vocab.json"
+      ],
+      "base_unchanged": true,
+      "exported_to_drive": false
+    },
+    "gpu_environment": {
+      "status": "PASS",
+      "seconds": 223.39,
+      "upstream_git_sha": "23fa0c9c159e2aa04341cdd3e924f44061311060",
+      "gpu": "NVIDIA L4",
+      "tensorflow_metadata": "1.17.3",
+      "protobuf": "4.25.9",
+      "dependency_preflight": "PASS"
+    },
+    "full_model_gpu_smoke": {
+      "status": "PASS",
+      "seconds": 88.92,
+      "synthetic_l1": 0.33984375,
+      "real_qwen_linear_targets": 168,
+      "trainable_lora_tensors": 336,
+      "frozen_gradients_absent": true,
+      "actual_peft_serialization_verified": true,
+      "merged_model_reloaded": true,
+      "action_shape": [
+        8,
+        7
+      ],
+      "finite_actions": true
+    }
+  },
+  "cpu_checkpoint_pipeline": "PASS",
+  "full_model_runtime": "PASS",
+  "real_training_and_rollouts": "NOT_RUN"
+}

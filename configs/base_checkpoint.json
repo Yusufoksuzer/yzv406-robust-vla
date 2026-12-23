@@ -1,0 +1,40 @@
+{
+  "model_id": "VLA-Adapter/LIBERO-Spatial",
+  "revision": "a04fd50220eb09385b0a3bee3cc21d450fdb572c",
+  "base_id": "3194b2813c3f31d144289ec4f07759b0fc522d539f7afc0ba77eaac6a37b7580",
+  "upstream_repo": "https://github.com/OpenHelix-Team/VLA-Adapter.git",
+  "upstream_revision": "23fa0c9c159e2aa04341cdd3e924f44061311060",
+  "pro": false,
+  "normalization_key": "libero_spatial_no_noops",
+  "qwen_hidden_size": 896,
+  "qwen_layers": 24,
+  "qwen_lora_targets": 168,
+  "action_query_shape": [
+    64,
+    896
+  ],
+  "action_chunk_shape": [
+    8,
+    7
+  ],
+  "checkpoint_file_sha256": {
+    "README.md": "0823757a4358a16f5caf235a55e8796a2cf8712c38be9de1215c3cd931026e48",
+    "action_head--checkpoint.pt": "587679b0388d6e559344ca67ce8d10fe167fccbfeb1945c8d3d01deda2107f6b",
+    "added_tokens.json": "58b54bbe36fc752f79a24a271ef66a0a0830054b4dfad94bde757d851968060b",
+    "config.json": "05978420d096033d0fe7b4905f0178edfcc964f58c67f8776293b81e93d9a7b6",
+    "configuration_prismatic.py": "87092aca7c0b91674bd837def049d9bf833beb1a99baf71a56a6c00628424dc4",
+    "dataset_statistics.json": "3f8b7854c8634ea6ccfd6ef6b8f983e3b30b067c2cdaf690b152c0899d5d9282",
+    "generation_config.json": "3758688f4151e51e3caeac30b12fa1cd0165595417dae110d20788133ea7b2a5",
+    "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+    "model.safetensors": "ff4549dd63f819f7da0ca174f60310f229f214b92c702407e983b3120ece2dea",
+    "modeling_prismatic.py": "8b1ed558ff19ffd7b9e1b36bccad1222b44b4288fe5964965e46c01202a2c0a2",
+    "preprocessor_config.json": "bd024783fb785cbdfe35b710b621c5e8678d4c157a9ba625675e67d40d1757da",
+    "processing_prismatic.py": "06563586bbc73d36501a14a231a3174904ede830d33174d0c625ece8e931ef1e",
+    "processor_config.json": "167e026d8121f6cb0bf5c18310b97ba8139152f970822bb3824213bd37dc7a76",
+    "proprio_projector--checkpoint.pt": "8481fa9895e1500037c7f059f8722f915055a9db1105a474edcdac18a2333364",
+    "special_tokens_map.json": "6676f091c8bc4d1b50146427cfde92073402866b87b6e39223227931b70083e9",
+    "tokenizer.json": "a8506e7111b80c6d8635951a02eab0f4e1a8e4e5772da83846579e97b16f61bf",
+    "tokenizer_config.json": "17095d1043538febf025746cc081d4d00fd269cc25f285491cf676214d565e31",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  }
+}
