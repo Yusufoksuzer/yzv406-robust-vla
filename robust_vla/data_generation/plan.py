@@ -10,6 +10,7 @@ from .perturbations import calibrated_pose
 
 ROLES = ("clean", "cam", "blur")
 SPLITS = ("train", "val")
+LIBERO_PLUS_GROUPS = ("azimuth", "azimuth_elevation", "distance", "yaw_pitch")
 
 
 def canonical(value):
@@ -55,6 +56,8 @@ def validate_config(cfg):
         raise ValueError("Four disjoint seed namespaces required")
     if any(type(s) is not int or s < 0 for s in seeds.values()):
         raise ValueError("Seeds must be nonnegative integers")
+    if cfg["camera"].get("protocol") == "libero_plus":
+        return validate_libero_plus(cfg)
     for section, key, minimum, maximum in (
         ("camera", "distance_scale", 1.01, 2),
         ("camera", "orbit_degrees", 15, 75),
@@ -77,6 +80,10 @@ def validate_config(cfg):
         raise ValueError("Invalid physical camera bounds")
     if not cfg["blur"]["views"] or not set(cfg["blur"]["views"]) <= {"image", "wrist_image"}:
         raise ValueError("Invalid blur views")
+    return validate_common(cfg)
+
+
+def validate_common(cfg):
     if type(cfg["settle_steps"]) is not int or cfg["settle_steps"] < 1 or cfg["noop_threshold"] <= 0:
         raise ValueError("Invalid replay settings")
     if not isinstance(cfg["excluded_test_configs"], list):
@@ -84,6 +91,25 @@ def validate_config(cfg):
     for p in cfg["excluded_test_configs"]:
         perturbation_id(p)
     return cfg
+
+
+def validate_libero_plus(cfg):
+    camera, blur = cfg["camera"], cfg["blur"]
+    if set(camera["group_weights"]) != set(LIBERO_PLUS_GROUPS) or \
+            min(camera["group_weights"].values()) <= 0:
+        raise ValueError("Expected positive weights for the four LIBERO-Plus camera groups")
+    for section, key, minimum, maximum in (
+        ("camera", "azimuth_degrees", 1, 75), ("camera", "distance_scale", 1.15, 2),
+        ("camera", "yaw_pitch_degrees", 2, 10), ("blur", "sigma", 1, 10),
+    ):
+        lo, hi = cfg[section][key]
+        if not minimum <= lo < hi <= maximum:
+            raise ValueError(f"Invalid LIBERO-Plus range: {section}.{key}")
+    if camera["elevation_degrees"] != 15:
+        raise ValueError("LIBERO-Plus uses a fixed 15 degree elevation")
+    if blur.get("protocol") != "libero_plus" or blur["views"] != ["image"]:
+        raise ValueError("LIBERO-Plus blurs only the third-person view")
+    return validate_common(cfg)
 
 
 def split_demos(keys, expected, n_val):
@@ -111,6 +137,17 @@ def sample_perturbation(cfg, role, rng, geometry=None):
     if role == "cam":
         if geometry is None:
             raise ValueError("Camera sampling requires task geometry")
+        if cfg["camera"].get("protocol") == "libero_plus":
+            c = cfg["camera"]
+            weights = np.array([c["group_weights"][g] for g in LIBERO_PLUS_GROUPS], dtype=float)
+            group = LIBERO_PLUS_GROUPS[int(rng.choice(len(weights), p=weights / weights.sum()))]
+            if group == "distance":
+                return {"kind": "distance", "scale": draw(c["distance_scale"])}
+            if group == "yaw_pitch":
+                return {"kind": "orientation", "yaw": signed(c["yaw_pitch_degrees"]),
+                        "pitch": signed(c["yaw_pitch_degrees"])}
+            return {"kind": "orbit", "azimuth": signed(c["azimuth_degrees"]),
+                    "elevation": c["elevation_degrees"] if group == "azimuth_elevation" else 0}
         kind = str(rng.choice(["distance", "orbit", "orientation"]))
         c = cfg["camera"]
         axis = None
@@ -128,8 +165,11 @@ def sample_perturbation(cfg, role, rng, geometry=None):
                 return spec
         raise ValueError(f"No physically valid {kind}/{axis} sample for task geometry")
     if role == "blur":
-        return {"kind": "gaussian", "sigma": draw(cfg["blur"]["sigma"]),
+        spec = {"kind": "gaussian", "sigma": draw(cfg["blur"]["sigma"]),
                 "views": sorted(cfg["blur"]["views"])}
+        if cfg["blur"].get("protocol"):
+            spec["method"] = cfg["blur"]["protocol"]
+        return spec
     raise ValueError(role)
 
 

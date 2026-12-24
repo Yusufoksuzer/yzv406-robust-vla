@@ -66,7 +66,7 @@ class PerturbedEnv:
         if self.blur is not None:
             for view in self.blur["views"]:
                 key = {"image": "agentview_image", "wrist_image": "robot0_eye_in_hand_image"}[view]
-                obs[key] = blur_images(obs[key][None], self.blur["sigma"])[0]
+                obs[key] = blur_images(obs[key][None], self.blur["sigma"], self.blur.get("method"))[0]
         return obs
 
     def reset(self):

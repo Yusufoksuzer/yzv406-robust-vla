@@ -3,6 +3,9 @@ from scipy.ndimage import gaussian_filter
 from scipy.spatial.transform import Rotation
 
 
+LIBERO_PLUS_PIVOT = (0.0, 0.0, 0.8)
+
+
 def quat_rotation(quaternion):
     return Rotation.from_quat(np.asarray(quaternion, dtype=float)[[1, 2, 3, 0]])
 
@@ -26,6 +29,31 @@ def camera_pose(position, quaternion, spec, reference_distance):
         delta = Rotation.from_rotvec(np.asarray(axes[spec["axis"]]) *
                                      np.deg2rad(spec["degrees"]))
         rotation = rotation * delta
+    else:
+        raise ValueError(kind)
+    return position, rotation.as_quat()[[3, 0, 1, 2]]
+
+
+def libero_plus_pose(position, quaternion, spec):
+    """Camera math of LIBERO-Plus `_setup_camera` (sylvestf/LIBERO-plus, commit 4976dc30).
+
+    Degrees follow the official task names: elevation first, then azimuth (both orbit the
+    pivot), then distance scaling; yaw and pitch only turn the camera, about world z and y.
+    """
+    position = np.asarray(position, dtype=float)
+    rotation = quat_rotation(quaternion)
+    pivot = np.asarray(LIBERO_PLUS_PIVOT)
+    kind = spec["kind"]
+    if kind == "orbit":
+        for delta in (Rotation.from_rotvec([0, -np.deg2rad(spec["elevation"]), 0]),
+                      Rotation.from_rotvec([0, 0, np.deg2rad(spec["azimuth"])])):
+            position = pivot + delta.apply(position - pivot)
+            rotation = delta * rotation
+    elif kind == "distance":
+        position = pivot + spec["scale"] * (position - pivot)
+    elif kind == "orientation":
+        rotation = Rotation.from_rotvec([0, 0, np.deg2rad(spec["yaw"])]) * rotation
+        rotation = Rotation.from_rotvec([0, -np.deg2rad(spec["pitch"]), 0]) * rotation
     else:
         raise ValueError(kind)
     return position, rotation.as_quat()[[3, 0, 1, 2]]
@@ -100,6 +128,10 @@ def pose_metrics(geometry, position, quaternion):
 
 
 def calibrated_pose(geometry, spec, camera_cfg):
+    if camera_cfg.get("protocol") == "libero_plus":
+        # The official benchmark applies no physical bounds; metrics are only recorded.
+        pos, quat = libero_plus_pose(geometry["position"], geometry["quaternion"], spec)
+        return pos, quat, {**pose_metrics(geometry, pos, quat), "geometry_valid": True}
     pos, quat = camera_pose(geometry["position"], geometry["quaternion"], spec,
                             geometry["reference_distance"])
     metrics = pose_metrics(geometry, pos, quat)
@@ -149,10 +181,19 @@ def restore_camera(env, saved):
     env.sim.forward()
 
 
-def blur_images(images, sigma):
+def blur_images(images, sigma, method=None):
     images = np.asarray(images)
     if images.ndim != 4 or images.shape[-1] != 3 or images.dtype != np.uint8:
         raise ValueError("Expected uint8 RGB sequence")
+    if method == "libero_plus":
+        # Same as skimage.filters.gaussian(x / 255) * 255 -> uint8 in the official wrapper.
+        return np.stack([
+            (np.clip(gaussian_filter(image / 255., sigma=(sigma, sigma, 0), mode="nearest"),
+                     0, 1) * 255).astype(np.uint8)
+            for image in images
+        ])
+    if method is not None:
+        raise ValueError(f"Unknown blur method: {method}")
     return np.stack([
         np.clip(np.rint(gaussian_filter(image.astype(np.float32),
                                       sigma=(sigma, sigma, 0), mode="reflect")), 0, 255)
@@ -164,5 +205,5 @@ def blur_images(images, sigma):
 def apply_blur(episode, spec):
     result = dict(episode)
     for view in spec["views"]:
-        result[view] = blur_images(episode[view], spec["sigma"])
+        result[view] = blur_images(episode[view], spec["sigma"], spec.get("method"))
     return result

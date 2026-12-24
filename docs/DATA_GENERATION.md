@@ -76,3 +76,13 @@ Use this directory as `--data-root` and `generation_manifest.json` as `--dataset
 Upload the three versioned TFDS folders and the metadata files to Drive, keeping their directory names. Publish links and the generation notebook in Git, not the HDF5, staged NPZ files, raw images, or TFRecords. Staging can temporarily require substantial disk in addition to raw and exported data. The pilot should measure storage, replay time, and success rates before launching the full run.
 
 CPU checks: `python -m unittest discover -s tests -v`. These do not replace a real LIBERO replay, RLDS roundtrip and training-loader smoke test on Colab.
+
+## LIBERO-Plus protocol (`configs/perturbations.libero_plus.json`)
+
+An alternative to the default config above that follows the official benchmark code (sylvestf/LIBERO-plus, commit 4976dc30) instead of the Appendix ranges:
+
+- Camera: the official math (pivot (0,0,0.8), no physical-bounds rejection) and the four LIBERO-Spatial camera groups, weighted by their task counts: azimuth (1-75 degrees), azimuth with +15 degrees elevation, distance (1.15-2.0x), and joint yaw/pitch (2-10 degrees each). There is no roll.
+- Blur: third-person view only, sigma 1-10, numerically equal to the official `skimage` Gaussian.
+- Values are drawn continuously from those ranges with the train/val/pilot seeds, so training data does not copy the official integer test configurations.
+
+Data and validation results from the two configs must be kept in separate directories.

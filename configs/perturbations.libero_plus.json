@@ -1,0 +1,51 @@
+{
+  "suite": "libero_spatial",
+  "expected_tasks": 10,
+  "expected_demos_per_task": 50,
+  "validation_demos_per_task": 5,
+  "train_variants": 2,
+  "val_variants": 2,
+  "seeds": {
+    "train": 406101,
+    "val": 406202,
+    "pilot": 406303,
+    "test": 406404
+  },
+  "render_size": 256,
+  "settle_steps": 10,
+  "skip_noops": true,
+  "noop_threshold": 0.0001,
+  "camera": {
+    "protocol": "libero_plus",
+    "azimuth_degrees": [
+      1.0,
+      75.0
+    ],
+    "elevation_degrees": 15,
+    "distance_scale": [
+      1.15,
+      2.0
+    ],
+    "yaw_pitch_degrees": [
+      2.0,
+      10.0
+    ],
+    "group_weights": {
+      "azimuth": 108,
+      "azimuth_elevation": 130,
+      "distance": 76,
+      "yaw_pitch": 62
+    }
+  },
+  "blur": {
+    "protocol": "libero_plus",
+    "sigma": [
+      1.0,
+      10.0
+    ],
+    "views": [
+      "image"
+    ]
+  },
+  "excluded_test_configs": []
+}
