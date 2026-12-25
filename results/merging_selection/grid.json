@@ -1,0 +1,198 @@
+[
+  {
+    "alpha": 1.0,
+    "density": 1.0,
+    "id": "average-000",
+    "method": "average",
+    "threshold": null
+  },
+  {
+    "alpha": 0.5,
+    "density": 1.0,
+    "id": "ta-001",
+    "method": "ta",
+    "threshold": null
+  },
+  {
+    "alpha": 1.0,
+    "density": 1.0,
+    "id": "ta-002",
+    "method": "ta",
+    "threshold": null
+  },
+  {
+    "alpha": 1.25,
+    "density": 1.0,
+    "id": "ta-003",
+    "method": "ta",
+    "threshold": null
+  },
+  {
+    "alpha": 0.5,
+    "density": 0.2,
+    "id": "ties-004",
+    "method": "ties",
+    "threshold": null
+  },
+  {
+    "alpha": 0.5,
+    "density": 0.5,
+    "id": "ties-005",
+    "method": "ties",
+    "threshold": null
+  },
+  {
+    "alpha": 1.0,
+    "density": 0.2,
+    "id": "ties-006",
+    "method": "ties",
+    "threshold": null
+  },
+  {
+    "alpha": 1.0,
+    "density": 0.5,
+    "id": "ties-007",
+    "method": "ties",
+    "threshold": null
+  },
+  {
+    "alpha": 1.25,
+    "density": 0.2,
+    "id": "ties-008",
+    "method": "ties",
+    "threshold": null
+  },
+  {
+    "alpha": 1.25,
+    "density": 0.5,
+    "id": "ties-009",
+    "method": "ties",
+    "threshold": null
+  },
+  {
+    "alpha": 0.5,
+    "density": 1.0,
+    "id": "masked_ta-010",
+    "method": "masked_ta",
+    "threshold": 1.5
+  },
+  {
+    "alpha": 0.5,
+    "density": 1.0,
+    "id": "masked_ta-011",
+    "method": "masked_ta",
+    "threshold": 3.0
+  },
+  {
+    "alpha": 1.0,
+    "density": 1.0,
+    "id": "masked_ta-012",
+    "method": "masked_ta",
+    "threshold": 1.5
+  },
+  {
+    "alpha": 1.0,
+    "density": 1.0,
+    "id": "masked_ta-013",
+    "method": "masked_ta",
+    "threshold": 3.0
+  },
+  {
+    "alpha": 1.25,
+    "density": 1.0,
+    "id": "masked_ta-014",
+    "method": "masked_ta",
+    "threshold": 1.5
+  },
+  {
+    "alpha": 1.25,
+    "density": 1.0,
+    "id": "masked_ta-015",
+    "method": "masked_ta",
+    "threshold": 3.0
+  },
+  {
+    "alpha": 0.5,
+    "density": 0.2,
+    "id": "masked_ties-016",
+    "method": "masked_ties",
+    "threshold": 1.5
+  },
+  {
+    "alpha": 0.5,
+    "density": 0.2,
+    "id": "masked_ties-017",
+    "method": "masked_ties",
+    "threshold": 3.0
+  },
+  {
+    "alpha": 0.5,
+    "density": 0.5,
+    "id": "masked_ties-018",
+    "method": "masked_ties",
+    "threshold": 1.5
+  },
+  {
+    "alpha": 0.5,
+    "density": 0.5,
+    "id": "masked_ties-019",
+    "method": "masked_ties",
+    "threshold": 3.0
+  },
+  {
+    "alpha": 1.0,
+    "density": 0.2,
+    "id": "masked_ties-020",
+    "method": "masked_ties",
+    "threshold": 1.5
+  },
+  {
+    "alpha": 1.0,
+    "density": 0.2,
+    "id": "masked_ties-021",
+    "method": "masked_ties",
+    "threshold": 3.0
+  },
+  {
+    "alpha": 1.0,
+    "density": 0.5,
+    "id": "masked_ties-022",
+    "method": "masked_ties",
+    "threshold": 1.5
+  },
+  {
+    "alpha": 1.0,
+    "density": 0.5,
+    "id": "masked_ties-023",
+    "method": "masked_ties",
+    "threshold": 3.0
+  },
+  {
+    "alpha": 1.25,
+    "density": 0.2,
+    "id": "masked_ties-024",
+    "method": "masked_ties",
+    "threshold": 1.5
+  },
+  {
+    "alpha": 1.25,
+    "density": 0.2,
+    "id": "masked_ties-025",
+    "method": "masked_ties",
+    "threshold": 3.0
+  },
+  {
+    "alpha": 1.25,
+    "density": 0.5,
+    "id": "masked_ties-026",
+    "method": "masked_ties",
+    "threshold": 1.5
+  },
+  {
+    "alpha": 1.25,
+    "density": 0.5,
+    "id": "masked_ties-027",
+    "method": "masked_ties",
+    "threshold": 3.0
+  }
+]

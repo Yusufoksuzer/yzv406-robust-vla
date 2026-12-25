@@ -1,0 +1,224 @@
+{
+  "instruction_to_task": {
+    "pick up the black bowl between the plate and the ramekin and place it on the plate": 0,
+    "pick up the black bowl from table center and place it on the plate": 2,
+    "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate": 4,
+    "pick up the black bowl next to the cookie box and place it on the plate": 6,
+    "pick up the black bowl next to the plate and place it on the plate": 8,
+    "pick up the black bowl next to the ramekin and place it on the plate": 1,
+    "pick up the black bowl on the cookie box and place it on the plate": 3,
+    "pick up the black bowl on the ramekin and place it on the plate": 5,
+    "pick up the black bowl on the stove and place it on the plate": 7,
+    "pick up the black bowl on the wooden cabinet and place it on the plate": 9
+  },
+  "manifest_sha256": "bc2ab3867e58158846ffd615659697167af64d5f3335bf53a68309b390a17f39",
+  "preprocessing": "blur_main_only_wrist_from_clean_val",
+  "roles": {
+    "blur": {
+      "chunks": 9726,
+      "chunks_per_task": {
+        "0": 670,
+        "1": 1266,
+        "2": 1156,
+        "3": 894,
+        "4": 892,
+        "5": 822,
+        "6": 1334,
+        "7": 762,
+        "8": 680,
+        "9": 1250
+      },
+      "episodes": 84,
+      "files": {
+        "dataset_info.json": {
+          "original": "d10b61e703b080b282eed2b1d0f952d0c16b5cd92da7158f13077b00fb4bfd9e"
+        },
+        "features.json": {
+          "original": "27064e8e9e5c8f567a5b1777ffd6010e6bb60bc6ab67645e9ba65df7e6a68ff1"
+        },
+        "libero_spatial_blur-val.tfrecord-00000-of-00008": {
+          "original": "c39bcdbdf49023f2d813e112a30505177e58fde0859a017df47187cd1e943b7b",
+          "staged": "521215c0482fcd8485ff71ce92b9cf0eafb6b09f26c3ab9e60580e41eaa68e32"
+        },
+        "libero_spatial_blur-val.tfrecord-00001-of-00008": {
+          "original": "db935c1218e9f47983d985499fe3f5febae047bf252d3ae58e52272d6946aa8e",
+          "staged": "b8430426defb7400ab1e623a7bf1fae12c79947325d93dc47c3f6cd634bb68ec"
+        },
+        "libero_spatial_blur-val.tfrecord-00002-of-00008": {
+          "original": "d1a965d40db4de96d912829e33efe1a9e6b1f6976667b1268ce941d2dbc0ce30",
+          "staged": "a6a8527f5fa9052ee7048af0c431a182987e941dbc8b5775ac6b9675b2341460"
+        },
+        "libero_spatial_blur-val.tfrecord-00003-of-00008": {
+          "original": "0c19f395bc91b626edec54bafb268e771932980ade7c8ccca2d1958d7ce2c3d1",
+          "staged": "2004adbfa4c17176f3d0cca8b3b7a819278ee975e2e65f17d187099825a3ebfd"
+        },
+        "libero_spatial_blur-val.tfrecord-00004-of-00008": {
+          "original": "8cbc2be6ef2234d4c1982422998da10204455d143e3dfdb5208953cc16ae7fff",
+          "staged": "537e8905e644f7eeeb6d54fd798816937ef96d3cbd4d716f88dcb322837da60c"
+        },
+        "libero_spatial_blur-val.tfrecord-00005-of-00008": {
+          "original": "b97e4a6ede46abb77a2a83ea095e6b2164876a6d0d67343e94e38ff8c7ec5842",
+          "staged": "b7fe61452245c48c9bbf58aa9fdb1dc11dad53b3bb166d74c99eaa58fa200902"
+        },
+        "libero_spatial_blur-val.tfrecord-00006-of-00008": {
+          "original": "48b308227e314229682d654445be40aa36c1f485b6abfd80204227ae610e11d8",
+          "staged": "cacb5ef962f0e563d0bcb7072cd38f66543fafda1601a855be54d37150064ae6"
+        },
+        "libero_spatial_blur-val.tfrecord-00007-of-00008": {
+          "original": "65d906d7406fdbd454fff5a08f195f0b6dc4b7d20675cb98805ebf4ceb2c2b1b",
+          "staged": "aa38aa0f72505c3e65e072b596e8a4fc070a56e47d068073f4414e2fa6a7969b"
+        }
+      },
+      "transitions": 10314,
+      "wrist_replaced_episodes": 84
+    },
+    "cam": {
+      "chunks": 9726,
+      "chunks_per_task": {
+        "0": 670,
+        "1": 1266,
+        "2": 1156,
+        "3": 894,
+        "4": 892,
+        "5": 822,
+        "6": 1334,
+        "7": 762,
+        "8": 680,
+        "9": 1250
+      },
+      "episodes": 84,
+      "files": {
+        "dataset_info.json": {
+          "original": "565954b5246200b6f154cf8e85aecbb7d57c76cca4dffac0691bc2b2d46378e7"
+        },
+        "features.json": {
+          "original": "27064e8e9e5c8f567a5b1777ffd6010e6bb60bc6ab67645e9ba65df7e6a68ff1"
+        },
+        "libero_spatial_cam-val.tfrecord-00000-of-00016": {
+          "original": "0d54788c7558d19eae0ff3d5f0f77a2a0ce42b37aa92bc5edfa7bd7e4fe200e4",
+          "staged": "0d54788c7558d19eae0ff3d5f0f77a2a0ce42b37aa92bc5edfa7bd7e4fe200e4"
+        },
+        "libero_spatial_cam-val.tfrecord-00001-of-00016": {
+          "original": "4bb60d8d8d97dd32fce5582de83f8652da07639fee084530a82695bf7f1432e3",
+          "staged": "4bb60d8d8d97dd32fce5582de83f8652da07639fee084530a82695bf7f1432e3"
+        },
+        "libero_spatial_cam-val.tfrecord-00002-of-00016": {
+          "original": "a8e91e591dc0bdda3c39b9200be65d59ec79de4029fddd32d4c715e244a4002f",
+          "staged": "a8e91e591dc0bdda3c39b9200be65d59ec79de4029fddd32d4c715e244a4002f"
+        },
+        "libero_spatial_cam-val.tfrecord-00003-of-00016": {
+          "original": "52f868cefdd3cfb65e7e94475b9f53114cd59dbf64e125b7ae011739d0340a8f",
+          "staged": "52f868cefdd3cfb65e7e94475b9f53114cd59dbf64e125b7ae011739d0340a8f"
+        },
+        "libero_spatial_cam-val.tfrecord-00004-of-00016": {
+          "original": "fd2a7e6544948b2d46a8bc76f1a71c9836a6e7564b864fb6ef45b0eb2984ed59",
+          "staged": "fd2a7e6544948b2d46a8bc76f1a71c9836a6e7564b864fb6ef45b0eb2984ed59"
+        },
+        "libero_spatial_cam-val.tfrecord-00005-of-00016": {
+          "original": "77c47917b23ebf7529c3b9319dac62cc29a9ca3a9e17a8ebf2253fd3f95aa013",
+          "staged": "77c47917b23ebf7529c3b9319dac62cc29a9ca3a9e17a8ebf2253fd3f95aa013"
+        },
+        "libero_spatial_cam-val.tfrecord-00006-of-00016": {
+          "original": "47e2d56dbb94496bc1717e6064a1a5b99c44f275048e1c62558f9539cf8c80e0",
+          "staged": "47e2d56dbb94496bc1717e6064a1a5b99c44f275048e1c62558f9539cf8c80e0"
+        },
+        "libero_spatial_cam-val.tfrecord-00007-of-00016": {
+          "original": "0f197c083a2d6c00596aed376c271668882713b8a731f7da6b0b32787262df06",
+          "staged": "0f197c083a2d6c00596aed376c271668882713b8a731f7da6b0b32787262df06"
+        },
+        "libero_spatial_cam-val.tfrecord-00008-of-00016": {
+          "original": "5fd1010f1182db9877938404088d516a969d2172b589a191d1b9d9488cd1ef87",
+          "staged": "5fd1010f1182db9877938404088d516a969d2172b589a191d1b9d9488cd1ef87"
+        },
+        "libero_spatial_cam-val.tfrecord-00009-of-00016": {
+          "original": "0b43e68f3f4b17da5815c6a5c4a3823c98218c37f5ac61fcf2c16436a394de62",
+          "staged": "0b43e68f3f4b17da5815c6a5c4a3823c98218c37f5ac61fcf2c16436a394de62"
+        },
+        "libero_spatial_cam-val.tfrecord-00010-of-00016": {
+          "original": "8e5b27c07703e98361666571282be5b74cadc57a3e681021342ae86604b50623",
+          "staged": "8e5b27c07703e98361666571282be5b74cadc57a3e681021342ae86604b50623"
+        },
+        "libero_spatial_cam-val.tfrecord-00011-of-00016": {
+          "original": "f6d278ebbdd9769d22546dde663d8848261fe703918308db1c614ad65c44930a",
+          "staged": "f6d278ebbdd9769d22546dde663d8848261fe703918308db1c614ad65c44930a"
+        },
+        "libero_spatial_cam-val.tfrecord-00012-of-00016": {
+          "original": "85f4c9d9d5e5ff8222e1467b8091a27757532c96bc4464094e9503e18220f9e1",
+          "staged": "85f4c9d9d5e5ff8222e1467b8091a27757532c96bc4464094e9503e18220f9e1"
+        },
+        "libero_spatial_cam-val.tfrecord-00013-of-00016": {
+          "original": "67bd0f8f8ad1409c7eeb8f4f728992d0a76a9c99e1561f2e503fc0a1f619ecac",
+          "staged": "67bd0f8f8ad1409c7eeb8f4f728992d0a76a9c99e1561f2e503fc0a1f619ecac"
+        },
+        "libero_spatial_cam-val.tfrecord-00014-of-00016": {
+          "original": "ad03a223c2bc0496ba5264b83fb454512e922906503c97ce493a8ff58cc2bea9",
+          "staged": "ad03a223c2bc0496ba5264b83fb454512e922906503c97ce493a8ff58cc2bea9"
+        },
+        "libero_spatial_cam-val.tfrecord-00015-of-00016": {
+          "original": "aec2423dcbd2f239cf564dbb9405e27ca2a44e79eee50ee5cc317df823d27079",
+          "staged": "aec2423dcbd2f239cf564dbb9405e27ca2a44e79eee50ee5cc317df823d27079"
+        }
+      },
+      "transitions": 10314,
+      "wrist_replaced_episodes": 0
+    },
+    "clean": {
+      "chunks": 4863,
+      "chunks_per_task": {
+        "0": 335,
+        "1": 633,
+        "2": 578,
+        "3": 447,
+        "4": 446,
+        "5": 411,
+        "6": 667,
+        "7": 381,
+        "8": 340,
+        "9": 625
+      },
+      "episodes": 42,
+      "files": {
+        "dataset_info.json": {
+          "original": "36a1dd2393a9cd70c39374a4561e0d4867a20f5bb680ee01dd95ed1788a58843"
+        },
+        "features.json": {
+          "original": "27064e8e9e5c8f567a5b1777ffd6010e6bb60bc6ab67645e9ba65df7e6a68ff1"
+        },
+        "libero_spatial_clean-val.tfrecord-00000-of-00008": {
+          "original": "c33157f6855f2eb38f203085e81ee3b672778b3ee8b1800ec643e6e4403917e3",
+          "staged": "c33157f6855f2eb38f203085e81ee3b672778b3ee8b1800ec643e6e4403917e3"
+        },
+        "libero_spatial_clean-val.tfrecord-00001-of-00008": {
+          "original": "d53a5558d44702eb1664b74e45eb239c5a75893a4396cf0893ae9486dfbfd543",
+          "staged": "d53a5558d44702eb1664b74e45eb239c5a75893a4396cf0893ae9486dfbfd543"
+        },
+        "libero_spatial_clean-val.tfrecord-00002-of-00008": {
+          "original": "9b616de36bb16ab8000fce44ccbff9d3c2f6f7013bb718ec62dcf712602c6c22",
+          "staged": "9b616de36bb16ab8000fce44ccbff9d3c2f6f7013bb718ec62dcf712602c6c22"
+        },
+        "libero_spatial_clean-val.tfrecord-00003-of-00008": {
+          "original": "aca9295ea9dd8a9275148940f5a6da6bb9509b2f1e8dd59b1efecd9d602d3558",
+          "staged": "aca9295ea9dd8a9275148940f5a6da6bb9509b2f1e8dd59b1efecd9d602d3558"
+        },
+        "libero_spatial_clean-val.tfrecord-00004-of-00008": {
+          "original": "4c7ce1ab68b19bcbf117ad895afd5de04553ed57da6bedd5996e38e37d5236a6",
+          "staged": "4c7ce1ab68b19bcbf117ad895afd5de04553ed57da6bedd5996e38e37d5236a6"
+        },
+        "libero_spatial_clean-val.tfrecord-00005-of-00008": {
+          "original": "32efc1f421e9e4ad23d67ba72b92f332c9d99e8ae9d1a9fecaafda726550a70d",
+          "staged": "32efc1f421e9e4ad23d67ba72b92f332c9d99e8ae9d1a9fecaafda726550a70d"
+        },
+        "libero_spatial_clean-val.tfrecord-00006-of-00008": {
+          "original": "a3295e407ad2682f1555c1d7ea6d6b3277354bfbd6cde70ab35c51630508a747",
+          "staged": "a3295e407ad2682f1555c1d7ea6d6b3277354bfbd6cde70ab35c51630508a747"
+        },
+        "libero_spatial_clean-val.tfrecord-00007-of-00008": {
+          "original": "23a995e17b002584063f583ee28cc233dc44abb43209ae77227341742c52b2c0",
+          "staged": "23a995e17b002584063f583ee28cc233dc44abb43209ae77227341742c52b2c0"
+        }
+      },
+      "transitions": 5157,
+      "wrist_replaced_episodes": 0
+    }
+  }
+}

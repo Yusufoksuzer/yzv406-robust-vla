@@ -1,0 +1,2783 @@
+{
+  "episodes": [
+    {
+      "blur": null,
+      "camera": {
+        "axis": "azimuth",
+        "degrees": -29.616256,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 20,
+      "initial_state_sha256": "9311a3ac14b68e4aad7e3cc190245c8dbd249630b0cd65a134c5b1a920c1e49f",
+      "task_id": 0,
+      "trial_id": 0
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 6.536526,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 20,
+      "initial_state_sha256": "9311a3ac14b68e4aad7e3cc190245c8dbd249630b0cd65a134c5b1a920c1e49f",
+      "task_id": 0,
+      "trial_id": 0
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "pitch",
+        "degrees": -3.963752,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 21,
+      "initial_state_sha256": "a6704ef0d5eba1dcf4d5913203a247315ab63224a50a72badf08499c733ae50b",
+      "task_id": 0,
+      "trial_id": 1
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 6.044805,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 21,
+      "initial_state_sha256": "a6704ef0d5eba1dcf4d5913203a247315ab63224a50a72badf08499c733ae50b",
+      "task_id": 0,
+      "trial_id": 1
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "elevation",
+        "degrees": -32.06583,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 22,
+      "initial_state_sha256": "5b961cefafdbed63a72d9e2d31e79071b7d8829616cc44202d53101796a69bd3",
+      "task_id": 0,
+      "trial_id": 2
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 4.769253,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 22,
+      "initial_state_sha256": "5b961cefafdbed63a72d9e2d31e79071b7d8829616cc44202d53101796a69bd3",
+      "task_id": 0,
+      "trial_id": 2
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "pitch",
+        "degrees": 4.832305,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 23,
+      "initial_state_sha256": "3f117cb5e2a5f4e5621c830984f8da8da79484f276e908f6dc86551bf1252af3",
+      "task_id": 0,
+      "trial_id": 3
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 7.558114,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 23,
+      "initial_state_sha256": "3f117cb5e2a5f4e5621c830984f8da8da79484f276e908f6dc86551bf1252af3",
+      "task_id": 0,
+      "trial_id": 3
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "roll",
+        "degrees": 6.596256,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 24,
+      "initial_state_sha256": "b65ebf2a51a2def406142a126e87072bef5997d7d2b169c49ca5a8a78a4a5b39",
+      "task_id": 0,
+      "trial_id": 4
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 5.251994,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 24,
+      "initial_state_sha256": "b65ebf2a51a2def406142a126e87072bef5997d7d2b169c49ca5a8a78a4a5b39",
+      "task_id": 0,
+      "trial_id": 4
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "elevation",
+        "degrees": -19.503568,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 25,
+      "initial_state_sha256": "b5053504468e174b4c9e1f64668bba21192f89cdda784c12b528bf66aef427db",
+      "task_id": 0,
+      "trial_id": 5
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 8.375758,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 25,
+      "initial_state_sha256": "b5053504468e174b4c9e1f64668bba21192f89cdda784c12b528bf66aef427db",
+      "task_id": 0,
+      "trial_id": 5
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "roll",
+        "degrees": -6.220114,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 26,
+      "initial_state_sha256": "e1d3e8d18fd6e47891d2303b0c08481f7088bd034a44067ddaab03316b8df7c2",
+      "task_id": 0,
+      "trial_id": 6
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 3.412939,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 26,
+      "initial_state_sha256": "e1d3e8d18fd6e47891d2303b0c08481f7088bd034a44067ddaab03316b8df7c2",
+      "task_id": 0,
+      "trial_id": 6
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "azimuth",
+        "degrees": 65.622152,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 27,
+      "initial_state_sha256": "090fd9a685720ab7e9da8edcea25810c1ccbfa1d59b24c24b88c66c0c8f4ac17",
+      "task_id": 0,
+      "trial_id": 7
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 5.398916,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 27,
+      "initial_state_sha256": "090fd9a685720ab7e9da8edcea25810c1ccbfa1d59b24c24b88c66c0c8f4ac17",
+      "task_id": 0,
+      "trial_id": 7
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "pitch",
+        "degrees": 3.684497,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 28,
+      "initial_state_sha256": "6e3db59b082eca22b52867a52ee4f6e74b1acc7eb48bcc3fa1f2507ad7e75af8",
+      "task_id": 0,
+      "trial_id": 8
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 4.737315,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 28,
+      "initial_state_sha256": "6e3db59b082eca22b52867a52ee4f6e74b1acc7eb48bcc3fa1f2507ad7e75af8",
+      "task_id": 0,
+      "trial_id": 8
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "azimuth",
+        "degrees": 31.620902,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 29,
+      "initial_state_sha256": "e6dd3ee8949878aac1cdf5a1b329fb5d505be888eb564bd26838853ca6f7733b",
+      "task_id": 0,
+      "trial_id": 9
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 7.3765,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 29,
+      "initial_state_sha256": "e6dd3ee8949878aac1cdf5a1b329fb5d505be888eb564bd26838853ca6f7733b",
+      "task_id": 0,
+      "trial_id": 9
+    },
+    {
+      "blur": null,
+      "camera": {
+        "kind": "distance",
+        "scale": 1.081305
+      },
+      "condition": "cam",
+      "initial_state_id": 20,
+      "initial_state_sha256": "7deaac3829d1ba57bc3834c800a4d04d087594704dd3c19a4a770e61752d543b",
+      "task_id": 1,
+      "trial_id": 0
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 2.516544,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 20,
+      "initial_state_sha256": "7deaac3829d1ba57bc3834c800a4d04d087594704dd3c19a4a770e61752d543b",
+      "task_id": 1,
+      "trial_id": 0
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "azimuth",
+        "degrees": -35.577833,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 21,
+      "initial_state_sha256": "fac2beba1bdf28383d7a22dfe38b48fd9c4cd9f0e18862d226c407bbc2ebd497",
+      "task_id": 1,
+      "trial_id": 1
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 2.613836,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 21,
+      "initial_state_sha256": "fac2beba1bdf28383d7a22dfe38b48fd9c4cd9f0e18862d226c407bbc2ebd497",
+      "task_id": 1,
+      "trial_id": 1
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "azimuth",
+        "degrees": -37.423601,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 22,
+      "initial_state_sha256": "f68b9c59ef0951dd16e501d515302e0195edc323dc23961da5cdfd5d547355e9",
+      "task_id": 1,
+      "trial_id": 2
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 4.736617,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 22,
+      "initial_state_sha256": "f68b9c59ef0951dd16e501d515302e0195edc323dc23961da5cdfd5d547355e9",
+      "task_id": 1,
+      "trial_id": 2
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "azimuth",
+        "degrees": -54.62813,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 23,
+      "initial_state_sha256": "76b94bf9336691f1d46c8b51faa9ebf6dcb9d24b95b6ba356e75e6f9e90dba83",
+      "task_id": 1,
+      "trial_id": 3
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 3.660702,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 23,
+      "initial_state_sha256": "76b94bf9336691f1d46c8b51faa9ebf6dcb9d24b95b6ba356e75e6f9e90dba83",
+      "task_id": 1,
+      "trial_id": 3
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "azimuth",
+        "degrees": -18.287967,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 24,
+      "initial_state_sha256": "d2f6b9dbe201c30244c8a56bbd40c6f359cf9b4a01c1ba59bebd324c6799081b",
+      "task_id": 1,
+      "trial_id": 4
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 5.071885,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 24,
+      "initial_state_sha256": "d2f6b9dbe201c30244c8a56bbd40c6f359cf9b4a01c1ba59bebd324c6799081b",
+      "task_id": 1,
+      "trial_id": 4
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "roll",
+        "degrees": 5.227105,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 25,
+      "initial_state_sha256": "969f497fd0cf847cdcb138d028db18e70e002786ca6bf5f047be491aecd64165",
+      "task_id": 1,
+      "trial_id": 5
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 2.418492,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 25,
+      "initial_state_sha256": "969f497fd0cf847cdcb138d028db18e70e002786ca6bf5f047be491aecd64165",
+      "task_id": 1,
+      "trial_id": 5
+    },
+    {
+      "blur": null,
+      "camera": {
+        "kind": "distance",
+        "scale": 1.676698
+      },
+      "condition": "cam",
+      "initial_state_id": 26,
+      "initial_state_sha256": "02afc86e8b8545aba79986bb04fcfe6fbefeb0c28ac7bba84e21984814e57e4b",
+      "task_id": 1,
+      "trial_id": 6
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 7.219299,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 26,
+      "initial_state_sha256": "02afc86e8b8545aba79986bb04fcfe6fbefeb0c28ac7bba84e21984814e57e4b",
+      "task_id": 1,
+      "trial_id": 6
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "elevation",
+        "degrees": -31.174058,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 27,
+      "initial_state_sha256": "3549634c895f7a6a4189074f06638bec2ca119814ffd8d8b0d5053efb2181c88",
+      "task_id": 1,
+      "trial_id": 7
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 9.424687,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 27,
+      "initial_state_sha256": "3549634c895f7a6a4189074f06638bec2ca119814ffd8d8b0d5053efb2181c88",
+      "task_id": 1,
+      "trial_id": 7
+    },
+    {
+      "blur": null,
+      "camera": {
+        "kind": "distance",
+        "scale": 1.724661
+      },
+      "condition": "cam",
+      "initial_state_id": 28,
+      "initial_state_sha256": "5254868207a68cd4ef7e2a748a2d8c440667e044941e48f13b956a7db1197232",
+      "task_id": 1,
+      "trial_id": 8
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 4.648923,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 28,
+      "initial_state_sha256": "5254868207a68cd4ef7e2a748a2d8c440667e044941e48f13b956a7db1197232",
+      "task_id": 1,
+      "trial_id": 8
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "yaw",
+        "degrees": 3.812733,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 29,
+      "initial_state_sha256": "def158b1f549599abd4be3c4bf01003e1387ceae7317535e23f15ed799b5bc4e",
+      "task_id": 1,
+      "trial_id": 9
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 2.103075,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 29,
+      "initial_state_sha256": "def158b1f549599abd4be3c4bf01003e1387ceae7317535e23f15ed799b5bc4e",
+      "task_id": 1,
+      "trial_id": 9
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "azimuth",
+        "degrees": -26.581702,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 20,
+      "initial_state_sha256": "6285d5fd18f2ddebca8fa6385678f0d55ab151eb355ed0d16fa80bcdcb9660b9",
+      "task_id": 2,
+      "trial_id": 0
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 1.438507,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 20,
+      "initial_state_sha256": "6285d5fd18f2ddebca8fa6385678f0d55ab151eb355ed0d16fa80bcdcb9660b9",
+      "task_id": 2,
+      "trial_id": 0
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "roll",
+        "degrees": -8.779888,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 21,
+      "initial_state_sha256": "1839dcf4c77f6b7738374b30c1232255071846f1ffeb636350b532929d26f830",
+      "task_id": 2,
+      "trial_id": 1
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 7.097057,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 21,
+      "initial_state_sha256": "1839dcf4c77f6b7738374b30c1232255071846f1ffeb636350b532929d26f830",
+      "task_id": 2,
+      "trial_id": 1
+    },
+    {
+      "blur": null,
+      "camera": {
+        "kind": "distance",
+        "scale": 1.574014
+      },
+      "condition": "cam",
+      "initial_state_id": 22,
+      "initial_state_sha256": "97db04429dbad039fbef7327133a43a3591ae1e3c1986c0982ec3f9e2d532828",
+      "task_id": 2,
+      "trial_id": 2
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 5.408535,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 22,
+      "initial_state_sha256": "97db04429dbad039fbef7327133a43a3591ae1e3c1986c0982ec3f9e2d532828",
+      "task_id": 2,
+      "trial_id": 2
+    },
+    {
+      "blur": null,
+      "camera": {
+        "kind": "distance",
+        "scale": 1.069897
+      },
+      "condition": "cam",
+      "initial_state_id": 23,
+      "initial_state_sha256": "25e9743a398e877deb603f589cf4fc788e6ba56847e9bd948ceb773efa5a65b0",
+      "task_id": 2,
+      "trial_id": 3
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 8.656921,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 23,
+      "initial_state_sha256": "25e9743a398e877deb603f589cf4fc788e6ba56847e9bd948ceb773efa5a65b0",
+      "task_id": 2,
+      "trial_id": 3
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "azimuth",
+        "degrees": 59.847713,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 24,
+      "initial_state_sha256": "2a81b8a4c2507e6ce3315e194c22807dbccf417a06699e3fca369eea082f9795",
+      "task_id": 2,
+      "trial_id": 4
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 5.70693,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 24,
+      "initial_state_sha256": "2a81b8a4c2507e6ce3315e194c22807dbccf417a06699e3fca369eea082f9795",
+      "task_id": 2,
+      "trial_id": 4
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "roll",
+        "degrees": 7.675724,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 25,
+      "initial_state_sha256": "46b330457a9297990c3002beccb03657c99b810cae5f6cffe1a790cec237f838",
+      "task_id": 2,
+      "trial_id": 5
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 5.011624,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 25,
+      "initial_state_sha256": "46b330457a9297990c3002beccb03657c99b810cae5f6cffe1a790cec237f838",
+      "task_id": 2,
+      "trial_id": 5
+    },
+    {
+      "blur": null,
+      "camera": {
+        "kind": "distance",
+        "scale": 1.145382
+      },
+      "condition": "cam",
+      "initial_state_id": 26,
+      "initial_state_sha256": "5ecbb493bfcd5181338c05233c05d5c3f1c17de9c9751c69e09bcd5fdd2a2c35",
+      "task_id": 2,
+      "trial_id": 6
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 2.756351,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 26,
+      "initial_state_sha256": "5ecbb493bfcd5181338c05233c05d5c3f1c17de9c9751c69e09bcd5fdd2a2c35",
+      "task_id": 2,
+      "trial_id": 6
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "pitch",
+        "degrees": -3.836608,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 27,
+      "initial_state_sha256": "f379bf07cde67ad2e1afbcf372d6e3831fd002fee9d7f49d9f66037f4fe1c209",
+      "task_id": 2,
+      "trial_id": 7
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 9.295944,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 27,
+      "initial_state_sha256": "f379bf07cde67ad2e1afbcf372d6e3831fd002fee9d7f49d9f66037f4fe1c209",
+      "task_id": 2,
+      "trial_id": 7
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "roll",
+        "degrees": 2.089155,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 28,
+      "initial_state_sha256": "14fabd2ef39364f1bf376dea9d76b2fe20cab23db218011867b8213aedaf4fc8",
+      "task_id": 2,
+      "trial_id": 8
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 9.482097,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 28,
+      "initial_state_sha256": "14fabd2ef39364f1bf376dea9d76b2fe20cab23db218011867b8213aedaf4fc8",
+      "task_id": 2,
+      "trial_id": 8
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "pitch",
+        "degrees": 4.482365,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 29,
+      "initial_state_sha256": "af088384e788a786dcd133827d4780f3b856dfaad52ccd127a1b55357cc5f6c7",
+      "task_id": 2,
+      "trial_id": 9
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 3.000649,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 29,
+      "initial_state_sha256": "af088384e788a786dcd133827d4780f3b856dfaad52ccd127a1b55357cc5f6c7",
+      "task_id": 2,
+      "trial_id": 9
+    },
+    {
+      "blur": null,
+      "camera": {
+        "kind": "distance",
+        "scale": 1.204286
+      },
+      "condition": "cam",
+      "initial_state_id": 20,
+      "initial_state_sha256": "09acf2946ae9df8d110c069cd9cadf4905c20a881daa3b0019daf4ed82bd2482",
+      "task_id": 3,
+      "trial_id": 0
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 7.539373,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 20,
+      "initial_state_sha256": "09acf2946ae9df8d110c069cd9cadf4905c20a881daa3b0019daf4ed82bd2482",
+      "task_id": 3,
+      "trial_id": 0
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "pitch",
+        "degrees": -3.611899,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 21,
+      "initial_state_sha256": "d42f407210df3cf9f5fce4ce7409949cb2c9abbcebdadad900d60db610592bfa",
+      "task_id": 3,
+      "trial_id": 1
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 1.054044,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 21,
+      "initial_state_sha256": "d42f407210df3cf9f5fce4ce7409949cb2c9abbcebdadad900d60db610592bfa",
+      "task_id": 3,
+      "trial_id": 1
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "pitch",
+        "degrees": 3.52602,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 22,
+      "initial_state_sha256": "2af0a847a293bcb8263498afc7205a780ca3d8c0407ab9c0381f3a42fab10281",
+      "task_id": 3,
+      "trial_id": 2
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 5.259107,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 22,
+      "initial_state_sha256": "2af0a847a293bcb8263498afc7205a780ca3d8c0407ab9c0381f3a42fab10281",
+      "task_id": 3,
+      "trial_id": 2
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "elevation",
+        "degrees": -17.461953,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 23,
+      "initial_state_sha256": "c4a4b9e29f1058ee1d1efdb68107940ce58f1b0854337f827b715318f37f9251",
+      "task_id": 3,
+      "trial_id": 3
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 6.378685,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 23,
+      "initial_state_sha256": "c4a4b9e29f1058ee1d1efdb68107940ce58f1b0854337f827b715318f37f9251",
+      "task_id": 3,
+      "trial_id": 3
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "roll",
+        "degrees": -7.06975,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 24,
+      "initial_state_sha256": "bfb3485854b7ea8b74686a74b40c8592e73193e43440bcf75115c9c8d2afe36b",
+      "task_id": 3,
+      "trial_id": 4
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 8.897986,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 24,
+      "initial_state_sha256": "bfb3485854b7ea8b74686a74b40c8592e73193e43440bcf75115c9c8d2afe36b",
+      "task_id": 3,
+      "trial_id": 4
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "elevation",
+        "degrees": -31.176975,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 25,
+      "initial_state_sha256": "c63bbff45c93441faaf90329f5ef836c790c3dd0a2fc62e49694253f9924f13b",
+      "task_id": 3,
+      "trial_id": 5
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 7.380929,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 25,
+      "initial_state_sha256": "c63bbff45c93441faaf90329f5ef836c790c3dd0a2fc62e49694253f9924f13b",
+      "task_id": 3,
+      "trial_id": 5
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "pitch",
+        "degrees": 4.855658,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 26,
+      "initial_state_sha256": "bbc4de1427d725a8e29e3b92c64d648e8b3a2b27e24178b15996a72ef1ce3aff",
+      "task_id": 3,
+      "trial_id": 6
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 2.933166,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 26,
+      "initial_state_sha256": "bbc4de1427d725a8e29e3b92c64d648e8b3a2b27e24178b15996a72ef1ce3aff",
+      "task_id": 3,
+      "trial_id": 6
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "yaw",
+        "degrees": -3.798116,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 27,
+      "initial_state_sha256": "1541e4fdee225643f8e8c63a27c4c5f8c8dafec738a014554d68aaf8a4dbef53",
+      "task_id": 3,
+      "trial_id": 7
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 9.390394,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 27,
+      "initial_state_sha256": "1541e4fdee225643f8e8c63a27c4c5f8c8dafec738a014554d68aaf8a4dbef53",
+      "task_id": 3,
+      "trial_id": 7
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "azimuth",
+        "degrees": -61.579971,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 28,
+      "initial_state_sha256": "d556c26e08c7ce2ea6f15362948ab2eeb7565a39a95396162639a038e53634d9",
+      "task_id": 3,
+      "trial_id": 8
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 3.818005,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 28,
+      "initial_state_sha256": "d556c26e08c7ce2ea6f15362948ab2eeb7565a39a95396162639a038e53634d9",
+      "task_id": 3,
+      "trial_id": 8
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "pitch",
+        "degrees": -4.987666,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 29,
+      "initial_state_sha256": "7ca05ce5978fcc7a93d7de76dead4a17634a19f7cd7eb65146aca228182729cf",
+      "task_id": 3,
+      "trial_id": 9
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 1.894415,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 29,
+      "initial_state_sha256": "7ca05ce5978fcc7a93d7de76dead4a17634a19f7cd7eb65146aca228182729cf",
+      "task_id": 3,
+      "trial_id": 9
+    },
+    {
+      "blur": null,
+      "camera": {
+        "kind": "distance",
+        "scale": 1.76314
+      },
+      "condition": "cam",
+      "initial_state_id": 20,
+      "initial_state_sha256": "726c9116cc6016e4fc8b8cc06cbdaaf2e5a81b4440c404d60d373d877c064c1b",
+      "task_id": 4,
+      "trial_id": 0
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 8.95103,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 20,
+      "initial_state_sha256": "726c9116cc6016e4fc8b8cc06cbdaaf2e5a81b4440c404d60d373d877c064c1b",
+      "task_id": 4,
+      "trial_id": 0
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "elevation",
+        "degrees": -24.994565,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 21,
+      "initial_state_sha256": "eeecd71247079e66adf737bb92c25f465affcf3704fc2570ad664f3ecbbc8d4e",
+      "task_id": 4,
+      "trial_id": 1
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 2.502767,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 21,
+      "initial_state_sha256": "eeecd71247079e66adf737bb92c25f465affcf3704fc2570ad664f3ecbbc8d4e",
+      "task_id": 4,
+      "trial_id": 1
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "roll",
+        "degrees": 6.605333,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 22,
+      "initial_state_sha256": "d16c16bd4cdf809d59ac91855e71f63d1210cb3889f4d0bd3ef0a5d7d7217963",
+      "task_id": 4,
+      "trial_id": 2
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 6.674885,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 22,
+      "initial_state_sha256": "d16c16bd4cdf809d59ac91855e71f63d1210cb3889f4d0bd3ef0a5d7d7217963",
+      "task_id": 4,
+      "trial_id": 2
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "roll",
+        "degrees": 7.750933,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 23,
+      "initial_state_sha256": "25b756477d71e56aaf964bc69737a324f0e7ba1585a41c3f8e194e5431741c08",
+      "task_id": 4,
+      "trial_id": 3
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 2.890633,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 23,
+      "initial_state_sha256": "25b756477d71e56aaf964bc69737a324f0e7ba1585a41c3f8e194e5431741c08",
+      "task_id": 4,
+      "trial_id": 3
+    },
+    {
+      "blur": null,
+      "camera": {
+        "kind": "distance",
+        "scale": 1.250321
+      },
+      "condition": "cam",
+      "initial_state_id": 24,
+      "initial_state_sha256": "ecabb3279889a62cc8fae241d74c0e0a597f0bed976294c3109ae15c9993bab5",
+      "task_id": 4,
+      "trial_id": 4
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 9.421839,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 24,
+      "initial_state_sha256": "ecabb3279889a62cc8fae241d74c0e0a597f0bed976294c3109ae15c9993bab5",
+      "task_id": 4,
+      "trial_id": 4
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "pitch",
+        "degrees": 3.255147,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 25,
+      "initial_state_sha256": "9fe758f78d733b112c2360c7cd3937452f8c619a5c2b021aebd6ad2f8493b4e5",
+      "task_id": 4,
+      "trial_id": 5
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 5.831083,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 25,
+      "initial_state_sha256": "9fe758f78d733b112c2360c7cd3937452f8c619a5c2b021aebd6ad2f8493b4e5",
+      "task_id": 4,
+      "trial_id": 5
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "elevation",
+        "degrees": -30.061484,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 26,
+      "initial_state_sha256": "ca06c539d9ed4b94519fdce0797e05a6572792ba5730f15a81faba0b8d5ee3d5",
+      "task_id": 4,
+      "trial_id": 6
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 4.5239,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 26,
+      "initial_state_sha256": "ca06c539d9ed4b94519fdce0797e05a6572792ba5730f15a81faba0b8d5ee3d5",
+      "task_id": 4,
+      "trial_id": 6
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "elevation",
+        "degrees": -25.770926,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 27,
+      "initial_state_sha256": "b9da647d2ebbd59c61f9bef8a16c44990dd057db54d20f5594b2282b3ea1c305",
+      "task_id": 4,
+      "trial_id": 7
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 8.390103,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 27,
+      "initial_state_sha256": "b9da647d2ebbd59c61f9bef8a16c44990dd057db54d20f5594b2282b3ea1c305",
+      "task_id": 4,
+      "trial_id": 7
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "roll",
+        "degrees": 8.457112,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 28,
+      "initial_state_sha256": "aca3054ffbdc71e116af19baca8b80c5b1c1a6c36874a1aa64b5583758fb9b07",
+      "task_id": 4,
+      "trial_id": 8
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 5.548014,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 28,
+      "initial_state_sha256": "aca3054ffbdc71e116af19baca8b80c5b1c1a6c36874a1aa64b5583758fb9b07",
+      "task_id": 4,
+      "trial_id": 8
+    },
+    {
+      "blur": null,
+      "camera": {
+        "kind": "distance",
+        "scale": 1.814483
+      },
+      "condition": "cam",
+      "initial_state_id": 29,
+      "initial_state_sha256": "afb6b8234d6f6bf32f0330d1fe7c511997cb54f8afcab5e66804c4ceb5ae9279",
+      "task_id": 4,
+      "trial_id": 9
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 7.793242,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 29,
+      "initial_state_sha256": "afb6b8234d6f6bf32f0330d1fe7c511997cb54f8afcab5e66804c4ceb5ae9279",
+      "task_id": 4,
+      "trial_id": 9
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "roll",
+        "degrees": -9.922731,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 20,
+      "initial_state_sha256": "98d556df1ae10c5c078c693a34352fcd177122b6faeeb0f0e924d2fcb3c31b20",
+      "task_id": 5,
+      "trial_id": 0
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 5.961212,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 20,
+      "initial_state_sha256": "98d556df1ae10c5c078c693a34352fcd177122b6faeeb0f0e924d2fcb3c31b20",
+      "task_id": 5,
+      "trial_id": 0
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "elevation",
+        "degrees": -34.046031,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 21,
+      "initial_state_sha256": "7c5137db4adc5e63125cf9643870443f3d40e664625f9e4cf3a52375aeaff0e6",
+      "task_id": 5,
+      "trial_id": 1
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 8.055353,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 21,
+      "initial_state_sha256": "7c5137db4adc5e63125cf9643870443f3d40e664625f9e4cf3a52375aeaff0e6",
+      "task_id": 5,
+      "trial_id": 1
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "elevation",
+        "degrees": 18.817172,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 22,
+      "initial_state_sha256": "600d74a75fc3f8c5cf6b7c16494bcdb1c0d10926d11c875ccd43fcccf0f21ee4",
+      "task_id": 5,
+      "trial_id": 2
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 1.612992,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 22,
+      "initial_state_sha256": "600d74a75fc3f8c5cf6b7c16494bcdb1c0d10926d11c875ccd43fcccf0f21ee4",
+      "task_id": 5,
+      "trial_id": 2
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "yaw",
+        "degrees": -3.816689,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 23,
+      "initial_state_sha256": "f7dd6c73c45e25f2a5cf06e4602b81e4f3cee24959954ad1ee2611fdf758726d",
+      "task_id": 5,
+      "trial_id": 3
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 6.683702,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 23,
+      "initial_state_sha256": "f7dd6c73c45e25f2a5cf06e4602b81e4f3cee24959954ad1ee2611fdf758726d",
+      "task_id": 5,
+      "trial_id": 3
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "elevation",
+        "degrees": -16.668283,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 24,
+      "initial_state_sha256": "e3d6e5e7b0a29f926607f2eb1eef305558d9557c9143646055b4fa619f86b5ba",
+      "task_id": 5,
+      "trial_id": 4
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 6.239493,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 24,
+      "initial_state_sha256": "e3d6e5e7b0a29f926607f2eb1eef305558d9557c9143646055b4fa619f86b5ba",
+      "task_id": 5,
+      "trial_id": 4
+    },
+    {
+      "blur": null,
+      "camera": {
+        "kind": "distance",
+        "scale": 1.997292
+      },
+      "condition": "cam",
+      "initial_state_id": 25,
+      "initial_state_sha256": "78969a042c20925f8c6d35c8baa763ea87a23b380b3fa30a9fac66888701e795",
+      "task_id": 5,
+      "trial_id": 5
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 6.226154,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 25,
+      "initial_state_sha256": "78969a042c20925f8c6d35c8baa763ea87a23b380b3fa30a9fac66888701e795",
+      "task_id": 5,
+      "trial_id": 5
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "azimuth",
+        "degrees": 27.051094,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 26,
+      "initial_state_sha256": "7a7f52c8d3bb2b894239781dd2fff27b9bcefcfddb516cb1026cd44cc284a248",
+      "task_id": 5,
+      "trial_id": 6
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 7.158332,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 26,
+      "initial_state_sha256": "7a7f52c8d3bb2b894239781dd2fff27b9bcefcfddb516cb1026cd44cc284a248",
+      "task_id": 5,
+      "trial_id": 6
+    },
+    {
+      "blur": null,
+      "camera": {
+        "kind": "distance",
+        "scale": 1.472711
+      },
+      "condition": "cam",
+      "initial_state_id": 27,
+      "initial_state_sha256": "5f860581693634150619ae9c266b55385fb616361944d1eaa9927a33634f9a2a",
+      "task_id": 5,
+      "trial_id": 7
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 2.127016,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 27,
+      "initial_state_sha256": "5f860581693634150619ae9c266b55385fb616361944d1eaa9927a33634f9a2a",
+      "task_id": 5,
+      "trial_id": 7
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "azimuth",
+        "degrees": -24.249723,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 28,
+      "initial_state_sha256": "15db59005ec16fe8c970284a7199cc3a8c72c710514f35acb508a7d2b99e5e56",
+      "task_id": 5,
+      "trial_id": 8
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 6.54279,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 28,
+      "initial_state_sha256": "15db59005ec16fe8c970284a7199cc3a8c72c710514f35acb508a7d2b99e5e56",
+      "task_id": 5,
+      "trial_id": 8
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "yaw",
+        "degrees": 2.229739,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 29,
+      "initial_state_sha256": "1fe99e59f0143963d61113f16b7edf8762a471279db8cc900cdce2403c9ec19f",
+      "task_id": 5,
+      "trial_id": 9
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 4.769751,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 29,
+      "initial_state_sha256": "1fe99e59f0143963d61113f16b7edf8762a471279db8cc900cdce2403c9ec19f",
+      "task_id": 5,
+      "trial_id": 9
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "elevation",
+        "degrees": -16.888633,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 20,
+      "initial_state_sha256": "c4a9a73c92b94ca39dadafadb19eb5ec167258e2454b2ac8edb2341e5bc1bc7d",
+      "task_id": 6,
+      "trial_id": 0
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 5.717285,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 20,
+      "initial_state_sha256": "c4a9a73c92b94ca39dadafadb19eb5ec167258e2454b2ac8edb2341e5bc1bc7d",
+      "task_id": 6,
+      "trial_id": 0
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "azimuth",
+        "degrees": 64.867451,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 21,
+      "initial_state_sha256": "c784674a394df88f7e5ed985ce91dd6824cd4e940683ddab2a76ea688c4d7208",
+      "task_id": 6,
+      "trial_id": 1
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 5.907192,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 21,
+      "initial_state_sha256": "c784674a394df88f7e5ed985ce91dd6824cd4e940683ddab2a76ea688c4d7208",
+      "task_id": 6,
+      "trial_id": 1
+    },
+    {
+      "blur": null,
+      "camera": {
+        "kind": "distance",
+        "scale": 1.244554
+      },
+      "condition": "cam",
+      "initial_state_id": 22,
+      "initial_state_sha256": "362dfd2b7c9d38b11b4045e25aa2eb86038c01d66642e577bc70c00e3ea65716",
+      "task_id": 6,
+      "trial_id": 2
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 7.589601,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 22,
+      "initial_state_sha256": "362dfd2b7c9d38b11b4045e25aa2eb86038c01d66642e577bc70c00e3ea65716",
+      "task_id": 6,
+      "trial_id": 2
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "azimuth",
+        "degrees": 38.22562,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 23,
+      "initial_state_sha256": "bcdd306356424095dd9963d6be8b57ec231b57b471ae76e37a5e768b6c2a9bb4",
+      "task_id": 6,
+      "trial_id": 3
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 8.156643,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 23,
+      "initial_state_sha256": "bcdd306356424095dd9963d6be8b57ec231b57b471ae76e37a5e768b6c2a9bb4",
+      "task_id": 6,
+      "trial_id": 3
+    },
+    {
+      "blur": null,
+      "camera": {
+        "kind": "distance",
+        "scale": 1.825338
+      },
+      "condition": "cam",
+      "initial_state_id": 24,
+      "initial_state_sha256": "91f96f3b716d515a4b6ef2db197adf441d93f610c30026cdf223f03b6be84b41",
+      "task_id": 6,
+      "trial_id": 4
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 6.368756,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 24,
+      "initial_state_sha256": "91f96f3b716d515a4b6ef2db197adf441d93f610c30026cdf223f03b6be84b41",
+      "task_id": 6,
+      "trial_id": 4
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "roll",
+        "degrees": 9.964569,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 25,
+      "initial_state_sha256": "2d485fe0a6ebd517a70766663a47f849e036e66da992fa6a4a9ed56799a43e9d",
+      "task_id": 6,
+      "trial_id": 5
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 5.893527,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 25,
+      "initial_state_sha256": "2d485fe0a6ebd517a70766663a47f849e036e66da992fa6a4a9ed56799a43e9d",
+      "task_id": 6,
+      "trial_id": 5
+    },
+    {
+      "blur": null,
+      "camera": {
+        "kind": "distance",
+        "scale": 1.043092
+      },
+      "condition": "cam",
+      "initial_state_id": 26,
+      "initial_state_sha256": "7a50c0b8de64b0959c2d5da90ed7479669d1f8a58ce689ea0a13becaa9b5864c",
+      "task_id": 6,
+      "trial_id": 6
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 6.280986,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 26,
+      "initial_state_sha256": "7a50c0b8de64b0959c2d5da90ed7479669d1f8a58ce689ea0a13becaa9b5864c",
+      "task_id": 6,
+      "trial_id": 6
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "roll",
+        "degrees": 8.25027,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 27,
+      "initial_state_sha256": "731c9aa34726137ccf4858bc7df617c1d22b14d58e2b1d95100fede8e23fa1a5",
+      "task_id": 6,
+      "trial_id": 7
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 5.210122,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 27,
+      "initial_state_sha256": "731c9aa34726137ccf4858bc7df617c1d22b14d58e2b1d95100fede8e23fa1a5",
+      "task_id": 6,
+      "trial_id": 7
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "pitch",
+        "degrees": 4.65924,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 28,
+      "initial_state_sha256": "6500d858c65c31b56c9fd0588af558f53d358e21e24e150a9c025bd1ee268144",
+      "task_id": 6,
+      "trial_id": 8
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 3.929084,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 28,
+      "initial_state_sha256": "6500d858c65c31b56c9fd0588af558f53d358e21e24e150a9c025bd1ee268144",
+      "task_id": 6,
+      "trial_id": 8
+    },
+    {
+      "blur": null,
+      "camera": {
+        "kind": "distance",
+        "scale": 1.792772
+      },
+      "condition": "cam",
+      "initial_state_id": 29,
+      "initial_state_sha256": "6b6a9e10c9c1d72adad434589c7142cd10dbb993214d96bca48d49d54d1929b9",
+      "task_id": 6,
+      "trial_id": 9
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 1.750978,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 29,
+      "initial_state_sha256": "6b6a9e10c9c1d72adad434589c7142cd10dbb993214d96bca48d49d54d1929b9",
+      "task_id": 6,
+      "trial_id": 9
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "roll",
+        "degrees": -3.137628,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 20,
+      "initial_state_sha256": "e7567e1f1da49b728165a7f1175d5941b19f7bfa8273004e3d879bead9308599",
+      "task_id": 7,
+      "trial_id": 0
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 7.407826,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 20,
+      "initial_state_sha256": "e7567e1f1da49b728165a7f1175d5941b19f7bfa8273004e3d879bead9308599",
+      "task_id": 7,
+      "trial_id": 0
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "pitch",
+        "degrees": 4.614764,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 21,
+      "initial_state_sha256": "519f536a9bfcb94d4c251f33f0f6fde29433fb9d9778411db9424186c2cc90b4",
+      "task_id": 7,
+      "trial_id": 1
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 7.234067,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 21,
+      "initial_state_sha256": "519f536a9bfcb94d4c251f33f0f6fde29433fb9d9778411db9424186c2cc90b4",
+      "task_id": 7,
+      "trial_id": 1
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "pitch",
+        "degrees": 4.128569,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 22,
+      "initial_state_sha256": "fa4b5b58b08f95a26e3f75ef8adfcb3f33413b0e9dcda1b9d69fd8f835c434a6",
+      "task_id": 7,
+      "trial_id": 2
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 9.098366,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 22,
+      "initial_state_sha256": "fa4b5b58b08f95a26e3f75ef8adfcb3f33413b0e9dcda1b9d69fd8f835c434a6",
+      "task_id": 7,
+      "trial_id": 2
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "elevation",
+        "degrees": -32.823137,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 23,
+      "initial_state_sha256": "8d9b7e654624356a4d986b41da40e99157c971093efe270db954aa19cd4bf921",
+      "task_id": 7,
+      "trial_id": 3
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 9.97562,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 23,
+      "initial_state_sha256": "8d9b7e654624356a4d986b41da40e99157c971093efe270db954aa19cd4bf921",
+      "task_id": 7,
+      "trial_id": 3
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "azimuth",
+        "degrees": -18.478326,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 24,
+      "initial_state_sha256": "b9e7e0bd630041c0931dc044e986b4ab4b25d8f24b7b91ecca85fb9675242fc8",
+      "task_id": 7,
+      "trial_id": 4
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 8.234945,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 24,
+      "initial_state_sha256": "b9e7e0bd630041c0931dc044e986b4ab4b25d8f24b7b91ecca85fb9675242fc8",
+      "task_id": 7,
+      "trial_id": 4
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "elevation",
+        "degrees": -20.269719,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 25,
+      "initial_state_sha256": "6eafbcbad76837c56be1874238c57115a0523a2aff7dd1c9ca1499fbf92c95c0",
+      "task_id": 7,
+      "trial_id": 5
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 4.656717,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 25,
+      "initial_state_sha256": "6eafbcbad76837c56be1874238c57115a0523a2aff7dd1c9ca1499fbf92c95c0",
+      "task_id": 7,
+      "trial_id": 5
+    },
+    {
+      "blur": null,
+      "camera": {
+        "kind": "distance",
+        "scale": 1.890169
+      },
+      "condition": "cam",
+      "initial_state_id": 26,
+      "initial_state_sha256": "089076c435a2df270e7eb737b581ada718a3c9c777e93eb53c69819760df6335",
+      "task_id": 7,
+      "trial_id": 6
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 9.881471,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 26,
+      "initial_state_sha256": "089076c435a2df270e7eb737b581ada718a3c9c777e93eb53c69819760df6335",
+      "task_id": 7,
+      "trial_id": 6
+    },
+    {
+      "blur": null,
+      "camera": {
+        "kind": "distance",
+        "scale": 1.770192
+      },
+      "condition": "cam",
+      "initial_state_id": 27,
+      "initial_state_sha256": "a8d041676af81228f56fbfeecf22eed0d1c5885dee39d60474d39c8033e7b793",
+      "task_id": 7,
+      "trial_id": 7
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 6.680357,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 27,
+      "initial_state_sha256": "a8d041676af81228f56fbfeecf22eed0d1c5885dee39d60474d39c8033e7b793",
+      "task_id": 7,
+      "trial_id": 7
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "elevation",
+        "degrees": -28.234006,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 28,
+      "initial_state_sha256": "38069885d9353a246a37e1312e6692011d79e7e85e656011e758cd499d3d01c4",
+      "task_id": 7,
+      "trial_id": 8
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 5.562164,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 28,
+      "initial_state_sha256": "38069885d9353a246a37e1312e6692011d79e7e85e656011e758cd499d3d01c4",
+      "task_id": 7,
+      "trial_id": 8
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "azimuth",
+        "degrees": 31.912781,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 29,
+      "initial_state_sha256": "4138f44708ac12b405706e54d9a2f89faa2ff955ccae4aab05e3ee93001f8002",
+      "task_id": 7,
+      "trial_id": 9
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 4.714627,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 29,
+      "initial_state_sha256": "4138f44708ac12b405706e54d9a2f89faa2ff955ccae4aab05e3ee93001f8002",
+      "task_id": 7,
+      "trial_id": 9
+    },
+    {
+      "blur": null,
+      "camera": {
+        "kind": "distance",
+        "scale": 1.13677
+      },
+      "condition": "cam",
+      "initial_state_id": 20,
+      "initial_state_sha256": "6458b9fa9f922125874586a53b0f0cdccc80b6d30aabd9c1c4599c8ef923ae84",
+      "task_id": 8,
+      "trial_id": 0
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 8.326075,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 20,
+      "initial_state_sha256": "6458b9fa9f922125874586a53b0f0cdccc80b6d30aabd9c1c4599c8ef923ae84",
+      "task_id": 8,
+      "trial_id": 0
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "azimuth",
+        "degrees": 49.694774,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 21,
+      "initial_state_sha256": "a47e822f60ff7fcce07c2a05a2a7e8321155e68f631ab292749a0d6b784bbd85",
+      "task_id": 8,
+      "trial_id": 1
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 8.801389,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 21,
+      "initial_state_sha256": "a47e822f60ff7fcce07c2a05a2a7e8321155e68f631ab292749a0d6b784bbd85",
+      "task_id": 8,
+      "trial_id": 1
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "elevation",
+        "degrees": 16.90974,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 22,
+      "initial_state_sha256": "18c64b72e716d306d1c86434cb43f2c7118a66712751dd67433d763dfb6f74bf",
+      "task_id": 8,
+      "trial_id": 2
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 4.688607,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 22,
+      "initial_state_sha256": "18c64b72e716d306d1c86434cb43f2c7118a66712751dd67433d763dfb6f74bf",
+      "task_id": 8,
+      "trial_id": 2
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "yaw",
+        "degrees": 4.73747,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 23,
+      "initial_state_sha256": "6a9fd9a78110353fa2dfc6ccaf6e034400a8753a26a887700560e489fda09b46",
+      "task_id": 8,
+      "trial_id": 3
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 8.661023,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 23,
+      "initial_state_sha256": "6a9fd9a78110353fa2dfc6ccaf6e034400a8753a26a887700560e489fda09b46",
+      "task_id": 8,
+      "trial_id": 3
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "azimuth",
+        "degrees": -64.556135,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 24,
+      "initial_state_sha256": "eb978342091564acad0956c111fca98ca3b77998557252cd2b4d78aaa9843e17",
+      "task_id": 8,
+      "trial_id": 4
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 5.736426,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 24,
+      "initial_state_sha256": "eb978342091564acad0956c111fca98ca3b77998557252cd2b4d78aaa9843e17",
+      "task_id": 8,
+      "trial_id": 4
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "roll",
+        "degrees": 4.208792,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 25,
+      "initial_state_sha256": "77d57bf3ae9d1806ccb234d9a9dfdcb02e258a9d40f6ba8ec91f254e1b765da0",
+      "task_id": 8,
+      "trial_id": 5
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 6.875936,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 25,
+      "initial_state_sha256": "77d57bf3ae9d1806ccb234d9a9dfdcb02e258a9d40f6ba8ec91f254e1b765da0",
+      "task_id": 8,
+      "trial_id": 5
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "yaw",
+        "degrees": 4.101569,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 26,
+      "initial_state_sha256": "61e84ab3c69810260a9b2d1837233ffcf077576d85e0ba0941e7bc1f10bd68f6",
+      "task_id": 8,
+      "trial_id": 6
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 4.114,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 26,
+      "initial_state_sha256": "61e84ab3c69810260a9b2d1837233ffcf077576d85e0ba0941e7bc1f10bd68f6",
+      "task_id": 8,
+      "trial_id": 6
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "elevation",
+        "degrees": -15.553822,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 27,
+      "initial_state_sha256": "55f495886373f580e394f550c03514d55dde3360e2ceed4b408e93d0b1b5ec3a",
+      "task_id": 8,
+      "trial_id": 7
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 8.458544,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 27,
+      "initial_state_sha256": "55f495886373f580e394f550c03514d55dde3360e2ceed4b408e93d0b1b5ec3a",
+      "task_id": 8,
+      "trial_id": 7
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "pitch",
+        "degrees": 2.451171,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 28,
+      "initial_state_sha256": "f5eee66ef3223eadae18350c6543ca306c5edd4280c2035c4fa2a3f39bc6c782",
+      "task_id": 8,
+      "trial_id": 8
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 8.872653,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 28,
+      "initial_state_sha256": "f5eee66ef3223eadae18350c6543ca306c5edd4280c2035c4fa2a3f39bc6c782",
+      "task_id": 8,
+      "trial_id": 8
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "azimuth",
+        "degrees": 18.643518,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 29,
+      "initial_state_sha256": "422e45fb3f0f1a2b612e502d59c1a01f08c8a99d6d7ed03b533163dd76b9b8b1",
+      "task_id": 8,
+      "trial_id": 9
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 7.978444,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 29,
+      "initial_state_sha256": "422e45fb3f0f1a2b612e502d59c1a01f08c8a99d6d7ed03b533163dd76b9b8b1",
+      "task_id": 8,
+      "trial_id": 9
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "pitch",
+        "degrees": 4.559926,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 20,
+      "initial_state_sha256": "79c2cf809988aee71f8f935013613a26f5d93c4c65bea6697261531e11279919",
+      "task_id": 9,
+      "trial_id": 0
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 3.332521,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 20,
+      "initial_state_sha256": "79c2cf809988aee71f8f935013613a26f5d93c4c65bea6697261531e11279919",
+      "task_id": 9,
+      "trial_id": 0
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "roll",
+        "degrees": 8.876515,
+        "kind": "orientation"
+      },
+      "condition": "cam",
+      "initial_state_id": 21,
+      "initial_state_sha256": "9cc5b7401d89ac899fb205832f62f768db8a8a32272bf438fee9eaa849daaba9",
+      "task_id": 9,
+      "trial_id": 1
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 1.66891,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 21,
+      "initial_state_sha256": "9cc5b7401d89ac899fb205832f62f768db8a8a32272bf438fee9eaa849daaba9",
+      "task_id": 9,
+      "trial_id": 1
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "azimuth",
+        "degrees": -36.967318,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 22,
+      "initial_state_sha256": "23babb911f1f65b06acba11f5729058d24800fa2e8df9228662b129a20808507",
+      "task_id": 9,
+      "trial_id": 2
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 1.497423,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 22,
+      "initial_state_sha256": "23babb911f1f65b06acba11f5729058d24800fa2e8df9228662b129a20808507",
+      "task_id": 9,
+      "trial_id": 2
+    },
+    {
+      "blur": null,
+      "camera": {
+        "kind": "distance",
+        "scale": 1.238853
+      },
+      "condition": "cam",
+      "initial_state_id": 23,
+      "initial_state_sha256": "c3cb5f0ec93452d565e18c1ee9ded2f254e012f65e82a191266f980c38fe9cf0",
+      "task_id": 9,
+      "trial_id": 3
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 2.506657,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 23,
+      "initial_state_sha256": "c3cb5f0ec93452d565e18c1ee9ded2f254e012f65e82a191266f980c38fe9cf0",
+      "task_id": 9,
+      "trial_id": 3
+    },
+    {
+      "blur": null,
+      "camera": {
+        "kind": "distance",
+        "scale": 1.793457
+      },
+      "condition": "cam",
+      "initial_state_id": 24,
+      "initial_state_sha256": "76ec062a2c6922b88f091e73adf435c86711033e033b276565d6424f3b6e832a",
+      "task_id": 9,
+      "trial_id": 4
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 8.636162,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 24,
+      "initial_state_sha256": "76ec062a2c6922b88f091e73adf435c86711033e033b276565d6424f3b6e832a",
+      "task_id": 9,
+      "trial_id": 4
+    },
+    {
+      "blur": null,
+      "camera": {
+        "kind": "distance",
+        "scale": 1.366517
+      },
+      "condition": "cam",
+      "initial_state_id": 25,
+      "initial_state_sha256": "5ca57f047f3e7d20be8f04a86c43cfbd2ebbbc7d5de2f0eeb3b762ccb5d96b5f",
+      "task_id": 9,
+      "trial_id": 5
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 4.788962,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 25,
+      "initial_state_sha256": "5ca57f047f3e7d20be8f04a86c43cfbd2ebbbc7d5de2f0eeb3b762ccb5d96b5f",
+      "task_id": 9,
+      "trial_id": 5
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "elevation",
+        "degrees": -27.805726,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 26,
+      "initial_state_sha256": "e545f54b0464aa727d7f76b0249cc5685ba729fd2529b24eca1daebb9e774992",
+      "task_id": 9,
+      "trial_id": 6
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 4.096593,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 26,
+      "initial_state_sha256": "e545f54b0464aa727d7f76b0249cc5685ba729fd2529b24eca1daebb9e774992",
+      "task_id": 9,
+      "trial_id": 6
+    },
+    {
+      "blur": null,
+      "camera": {
+        "kind": "distance",
+        "scale": 1.509725
+      },
+      "condition": "cam",
+      "initial_state_id": 27,
+      "initial_state_sha256": "3602c5d6e4dcdf5c570d9aa1ce6e5627793d5d258ee299ce539b265bd18c07fb",
+      "task_id": 9,
+      "trial_id": 7
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 8.071503,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 27,
+      "initial_state_sha256": "3602c5d6e4dcdf5c570d9aa1ce6e5627793d5d258ee299ce539b265bd18c07fb",
+      "task_id": 9,
+      "trial_id": 7
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "azimuth",
+        "degrees": 56.424361,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 28,
+      "initial_state_sha256": "db5954053217f5489b8de5d478c1c5bf01170c3ead519e006b8376e9890f1695",
+      "task_id": 9,
+      "trial_id": 8
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 1.794396,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 28,
+      "initial_state_sha256": "db5954053217f5489b8de5d478c1c5bf01170c3ead519e006b8376e9890f1695",
+      "task_id": 9,
+      "trial_id": 8
+    },
+    {
+      "blur": null,
+      "camera": {
+        "axis": "elevation",
+        "degrees": -21.475852,
+        "kind": "orbit"
+      },
+      "condition": "cam",
+      "initial_state_id": 29,
+      "initial_state_sha256": "441bfd71c332cab043fb1f718051e3e59766643a8a2f9233ca1d783fef0a204a",
+      "task_id": 9,
+      "trial_id": 9
+    },
+    {
+      "blur": {
+        "kind": "gaussian",
+        "sigma": 4.821728,
+        "views": [
+          "image"
+        ]
+      },
+      "camera": null,
+      "condition": "blur",
+      "initial_state_id": 29,
+      "initial_state_sha256": "441bfd71c332cab043fb1f718051e3e59766643a8a2f9233ca1d783fef0a204a",
+      "task_id": 9,
+      "trial_id": 9
+    }
+  ],
+  "split": "validation",
+  "trials": 10
+}

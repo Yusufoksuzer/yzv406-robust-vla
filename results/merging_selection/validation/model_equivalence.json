@@ -1,0 +1,177 @@
+{
+  "candidates": {
+    "average-000": {
+      "config": {
+        "alpha": 1.0,
+        "density": 1.0,
+        "id": "average-000",
+        "mean": 0.1646026611328125,
+        "method": "average",
+        "threshold": null
+      },
+      "delta_elements": 357826560,
+      "mask_density": null,
+      "nonzero_delta": 357826541,
+      "representative": "average-000",
+      "safetensors_sha256": "e257668e5bda2b0c81ac85fcb66ada82f4f28c231ed71c1098e101693567170c",
+      "tensor_sha256": "831b8aa7de5c66bc5a4762804d815cdd1fc08e0bfe925d274e067cbf4477c1bb"
+    },
+    "masked_ta-013": {
+      "config": {
+        "alpha": 1.0,
+        "density": 1.0,
+        "id": "masked_ta-013",
+        "mean": 0.1681915283203125,
+        "method": "masked_ta",
+        "threshold": 3.0
+      },
+      "delta_elements": 357826560,
+      "mask_density": 0.4166975335760431,
+      "nonzero_delta": 149105445,
+      "representative": "masked_ta-013",
+      "safetensors_sha256": "33ca796ad328b6d1a46549080ed087c1aedf3a30ddb626fce05e85b7e2642d94",
+      "tensor_sha256": "626c1a1d8caf19cb77dc32c47026446ced5d9cb99c3fcf1e967171d22b8d3545"
+    },
+    "masked_ta-015": {
+      "config": {
+        "alpha": 1.25,
+        "density": 1.0,
+        "id": "masked_ta-015",
+        "mean": 0.1660980224609375,
+        "method": "masked_ta",
+        "threshold": 3.0
+      },
+      "delta_elements": 357826560,
+      "mask_density": 0.4166975335760431,
+      "nonzero_delta": 149105445,
+      "representative": "masked_ta-015",
+      "safetensors_sha256": "9fa717cc9af1abfeb5a780f5711a1c7fd9f7ed3aa982c7fdb9f6434d1e525b1d",
+      "tensor_sha256": "bf16848170869fd41eedb900d6aa5a1ecc89ceded8de085c77793b1b3033d255"
+    },
+    "masked_ties-020": {
+      "config": {
+        "alpha": 1.0,
+        "density": 0.2,
+        "id": "masked_ties-020",
+        "mean": 0.16495666503906248,
+        "method": "masked_ties",
+        "threshold": 1.5
+      },
+      "delta_elements": 357826560,
+      "mask_density": 0.3533701355204041,
+      "nonzero_delta": 126445220,
+      "representative": "ties-006",
+      "safetensors_sha256": "c925f4f5a2ab07fabf1a4a3914bc3bbff31701235cd7abc8d20112ac7bf2cb3f",
+      "tensor_sha256": "f4c581d7a0e8ac6849e7c948dd04eec875c2ea8052ffe1affb0d8305af5da16c"
+    },
+    "masked_ties-021": {
+      "config": {
+        "alpha": 1.0,
+        "density": 0.2,
+        "id": "masked_ties-021",
+        "mean": 0.1649627685546875,
+        "method": "masked_ties",
+        "threshold": 3.0
+      },
+      "delta_elements": 357826560,
+      "mask_density": 0.35327579931461767,
+      "nonzero_delta": 126411464,
+      "representative": "masked_ties-021",
+      "safetensors_sha256": "fa15be79cb194a33a2e17fddb08ae860be39d8d9fb7c1cd8260f96a67a0218b3",
+      "tensor_sha256": "30bbea1bb6881f217f6d9046c51f06c45c3001316dd4cff687359a039194f968"
+    },
+    "ta-001": {
+      "config": {
+        "alpha": 0.5,
+        "density": 1.0,
+        "id": "ta-001",
+        "mean": 0.1646026611328125,
+        "method": "ta",
+        "threshold": null
+      },
+      "delta_elements": 357826560,
+      "mask_density": null,
+      "nonzero_delta": 357826541,
+      "representative": "average-000",
+      "safetensors_sha256": "e257668e5bda2b0c81ac85fcb66ada82f4f28c231ed71c1098e101693567170c",
+      "tensor_sha256": "831b8aa7de5c66bc5a4762804d815cdd1fc08e0bfe925d274e067cbf4477c1bb"
+    },
+    "ta-002": {
+      "config": {
+        "alpha": 1.0,
+        "density": 1.0,
+        "id": "ta-002",
+        "mean": 0.1796142578125,
+        "method": "ta",
+        "threshold": null
+      },
+      "delta_elements": 357826560,
+      "mask_density": null,
+      "nonzero_delta": 357826541,
+      "representative": "ta-002",
+      "safetensors_sha256": "5f1f86684b2aacaf0341aa4bebf607dadf084e088bdc008823824bd83b5dc192",
+      "tensor_sha256": "c5467658b761590e94b668169ef91bfa70392567fe64a0adc1660fa44452c36b"
+    },
+    "ties-006": {
+      "config": {
+        "alpha": 1.0,
+        "density": 0.2,
+        "id": "ties-006",
+        "mean": 0.16495666503906248,
+        "method": "ties",
+        "threshold": null
+      },
+      "delta_elements": 357826560,
+      "mask_density": null,
+      "nonzero_delta": 126445220,
+      "representative": "ties-006",
+      "safetensors_sha256": "c925f4f5a2ab07fabf1a4a3914bc3bbff31701235cd7abc8d20112ac7bf2cb3f",
+      "tensor_sha256": "f4c581d7a0e8ac6849e7c948dd04eec875c2ea8052ffe1affb0d8305af5da16c"
+    },
+    "ties-007": {
+      "config": {
+        "alpha": 1.0,
+        "density": 0.5,
+        "id": "ties-007",
+        "mean": 0.1687744140625,
+        "method": "ties",
+        "threshold": null
+      },
+      "delta_elements": 357826560,
+      "mask_density": null,
+      "nonzero_delta": 265017985,
+      "representative": "ties-007",
+      "safetensors_sha256": "cbacec9d20772cbf30e2f999e8e648d281c65bc6504fe7c1da878bc1cd35a3ce",
+      "tensor_sha256": "ba12f616113916b4aa0d161763140411ab987a9543ce454abf0782b524acd823"
+    }
+  },
+  "identity": {
+    "adapter_sha256": {
+      "blur": "af4ed0834ead557514aee56854fc6686559388715374be51d1510f26323eb5cb",
+      "cam": "25b1b972583c0d04ed5efb16170844195bf30eb9a2e0492a9b73134821c4719f"
+    },
+    "base_id": "3194b2813c3f31d144289ec4f07759b0fc522d539f7afc0ba77eaac6a37b7580",
+    "prepare_script_sha256": "ea88fed29f863ca59de54b4f3bc703ff17287347d51439391e2688818a99b07c",
+    "repo_commit": "08df70098e99f5006a5d5d32b56ea23e0e1b9447",
+    "screen_files": {
+      "grid.json": "dfdc0a3244862b6f55ebc237a94801c19dd4d0672937318e05cca47d82010893",
+      "offline.csv": "2375be6b985df108db1e2b6fc28af2451ca3a58d6ecfc163c871f332f12732ba",
+      "offline.json": "e45de07003d5bcddbf3cb8481420ea5e2b7cb93cc6c4537638fde6622f8f92ad",
+      "shortlist.json": "1aad9df419852145deef68c5d1d330cd2dc28f6794b8d6016b9d5dffa96a0571"
+    },
+    "upstream_commit": "23fa0c9c159e2aa04341cdd3e924f44061311060",
+    "vector_sha256": {
+      "blur": "0961d2574de7d551cd4973c0a61f14b864106bcb786bf8f5a4e9223676289c30",
+      "cam": "6482a774c057983afd31c7dd0e046a09b5cbfb90d3d67d93395276859b573aa4"
+    }
+  },
+  "representatives": [
+    "average-000",
+    "ta-002",
+    "ties-006",
+    "ties-007",
+    "masked_ta-015",
+    "masked_ta-013",
+    "masked_ties-021"
+  ]
+}

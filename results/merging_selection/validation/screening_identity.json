@@ -1,0 +1,20 @@
+{
+  "adapter_sha256": {
+    "blur": "af4ed0834ead557514aee56854fc6686559388715374be51d1510f26323eb5cb",
+    "cam": "25b1b972583c0d04ed5efb16170844195bf30eb9a2e0492a9b73134821c4719f"
+  },
+  "base_id": "3194b2813c3f31d144289ec4f07759b0fc522d539f7afc0ba77eaac6a37b7580",
+  "prepare_script_sha256": "ea88fed29f863ca59de54b4f3bc703ff17287347d51439391e2688818a99b07c",
+  "repo_commit": "08df70098e99f5006a5d5d32b56ea23e0e1b9447",
+  "screen_files": {
+    "grid.json": "dfdc0a3244862b6f55ebc237a94801c19dd4d0672937318e05cca47d82010893",
+    "offline.csv": "2375be6b985df108db1e2b6fc28af2451ca3a58d6ecfc163c871f332f12732ba",
+    "offline.json": "e45de07003d5bcddbf3cb8481420ea5e2b7cb93cc6c4537638fde6622f8f92ad",
+    "shortlist.json": "1aad9df419852145deef68c5d1d330cd2dc28f6794b8d6016b9d5dffa96a0571"
+  },
+  "upstream_commit": "23fa0c9c159e2aa04341cdd3e924f44061311060",
+  "vector_sha256": {
+    "blur": "0961d2574de7d551cd4973c0a61f14b864106bcb786bf8f5a4e9223676289c30",
+    "cam": "6482a774c057983afd31c7dd0e046a09b5cbfb90d3d67d93395276859b573aa4"
+  }
+}

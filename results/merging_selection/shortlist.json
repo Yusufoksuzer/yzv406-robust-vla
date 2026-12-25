@@ -1,0 +1,74 @@
+[
+  {
+    "alpha": 1.0,
+    "density": 1.0,
+    "id": "average-000",
+    "method": "average",
+    "threshold": null,
+    "mean": 0.1646026611328125
+  },
+  {
+    "alpha": 0.5,
+    "density": 1.0,
+    "id": "ta-001",
+    "method": "ta",
+    "threshold": null,
+    "mean": 0.1646026611328125
+  },
+  {
+    "alpha": 1.0,
+    "density": 1.0,
+    "id": "ta-002",
+    "method": "ta",
+    "threshold": null,
+    "mean": 0.1796142578125
+  },
+  {
+    "alpha": 1.0,
+    "density": 0.2,
+    "id": "ties-006",
+    "method": "ties",
+    "threshold": null,
+    "mean": 0.16495666503906248
+  },
+  {
+    "alpha": 1.0,
+    "density": 0.5,
+    "id": "ties-007",
+    "method": "ties",
+    "threshold": null,
+    "mean": 0.1687744140625
+  },
+  {
+    "alpha": 1.25,
+    "density": 1.0,
+    "id": "masked_ta-015",
+    "method": "masked_ta",
+    "threshold": 3.0,
+    "mean": 0.1660980224609375
+  },
+  {
+    "alpha": 1.0,
+    "density": 1.0,
+    "id": "masked_ta-013",
+    "method": "masked_ta",
+    "threshold": 3.0,
+    "mean": 0.1681915283203125
+  },
+  {
+    "alpha": 1.0,
+    "density": 0.2,
+    "id": "masked_ties-020",
+    "method": "masked_ties",
+    "threshold": 1.5,
+    "mean": 0.16495666503906248
+  },
+  {
+    "alpha": 1.0,
+    "density": 0.2,
+    "id": "masked_ties-021",
+    "method": "masked_ties",
+    "threshold": 3.0,
+    "mean": 0.1649627685546875
+  }
+]

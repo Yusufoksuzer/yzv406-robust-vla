@@ -1,0 +1,141 @@
+{
+  "adapter_sha256": {
+    "blur": "af4ed0834ead557514aee56854fc6686559388715374be51d1510f26323eb5cb",
+    "cam": "25b1b972583c0d04ed5efb16170844195bf30eb9a2e0492a9b73134821c4719f"
+  },
+  "base_id": "3194b2813c3f31d144289ec4f07759b0fc522d539f7afc0ba77eaac6a37b7580",
+  "batch_size": 16,
+  "cuda": "12.1",
+  "data_report_sha256": "36c4ea5b8a3f9a7abcd86c58c0794dc6b990c9d555b4d8d38278c13c45d81cad",
+  "driver_sha256": "50986a1bb61dbab90d1f9ab81b362560a6994a8a1205a194e5004403f7f279ed",
+  "dtype": "bfloat16",
+  "gpu": "NVIDIA L4",
+  "grid_hash": "69e27e31afd9367502f6395aea8dd7ce8c240f9970e10c0f97e125105cb1c068",
+  "mode": "balanced_subset",
+  "per_task": 128,
+  "pro": false,
+  "repo_commit": "08df70098e99f5006a5d5d32b56ea23e0e1b9447",
+  "schema": 1,
+  "seed": 42,
+  "selection": {
+    "blur": {
+      "count": 1280,
+      "digest": "739a9389d9da62a2b9fac79b85cab1090db4b35bf50e75c00c950da4759f70c1",
+      "tasks": {
+        "0": {
+          "count": 128,
+          "digest": "4f0d0a106ca66b7f7fc1cdf9c2e218be1fc4014736daa9e44cdd982a6e2a1750",
+          "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate"
+        },
+        "1": {
+          "count": 128,
+          "digest": "d6503d271a87ab33fdff64773e2a4b4495f0684762896757ac766b72175232b8",
+          "instruction": "pick up the black bowl next to the ramekin and place it on the plate"
+        },
+        "2": {
+          "count": 128,
+          "digest": "1866e37f0345443afdcbd87db73e9afbe9e8eb0c046e5b38f9ffa547255ba160",
+          "instruction": "pick up the black bowl from table center and place it on the plate"
+        },
+        "3": {
+          "count": 128,
+          "digest": "6dbd54b3cc6114313d1320e6d9aa9dda86dc352e3012cdec54842857081836c6",
+          "instruction": "pick up the black bowl on the cookie box and place it on the plate"
+        },
+        "4": {
+          "count": 128,
+          "digest": "742a57199a3b76ca6ff760228b7d68b5d8ef92dc6597878935d061e0cd5c3364",
+          "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate"
+        },
+        "5": {
+          "count": 128,
+          "digest": "a5cb6fe3824d882611a747b2018e4550f9fca1df44f232d0d1385ac4c4fb7833",
+          "instruction": "pick up the black bowl on the ramekin and place it on the plate"
+        },
+        "6": {
+          "count": 128,
+          "digest": "d1544942c6e7bcc230ac7b72607b302fbf06f3e5236069c60d1d3e6367daeed4",
+          "instruction": "pick up the black bowl next to the cookie box and place it on the plate"
+        },
+        "7": {
+          "count": 128,
+          "digest": "8a7ffe3781bb2b074db580523f82e1860c9af57ed2e413f8bd95f8c7813a751e",
+          "instruction": "pick up the black bowl on the stove and place it on the plate"
+        },
+        "8": {
+          "count": 128,
+          "digest": "47a93e55492c4fa593f55aa9ec58961720213b3367064bb377cbb35d68716570",
+          "instruction": "pick up the black bowl next to the plate and place it on the plate"
+        },
+        "9": {
+          "count": 128,
+          "digest": "952bcde0d86b1e7693885b0c33242606df2c7ae16af7a1577fdc33dad79e0626",
+          "instruction": "pick up the black bowl on the wooden cabinet and place it on the plate"
+        }
+      }
+    },
+    "cam": {
+      "count": 1280,
+      "digest": "587b6407f767c16d8ba4d105829a48c98fa2eb2389e13001fb852bff4afe5fd9",
+      "tasks": {
+        "0": {
+          "count": 128,
+          "digest": "2e861a700a71a22a6b3f0f10bb3bedc513e994b3e4a3e94ac6df7b9b6566d49f",
+          "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate"
+        },
+        "1": {
+          "count": 128,
+          "digest": "1f083b987d8c0d6e8671785a9771d01a0e508655bfe690523b7c92f06e2f2553",
+          "instruction": "pick up the black bowl next to the ramekin and place it on the plate"
+        },
+        "2": {
+          "count": 128,
+          "digest": "7b29c376878fc0bd8aba31eb421131ffa9fc3759d032242ffb52d9df9da70156",
+          "instruction": "pick up the black bowl from table center and place it on the plate"
+        },
+        "3": {
+          "count": 128,
+          "digest": "5fdc6551ddfcb0130ae0915f88e284602837bab13a55e644e5496c4fdefd32c6",
+          "instruction": "pick up the black bowl on the cookie box and place it on the plate"
+        },
+        "4": {
+          "count": 128,
+          "digest": "0a16369e5e60a8730597d34641ddcc7b20557f0d889e0b89d13d0f4318b3fe5a",
+          "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate"
+        },
+        "5": {
+          "count": 128,
+          "digest": "3e571d77420e6cef37c327775218a6adb3bfc9c24566b27b2699d0f0c31c8a45",
+          "instruction": "pick up the black bowl on the ramekin and place it on the plate"
+        },
+        "6": {
+          "count": 128,
+          "digest": "ebc295020ee13bbfe4c6795f9f1c480acce25cb218e9f1d52392c7bc9580044e",
+          "instruction": "pick up the black bowl next to the cookie box and place it on the plate"
+        },
+        "7": {
+          "count": 128,
+          "digest": "e5a8db9372d4fa2e6ec011f8f1632c4ad26b65b4492a94f4e33b8addefc66fb8",
+          "instruction": "pick up the black bowl on the stove and place it on the plate"
+        },
+        "8": {
+          "count": 128,
+          "digest": "b1f11fd06fa30a6cfc9ca583127d42cfb3a7f124ba0b2467a45de62d5abbd03d",
+          "instruction": "pick up the black bowl next to the plate and place it on the plate"
+        },
+        "9": {
+          "count": 128,
+          "digest": "57f7cd4822323386eb16f3f3e074b3c57913d13d598feca06ace912801e1ace0",
+          "instruction": "pick up the black bowl on the wooden cabinet and place it on the plate"
+        }
+      }
+    }
+  },
+  "tensorflow": "2.15.0",
+  "torch": "2.2.0+cu121",
+  "upstream_commit": "23fa0c9c159e2aa04341cdd3e924f44061311060",
+  "vector_sha256": {
+    "blur": "0961d2574de7d551cd4973c0a61f14b864106bcb786bf8f5a4e9223676289c30",
+    "cam": "6482a774c057983afd31c7dd0e046a09b5cbfb90d3d67d93395276859b573aa4"
+  }
+}
