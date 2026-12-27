@@ -1,0 +1,9 @@
+model,split,condition,successes,n,sr,physical_model,aliased
+masked_ties-020,test,blur,177,200,0.885,ties-006,1
+masked_ties-020,test,cam,158,200,0.79,ties-006,1
+masked_ties-020,test,cam+blur,147,200,0.735,ties-006,1
+masked_ties-020,test,clean,194,200,0.97,ties-006,1
+ties-006,test,blur,177,200,0.885,ties-006,0
+ties-006,test,cam,158,200,0.79,ties-006,0
+ties-006,test,cam+blur,147,200,0.735,ties-006,0
+ties-006,test,clean,194,200,0.97,ties-006,0

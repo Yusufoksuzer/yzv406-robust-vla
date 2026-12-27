@@ -37,3 +37,4 @@ logs/
 *.mp4
 *.avi
 *.log
+analysis/figs/

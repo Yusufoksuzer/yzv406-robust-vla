@@ -1,0 +1,401 @@
+model,split,condition,task_id,trial_id,seed,initial_state_id,success,steps,seconds,camera,blur_sigma
+B1,test,clean,0,0,7,0,1,77,5.7,,
+B1,test,cam,0,0,7,0,0,220,12.3,"{""kind"": ""distance"", ""scale"": 1.33702}",
+B1,test,blur,0,0,7,0,0,220,15.0,,3.339517
+B1,test,cam+blur,0,0,7,0,0,220,14.6,"{""kind"": ""distance"", ""scale"": 1.33702}",3.339517
+B1,test,clean,0,1,7,1,0,220,13.0,,
+B1,test,cam,0,1,7,1,0,220,13.5,"{""kind"": ""distance"", ""scale"": 1.510271}",
+B1,test,blur,0,1,7,1,0,220,16.1,,5.861936
+B1,test,cam+blur,0,1,7,1,0,220,16.4,"{""kind"": ""distance"", ""scale"": 1.510271}",5.861936
+B1,test,clean,0,2,7,2,1,81,6.0,,
+B1,test,cam,0,2,7,2,1,81,6.3,"{""kind"": ""orientation"", ""axis"": ""yaw"", ""degrees"": 3.752855}",
+B1,test,blur,0,2,7,2,0,220,16.7,,7.67234
+B1,test,cam+blur,0,2,7,2,0,220,17.1,"{""kind"": ""orientation"", ""axis"": ""yaw"", ""degrees"": 3.752855}",7.67234
+B1,test,clean,0,3,7,3,0,220,13.5,,
+B1,test,cam,0,3,7,3,0,220,15.3,"{""kind"": ""orbit"", ""axis"": ""azimuth"", ""degrees"": 62.453578}",
+B1,test,blur,0,3,7,3,1,72,5.8,,2.470963
+B1,test,cam+blur,0,3,7,3,0,220,15.1,"{""kind"": ""orbit"", ""axis"": ""azimuth"", ""degrees"": 62.453578}",2.470963
+B1,test,clean,0,4,7,4,1,69,5.5,,
+B1,test,cam,0,4,7,4,0,220,14.4,"{""kind"": ""orbit"", ""axis"": ""azimuth"", ""degrees"": 68.42046}",
+B1,test,blur,0,4,7,4,0,220,15.1,,3.016917
+B1,test,cam+blur,0,4,7,4,0,220,16.0,"{""kind"": ""orbit"", ""axis"": ""azimuth"", ""degrees"": 68.42046}",3.016917
+B1,test,clean,0,5,7,5,1,77,5.9,,
+B1,test,cam,0,5,7,5,1,71,5.8,"{""kind"": ""orbit"", ""axis"": ""azimuth"", ""degrees"": -18.036203}",
+B1,test,blur,0,5,7,5,0,220,16.0,,5.939004
+B1,test,cam+blur,0,5,7,5,0,220,16.5,"{""kind"": ""orbit"", ""axis"": ""azimuth"", ""degrees"": -18.036203}",5.939004
+B1,test,clean,0,6,7,6,1,78,5.6,,
+B1,test,cam,0,6,7,6,1,78,6.3,"{""kind"": ""orientation"", ""axis"": ""yaw"", ""degrees"": -4.326792}",
+B1,test,blur,0,6,7,6,0,220,15.7,,2.931471
+B1,test,cam+blur,0,6,7,6,1,79,6.6,"{""kind"": ""orientation"", ""axis"": ""yaw"", ""degrees"": -4.326792}",2.931471
+B1,test,clean,0,7,7,7,1,83,6.1,,
+B1,test,cam,0,7,7,7,0,220,14.0,"{""kind"": ""distance"", ""scale"": 1.408663}",
+B1,test,blur,0,7,7,7,0,220,17.8,,9.973332
+B1,test,cam+blur,0,7,7,7,0,220,18.3,"{""kind"": ""distance"", ""scale"": 1.408663}",9.973332
+B1,test,clean,0,8,7,8,1,86,6.1,,
+B1,test,cam,0,8,7,8,1,70,5.3,"{""kind"": ""orientation"", ""axis"": ""pitch"", ""degrees"": 4.522571}",
+B1,test,blur,0,8,7,8,0,220,15.9,,4.875534
+B1,test,cam+blur,0,8,7,8,0,220,15.9,"{""kind"": ""orientation"", ""axis"": ""pitch"", ""degrees"": 4.522571}",4.875534
+B1,test,clean,0,9,7,9,1,78,5.6,,
+B1,test,cam,0,9,7,9,0,220,13.8,"{""kind"": ""distance"", ""scale"": 1.316151}",
+B1,test,blur,0,9,7,9,0,220,17.0,,7.138229
+B1,test,cam+blur,0,9,7,9,0,220,16.8,"{""kind"": ""distance"", ""scale"": 1.316151}",7.138229
+B1,test,clean,1,0,7,0,1,107,7.5,,
+B1,test,cam,1,0,7,0,1,102,7.3,"{""kind"": ""orientation"", ""axis"": ""roll"", ""degrees"": -3.813172}",
+B1,test,blur,1,0,7,0,1,108,8.0,,1.668832
+B1,test,cam+blur,1,0,7,0,1,190,14.2,"{""kind"": ""orientation"", ""axis"": ""roll"", ""degrees"": -3.813172}",1.668832
+B1,test,clean,1,1,7,1,1,101,7.2,,
+B1,test,cam,1,1,7,1,0,220,13.6,"{""kind"": ""distance"", ""scale"": 1.826154}",
+B1,test,blur,1,1,7,1,0,220,15.8,,6.917345
+B1,test,cam+blur,1,1,7,1,0,220,16.8,"{""kind"": ""distance"", ""scale"": 1.826154}",6.917345
+B1,test,clean,1,2,7,2,1,107,7.9,,
+B1,test,cam,1,2,7,2,0,220,13.4,"{""kind"": ""distance"", ""scale"": 1.621409}",
+B1,test,blur,1,2,7,2,0,220,16.3,,5.738366
+B1,test,cam+blur,1,2,7,2,0,220,15.9,"{""kind"": ""distance"", ""scale"": 1.621409}",5.738366
+B1,test,clean,1,3,7,3,1,102,7.0,,
+B1,test,cam,1,3,7,3,0,220,13.9,"{""kind"": ""orbit"", ""axis"": ""azimuth"", ""degrees"": 19.175659}",
+B1,test,blur,1,3,7,3,0,220,15.5,,4.658713
+B1,test,cam+blur,1,3,7,3,0,220,15.6,"{""kind"": ""orbit"", ""axis"": ""azimuth"", ""degrees"": 19.175659}",4.658713
+B1,test,clean,1,4,7,4,1,106,7.1,,
+B1,test,cam,1,4,7,4,0,220,14.0,"{""kind"": ""orbit"", ""axis"": ""elevation"", ""degrees"": -28.698629}",
+B1,test,blur,1,4,7,4,0,220,16.5,,3.708842
+B1,test,cam+blur,1,4,7,4,0,220,15.5,"{""kind"": ""orbit"", ""axis"": ""elevation"", ""degrees"": -28.698629}",3.708842
+B1,test,clean,1,5,7,5,1,100,6.8,,
+B1,test,cam,1,5,7,5,0,220,14.1,"{""kind"": ""orbit"", ""axis"": ""azimuth"", ""degrees"": -24.091282}",
+B1,test,blur,1,5,7,5,1,95,7.4,,3.301957
+B1,test,cam+blur,1,5,7,5,0,220,15.6,"{""kind"": ""orbit"", ""axis"": ""azimuth"", ""degrees"": -24.091282}",3.301957
+B1,test,clean,1,6,7,6,1,106,7.5,,
+B1,test,cam,1,6,7,6,1,100,7.0,"{""kind"": ""orientation"", ""axis"": ""yaw"", ""degrees"": 4.705182}",
+B1,test,blur,1,6,7,6,0,220,15.9,,5.960527
+B1,test,cam+blur,1,6,7,6,0,220,16.6,"{""kind"": ""orientation"", ""axis"": ""yaw"", ""degrees"": 4.705182}",5.960527
+B1,test,clean,1,7,7,7,1,110,7.7,,
+B1,test,cam,1,7,7,7,0,220,13.9,"{""kind"": ""orbit"", ""axis"": ""elevation"", ""degrees"": -23.223928}",
+B1,test,blur,1,7,7,7,0,220,16.7,,4.250618
+B1,test,cam+blur,1,7,7,7,0,220,15.7,"{""kind"": ""orbit"", ""axis"": ""elevation"", ""degrees"": -23.223928}",4.250618
+B1,test,clean,1,8,7,8,1,99,7.3,,
+B1,test,cam,1,8,7,8,1,182,11.9,"{""kind"": ""orientation"", ""axis"": ""yaw"", ""degrees"": 3.943481}",
+B1,test,blur,1,8,7,8,0,220,16.2,,4.326094
+B1,test,cam+blur,1,8,7,8,0,220,15.9,"{""kind"": ""orientation"", ""axis"": ""yaw"", ""degrees"": 3.943481}",4.326094
+B1,test,clean,1,9,7,9,1,107,7.4,,
+B1,test,cam,1,9,7,9,0,220,13.8,"{""kind"": ""distance"", ""scale"": 1.958136}",
+B1,test,blur,1,9,7,9,0,220,15.6,,4.658496
+B1,test,cam+blur,1,9,7,9,0,220,15.7,"{""kind"": ""distance"", ""scale"": 1.958136}",4.658496
+B1,test,clean,2,0,7,0,1,97,6.8,,
+B1,test,cam,2,0,7,0,0,220,13.7,"{""kind"": ""distance"", ""scale"": 1.171348}",
+B1,test,blur,2,0,7,0,0,220,16.8,,6.390274
+B1,test,cam+blur,2,0,7,0,0,220,16.8,"{""kind"": ""distance"", ""scale"": 1.171348}",6.390274
+B1,test,clean,2,1,7,1,1,93,7.1,,
+B1,test,cam,2,1,7,1,0,220,13.7,"{""kind"": ""distance"", ""scale"": 1.732243}",
+B1,test,blur,2,1,7,1,0,220,15.3,,3.93807
+B1,test,cam+blur,2,1,7,1,0,220,15.5,"{""kind"": ""distance"", ""scale"": 1.732243}",3.93807
+B1,test,clean,2,2,7,2,0,220,15.6,,
+B1,test,cam,2,2,7,2,1,140,9.6,"{""kind"": ""orientation"", ""axis"": ""roll"", ""degrees"": 4.408877}",
+B1,test,blur,2,2,7,2,1,92,7.5,,1.454862
+B1,test,cam+blur,2,2,7,2,0,220,14.8,"{""kind"": ""orientation"", ""axis"": ""roll"", ""degrees"": 4.408877}",1.454862
+B1,test,clean,2,3,7,3,1,83,5.9,,
+B1,test,cam,2,3,7,3,0,220,14.3,"{""kind"": ""orbit"", ""axis"": ""elevation"", ""degrees"": -26.362799}",
+B1,test,blur,2,3,7,3,1,89,7.6,,2.417391
+B1,test,cam+blur,2,3,7,3,0,220,15.3,"{""kind"": ""orbit"", ""axis"": ""elevation"", ""degrees"": -26.362799}",2.417391
+B1,test,clean,2,4,7,4,1,96,6.9,,
+B1,test,cam,2,4,7,4,0,220,13.9,"{""kind"": ""orbit"", ""axis"": ""elevation"", ""degrees"": -23.900671}",
+B1,test,blur,2,4,7,4,0,220,16.9,,7.675747
+B1,test,cam+blur,2,4,7,4,0,220,16.5,"{""kind"": ""orbit"", ""axis"": ""elevation"", ""degrees"": -23.900671}",7.675747
+B1,test,clean,2,5,7,5,1,102,7.3,,
+B1,test,cam,2,5,7,5,0,220,14.6,"{""kind"": ""orbit"", ""axis"": ""elevation"", ""degrees"": -31.386215}",
+B1,test,blur,2,5,7,5,1,86,7.1,,3.957781
+B1,test,cam+blur,2,5,7,5,0,220,16.0,"{""kind"": ""orbit"", ""axis"": ""elevation"", ""degrees"": -31.386215}",3.957781
+B1,test,clean,2,6,7,6,1,99,7.0,,
+B1,test,cam,2,6,7,6,0,220,13.9,"{""kind"": ""orbit"", ""axis"": ""elevation"", ""degrees"": -15.546648}",
+B1,test,blur,2,6,7,6,0,220,15.9,,4.054518
+B1,test,cam+blur,2,6,7,6,0,220,15.7,"{""kind"": ""orbit"", ""axis"": ""elevation"", ""degrees"": -15.546648}",4.054518
+B1,test,clean,2,7,7,7,1,98,7.4,,
+B1,test,cam,2,7,7,7,1,104,7.5,"{""kind"": ""orientation"", ""axis"": ""pitch"", ""degrees"": 3.150535}",
+B1,test,blur,2,7,7,7,1,98,7.5,,2.299335
+B1,test,cam+blur,2,7,7,7,1,107,8.0,"{""kind"": ""orientation"", ""axis"": ""pitch"", ""degrees"": 3.150535}",2.299335
+B1,test,clean,2,8,7,8,1,100,7.0,,
+B1,test,cam,2,8,7,8,1,103,7.9,"{""kind"": ""orientation"", ""axis"": ""roll"", ""degrees"": -6.436988}",
+B1,test,blur,2,8,7,8,1,91,7.2,,3.161685
+B1,test,cam+blur,2,8,7,8,1,99,8.2,"{""kind"": ""orientation"", ""axis"": ""roll"", ""degrees"": -6.436988}",3.161685
+B1,test,clean,2,9,7,9,1,90,6.7,,
+B1,test,cam,2,9,7,9,1,84,6.6,"{""kind"": ""orientation"", ""axis"": ""yaw"", ""degrees"": 4.805393}",
+B1,test,blur,2,9,7,9,0,220,16.8,,7.218118
+B1,test,cam+blur,2,9,7,9,0,220,17.3,"{""kind"": ""orientation"", ""axis"": ""yaw"", ""degrees"": 4.805393}",7.218118
+B1,test,clean,3,0,7,0,1,81,6.4,,
+B1,test,cam,3,0,7,0,0,220,14.5,"{""kind"": ""distance"", ""scale"": 1.818829}",
+B1,test,blur,3,0,7,0,0,220,15.8,,4.884077
+B1,test,cam+blur,3,0,7,0,0,220,16.1,"{""kind"": ""distance"", ""scale"": 1.818829}",4.884077
+B1,test,clean,3,1,7,1,1,81,6.1,,
+B1,test,cam,3,1,7,1,1,106,7.7,"{""kind"": ""orientation"", ""axis"": ""roll"", ""degrees"": 8.291356}",
+B1,test,blur,3,1,7,1,0,220,15.4,,3.824952
+B1,test,cam+blur,3,1,7,1,0,220,16.3,"{""kind"": ""orientation"", ""axis"": ""roll"", ""degrees"": 8.291356}",3.824952
+B1,test,clean,3,2,7,2,0,220,13.5,,
+B1,test,cam,3,2,7,2,0,220,14.3,"{""kind"": ""distance"", ""scale"": 1.564039}",
+B1,test,blur,3,2,7,2,0,220,15.2,,3.956004
+B1,test,cam+blur,3,2,7,2,0,220,16.1,"{""kind"": ""distance"", ""scale"": 1.564039}",3.956004
+B1,test,clean,3,3,7,3,1,85,6.5,,
+B1,test,cam,3,3,7,3,0,220,15.0,"{""kind"": ""orbit"", ""axis"": ""azimuth"", ""degrees"": 28.93258}",
+B1,test,blur,3,3,7,3,1,82,6.6,,1.696165
+B1,test,cam+blur,3,3,7,3,0,220,15.2,"{""kind"": ""orbit"", ""axis"": ""azimuth"", ""degrees"": 28.93258}",1.696165
+B1,test,clean,3,4,7,4,1,80,5.9,,
+B1,test,cam,3,4,7,4,1,82,6.3,"{""kind"": ""distance"", ""scale"": 1.014391}",
+B1,test,blur,3,4,7,4,0,220,15.9,,4.643093
+B1,test,cam+blur,3,4,7,4,0,220,16.6,"{""kind"": ""distance"", ""scale"": 1.014391}",4.643093
+B1,test,clean,3,5,7,5,1,86,6.3,,
+B1,test,cam,3,5,7,5,1,111,8.0,"{""kind"": ""orbit"", ""axis"": ""azimuth"", ""degrees"": 36.82704}",
+B1,test,blur,3,5,7,5,0,220,17.5,,7.184836
+B1,test,cam+blur,3,5,7,5,0,220,17.2,"{""kind"": ""orbit"", ""axis"": ""azimuth"", ""degrees"": 36.82704}",7.184836
+B1,test,clean,3,6,7,6,1,82,6.1,,
+B1,test,cam,3,6,7,6,0,220,14.7,"{""kind"": ""distance"", ""scale"": 1.914354}",
+B1,test,blur,3,6,7,6,0,220,17.5,,9.38114
+B1,test,cam+blur,3,6,7,6,0,220,18.3,"{""kind"": ""distance"", ""scale"": 1.914354}",9.38114
+B1,test,clean,3,7,7,7,1,119,8.1,,
+B1,test,cam,3,7,7,7,0,220,14.2,"{""kind"": ""distance"", ""scale"": 1.872456}",
+B1,test,blur,3,7,7,7,0,220,17.8,,9.789126
+B1,test,cam+blur,3,7,7,7,0,220,18.1,"{""kind"": ""distance"", ""scale"": 1.872456}",9.789126
+B1,test,clean,3,8,7,8,1,82,6.0,,
+B1,test,cam,3,8,7,8,0,220,13.9,"{""kind"": ""orbit"", ""axis"": ""elevation"", ""degrees"": -25.034848}",
+B1,test,blur,3,8,7,8,0,220,17.9,,9.7406
+B1,test,cam+blur,3,8,7,8,0,220,18.7,"{""kind"": ""orbit"", ""axis"": ""elevation"", ""degrees"": -25.034848}",9.7406
+B1,test,clean,3,9,7,9,1,80,6.0,,
+B1,test,cam,3,9,7,9,1,93,6.9,"{""kind"": ""distance"", ""scale"": 1.069021}",
+B1,test,blur,3,9,7,9,0,220,18.2,,9.568424
+B1,test,cam+blur,3,9,7,9,0,220,18.0,"{""kind"": ""distance"", ""scale"": 1.069021}",9.568424
+B1,test,clean,4,0,7,0,0,220,14.5,,
+B1,test,cam,4,0,7,0,1,113,8.2,"{""kind"": ""orientation"", ""axis"": ""pitch"", ""degrees"": 3.209539}",
+B1,test,blur,4,0,7,0,0,220,18.3,,8.721547
+B1,test,cam+blur,4,0,7,0,0,220,18.3,"{""kind"": ""orientation"", ""axis"": ""pitch"", ""degrees"": 3.209539}",8.721547
+B1,test,clean,4,1,7,1,1,130,9.2,,
+B1,test,cam,4,1,7,1,0,220,14.8,"{""kind"": ""distance"", ""scale"": 1.959714}",
+B1,test,blur,4,1,7,1,0,220,16.3,,3.422854
+B1,test,cam+blur,4,1,7,1,0,220,16.0,"{""kind"": ""distance"", ""scale"": 1.959714}",3.422854
+B1,test,clean,4,2,7,2,1,119,8.2,,
+B1,test,cam,4,2,7,2,0,220,14.8,"{""kind"": ""distance"", ""scale"": 1.669413}",
+B1,test,blur,4,2,7,2,0,220,17.7,,9.340755
+B1,test,cam+blur,4,2,7,2,0,220,18.5,"{""kind"": ""distance"", ""scale"": 1.669413}",9.340755
+B1,test,clean,4,3,7,3,1,127,8.7,,
+B1,test,cam,4,3,7,3,1,122,9.1,"{""kind"": ""orientation"", ""axis"": ""yaw"", ""degrees"": -2.854299}",
+B1,test,blur,4,3,7,3,0,220,16.6,,3.460316
+B1,test,cam+blur,4,3,7,3,0,220,17.4,"{""kind"": ""orientation"", ""axis"": ""yaw"", ""degrees"": -2.854299}",3.460316
+B1,test,clean,4,4,7,4,1,120,8.5,,
+B1,test,cam,4,4,7,4,0,220,14.6,"{""kind"": ""orbit"", ""axis"": ""elevation"", ""degrees"": -24.376766}",
+B1,test,blur,4,4,7,4,0,220,17.0,,4.326239
+B1,test,cam+blur,4,4,7,4,0,220,16.5,"{""kind"": ""orbit"", ""axis"": ""elevation"", ""degrees"": -24.376766}",4.326239
+B1,test,clean,4,5,7,5,1,125,8.4,,
+B1,test,cam,4,5,7,5,0,220,15.0,"{""kind"": ""distance"", ""scale"": 1.252044}",
+B1,test,blur,4,5,7,5,0,220,16.2,,2.991825
+B1,test,cam+blur,4,5,7,5,0,220,16.3,"{""kind"": ""distance"", ""scale"": 1.252044}",2.991825
+B1,test,clean,4,6,7,6,1,120,8.5,,
+B1,test,cam,4,6,7,6,0,220,15.4,"{""kind"": ""orbit"", ""axis"": ""elevation"", ""degrees"": -25.830576}",
+B1,test,blur,4,6,7,6,0,220,16.4,,4.940792
+B1,test,cam+blur,4,6,7,6,0,220,16.8,"{""kind"": ""orbit"", ""axis"": ""elevation"", ""degrees"": -25.830576}",4.940792
+B1,test,clean,4,7,7,7,1,126,8.8,,
+B1,test,cam,4,7,7,7,0,220,14.5,"{""kind"": ""distance"", ""scale"": 1.357244}",
+B1,test,blur,4,7,7,7,0,220,17.7,,9.452
+B1,test,cam+blur,4,7,7,7,0,220,18.5,"{""kind"": ""distance"", ""scale"": 1.357244}",9.452
+B1,test,clean,4,8,7,8,1,115,8.2,,
+B1,test,cam,4,8,7,8,0,220,14.6,"{""kind"": ""distance"", ""scale"": 1.355456}",
+B1,test,blur,4,8,7,8,0,220,16.6,,3.830532
+B1,test,cam+blur,4,8,7,8,0,220,16.3,"{""kind"": ""distance"", ""scale"": 1.355456}",3.830532
+B1,test,clean,4,9,7,9,1,127,9.3,,
+B1,test,cam,4,9,7,9,1,113,8.3,"{""kind"": ""orientation"", ""axis"": ""yaw"", ""degrees"": -2.573005}",
+B1,test,blur,4,9,7,9,0,220,16.5,,3.44302
+B1,test,cam+blur,4,9,7,9,0,220,16.8,"{""kind"": ""orientation"", ""axis"": ""yaw"", ""degrees"": -2.573005}",3.44302
+B1,test,clean,5,0,7,0,1,91,7.0,,
+B1,test,cam,5,0,7,0,0,220,14.8,"{""kind"": ""distance"", ""scale"": 1.102141}",
+B1,test,blur,5,0,7,0,0,220,16.2,,3.894975
+B1,test,cam+blur,5,0,7,0,0,220,16.9,"{""kind"": ""distance"", ""scale"": 1.102141}",3.894975
+B1,test,clean,5,1,7,1,1,97,7.1,,
+B1,test,cam,5,1,7,1,1,95,7.0,"{""kind"": ""orientation"", ""axis"": ""roll"", ""degrees"": -2.753619}",
+B1,test,blur,5,1,7,1,0,220,16.5,,5.488802
+B1,test,cam+blur,5,1,7,1,0,220,16.7,"{""kind"": ""orientation"", ""axis"": ""roll"", ""degrees"": -2.753619}",5.488802
+B1,test,clean,5,2,7,2,1,92,6.8,,
+B1,test,cam,5,2,7,2,1,84,7.0,"{""kind"": ""orientation"", ""axis"": ""pitch"", ""degrees"": -3.335964}",
+B1,test,blur,5,2,7,2,0,220,15.5,,3.479018
+B1,test,cam+blur,5,2,7,2,0,220,16.7,"{""kind"": ""orientation"", ""axis"": ""pitch"", ""degrees"": -3.335964}",3.479018
+B1,test,clean,5,3,7,3,1,92,7.0,,
+B1,test,cam,5,3,7,3,0,220,14.5,"{""kind"": ""orientation"", ""axis"": ""pitch"", ""degrees"": 2.845153}",
+B1,test,blur,5,3,7,3,0,220,15.9,,4.104113
+B1,test,cam+blur,5,3,7,3,0,220,16.5,"{""kind"": ""orientation"", ""axis"": ""pitch"", ""degrees"": 2.845153}",4.104113
+B1,test,clean,5,4,7,4,1,97,7.2,,
+B1,test,cam,5,4,7,4,0,220,14.8,"{""kind"": ""orbit"", ""axis"": ""elevation"", ""degrees"": -22.590885}",
+B1,test,blur,5,4,7,4,0,220,17.3,,7.658159
+B1,test,cam+blur,5,4,7,4,0,220,17.5,"{""kind"": ""orbit"", ""axis"": ""elevation"", ""degrees"": -22.590885}",7.658159
+B1,test,clean,5,5,7,5,1,92,6.7,,
+B1,test,cam,5,5,7,5,0,220,14.3,"{""kind"": ""orientation"", ""axis"": ""pitch"", ""degrees"": -4.850708}",
+B1,test,blur,5,5,7,5,1,90,7.4,,1.53311
+B1,test,cam+blur,5,5,7,5,0,220,15.9,"{""kind"": ""orientation"", ""axis"": ""pitch"", ""degrees"": -4.850708}",1.53311
+B1,test,clean,5,6,7,6,1,93,6.6,,
+B1,test,cam,5,6,7,6,0,220,14.3,"{""kind"": ""distance"", ""scale"": 1.995694}",
+B1,test,blur,5,6,7,6,0,220,16.0,,3.958709
+B1,test,cam+blur,5,6,7,6,0,220,16.4,"{""kind"": ""distance"", ""scale"": 1.995694}",3.958709
+B1,test,clean,5,7,7,7,1,87,6.3,,
+B1,test,cam,5,7,7,7,0,220,14.9,"{""kind"": ""distance"", ""scale"": 1.65235}",
+B1,test,blur,5,7,7,7,0,220,17.4,,8.062834
+B1,test,cam+blur,5,7,7,7,0,220,18.3,"{""kind"": ""distance"", ""scale"": 1.65235}",8.062834
+B1,test,clean,5,8,7,8,1,87,6.5,,
+B1,test,cam,5,8,7,8,0,220,14.7,"{""kind"": ""distance"", ""scale"": 1.524639}",
+B1,test,blur,5,8,7,8,0,220,17.4,,6.806444
+B1,test,cam+blur,5,8,7,8,0,220,17.6,"{""kind"": ""distance"", ""scale"": 1.524639}",6.806444
+B1,test,clean,5,9,7,9,1,91,6.7,,
+B1,test,cam,5,9,7,9,1,113,8.4,"{""kind"": ""orbit"", ""axis"": ""elevation"", ""degrees"": -17.802753}",
+B1,test,blur,5,9,7,9,0,220,16.0,,4.137471
+B1,test,cam+blur,5,9,7,9,0,220,16.4,"{""kind"": ""orbit"", ""axis"": ""elevation"", ""degrees"": -17.802753}",4.137471
+B1,test,clean,6,0,7,0,1,104,7.5,,
+B1,test,cam,6,0,7,0,1,112,8.1,"{""kind"": ""orientation"", ""axis"": ""yaw"", ""degrees"": -2.688168}",
+B1,test,blur,6,0,7,0,1,101,7.8,,1.895716
+B1,test,cam+blur,6,0,7,0,1,99,8.1,"{""kind"": ""orientation"", ""axis"": ""yaw"", ""degrees"": -2.688168}",1.895716
+B1,test,clean,6,1,7,1,1,102,7.2,,
+B1,test,cam,6,1,7,1,1,102,7.0,"{""kind"": ""orientation"", ""axis"": ""yaw"", ""degrees"": -2.813259}",
+B1,test,blur,6,1,7,1,0,220,16.4,,7.390397
+B1,test,cam+blur,6,1,7,1,0,220,17.2,"{""kind"": ""orientation"", ""axis"": ""yaw"", ""degrees"": -2.813259}",7.390397
+B1,test,clean,6,2,7,2,1,101,7.7,,
+B1,test,cam,6,2,7,2,0,220,14.2,"{""kind"": ""distance"", ""scale"": 1.160015}",
+B1,test,blur,6,2,7,2,1,95,7.1,,1.644056
+B1,test,cam+blur,6,2,7,2,1,157,11.5,"{""kind"": ""distance"", ""scale"": 1.160015}",1.644056
+B1,test,clean,6,3,7,3,1,99,7.1,,
+B1,test,cam,6,3,7,3,0,220,14.0,"{""kind"": ""distance"", ""scale"": 1.478834}",
+B1,test,blur,6,3,7,3,0,220,15.9,,5.874042
+B1,test,cam+blur,6,3,7,3,0,220,16.4,"{""kind"": ""distance"", ""scale"": 1.478834}",5.874042
+B1,test,clean,6,4,7,4,1,98,7.2,,
+B1,test,cam,6,4,7,4,1,96,7.1,"{""kind"": ""orientation"", ""axis"": ""pitch"", ""degrees"": -2.284558}",
+B1,test,blur,6,4,7,4,0,220,15.5,,5.287225
+B1,test,cam+blur,6,4,7,4,0,220,16.0,"{""kind"": ""orientation"", ""axis"": ""pitch"", ""degrees"": -2.284558}",5.287225
+B1,test,clean,6,5,7,5,1,110,7.6,,
+B1,test,cam,6,5,7,5,0,220,13.8,"{""kind"": ""distance"", ""scale"": 1.561066}",
+B1,test,blur,6,5,7,5,0,220,17.0,,7.985723
+B1,test,cam+blur,6,5,7,5,0,220,17.3,"{""kind"": ""distance"", ""scale"": 1.561066}",7.985723
+B1,test,clean,6,6,7,6,1,114,8.1,,
+B1,test,cam,6,6,7,6,0,220,13.7,"{""kind"": ""distance"", ""scale"": 1.358234}",
+B1,test,blur,6,6,7,6,0,220,15.4,,4.049558
+B1,test,cam+blur,6,6,7,6,0,220,15.9,"{""kind"": ""distance"", ""scale"": 1.358234}",4.049558
+B1,test,clean,6,7,7,7,1,100,7.7,,
+B1,test,cam,6,7,7,7,0,220,14.0,"{""kind"": ""orbit"", ""axis"": ""azimuth"", ""degrees"": 71.783588}",
+B1,test,blur,6,7,7,7,0,220,17.6,,9.857272
+B1,test,cam+blur,6,7,7,7,0,220,17.8,"{""kind"": ""orbit"", ""axis"": ""azimuth"", ""degrees"": 71.783588}",9.857272
+B1,test,clean,6,8,7,8,1,112,7.6,,
+B1,test,cam,6,8,7,8,0,220,13.8,"{""kind"": ""orbit"", ""axis"": ""azimuth"", ""degrees"": -48.170654}",
+B1,test,blur,6,8,7,8,0,220,16.4,,7.270503
+B1,test,cam+blur,6,8,7,8,0,220,17.2,"{""kind"": ""orbit"", ""axis"": ""azimuth"", ""degrees"": -48.170654}",7.270503
+B1,test,clean,6,9,7,9,1,102,7.0,,
+B1,test,cam,6,9,7,9,0,220,14.5,"{""kind"": ""orbit"", ""axis"": ""azimuth"", ""degrees"": 26.123458}",
+B1,test,blur,6,9,7,9,0,220,16.9,,8.4787
+B1,test,cam+blur,6,9,7,9,0,220,16.9,"{""kind"": ""orbit"", ""axis"": ""azimuth"", ""degrees"": 26.123458}",8.4787
+B1,test,clean,7,0,7,0,1,114,8.6,,
+B1,test,cam,7,0,7,0,1,115,8.4,"{""kind"": ""orientation"", ""axis"": ""yaw"", ""degrees"": 3.567577}",
+B1,test,blur,7,0,7,0,1,119,9.4,,1.243037
+B1,test,cam+blur,7,0,7,0,1,116,8.8,"{""kind"": ""orientation"", ""axis"": ""yaw"", ""degrees"": 3.567577}",1.243037
+B1,test,clean,7,1,7,1,1,111,8.5,,
+B1,test,cam,7,1,7,1,0,220,14.0,"{""kind"": ""distance"", ""scale"": 1.601195}",
+B1,test,blur,7,1,7,1,1,98,7.3,,2.199806
+B1,test,cam+blur,7,1,7,1,0,220,15.6,"{""kind"": ""distance"", ""scale"": 1.601195}",2.199806
+B1,test,clean,7,2,7,2,1,114,8.4,,
+B1,test,cam,7,2,7,2,0,220,14.2,"{""kind"": ""orbit"", ""axis"": ""azimuth"", ""degrees"": 48.317715}",
+B1,test,blur,7,2,7,2,0,220,15.3,,3.00431
+B1,test,cam+blur,7,2,7,2,0,220,15.9,"{""kind"": ""orbit"", ""axis"": ""azimuth"", ""degrees"": 48.317715}",3.00431
+B1,test,clean,7,3,7,3,1,111,8.0,,
+B1,test,cam,7,3,7,3,1,118,9.0,"{""kind"": ""orientation"", ""axis"": ""roll"", ""degrees"": 2.434538}",
+B1,test,blur,7,3,7,3,0,220,17.3,,8.302914
+B1,test,cam+blur,7,3,7,3,0,220,18.1,"{""kind"": ""orientation"", ""axis"": ""roll"", ""degrees"": 2.434538}",8.302914
+B1,test,clean,7,4,7,4,1,119,8.6,,
+B1,test,cam,7,4,7,4,0,220,14.8,"{""kind"": ""distance"", ""scale"": 1.764223}",
+B1,test,blur,7,4,7,4,0,220,16.7,,5.748749
+B1,test,cam+blur,7,4,7,4,0,220,17.6,"{""kind"": ""distance"", ""scale"": 1.764223}",5.748749
+B1,test,clean,7,5,7,5,1,116,8.5,,
+B1,test,cam,7,5,7,5,1,112,8.5,"{""kind"": ""orientation"", ""axis"": ""roll"", ""degrees"": 3.221279}",
+B1,test,blur,7,5,7,5,0,220,17.7,,8.825969
+B1,test,cam+blur,7,5,7,5,0,220,17.8,"{""kind"": ""orientation"", ""axis"": ""roll"", ""degrees"": 3.221279}",8.825969
+B1,test,clean,7,6,7,6,1,117,8.1,,
+B1,test,cam,7,6,7,6,1,113,8.6,"{""kind"": ""orientation"", ""axis"": ""yaw"", ""degrees"": -2.009182}",
+B1,test,blur,7,6,7,6,0,220,16.8,,7.843324
+B1,test,cam+blur,7,6,7,6,0,220,17.8,"{""kind"": ""orientation"", ""axis"": ""yaw"", ""degrees"": -2.009182}",7.843324
+B1,test,clean,7,7,7,7,1,111,8.0,,
+B1,test,cam,7,7,7,7,0,220,14.9,"{""kind"": ""distance"", ""scale"": 1.135189}",
+B1,test,blur,7,7,7,7,0,220,15.4,,2.944573
+B1,test,cam+blur,7,7,7,7,0,220,16.0,"{""kind"": ""distance"", ""scale"": 1.135189}",2.944573
+B1,test,clean,7,8,7,8,1,124,8.9,,
+B1,test,cam,7,8,7,8,0,220,14.5,"{""kind"": ""orbit"", ""axis"": ""azimuth"", ""degrees"": 66.695559}",
+B1,test,blur,7,8,7,8,0,220,16.4,,4.827664
+B1,test,cam+blur,7,8,7,8,0,220,16.7,"{""kind"": ""orbit"", ""axis"": ""azimuth"", ""degrees"": 66.695559}",4.827664
+B1,test,clean,7,9,7,9,1,116,8.6,,
+B1,test,cam,7,9,7,9,0,220,14.9,"{""kind"": ""orbit"", ""axis"": ""azimuth"", ""degrees"": -29.571141}",
+B1,test,blur,7,9,7,9,0,220,17.6,,9.87233
+B1,test,cam+blur,7,9,7,9,0,220,18.5,"{""kind"": ""orbit"", ""axis"": ""azimuth"", ""degrees"": -29.571141}",9.87233
+B1,test,clean,8,0,7,0,1,91,6.5,,
+B1,test,cam,8,0,7,0,1,96,7.0,"{""kind"": ""orientation"", ""axis"": ""yaw"", ""degrees"": -3.409254}",
+B1,test,blur,8,0,7,0,0,220,17.8,,9.819074
+B1,test,cam+blur,8,0,7,0,0,220,17.7,"{""kind"": ""orientation"", ""axis"": ""yaw"", ""degrees"": -3.409254}",9.819074
+B1,test,clean,8,1,7,1,1,94,6.8,,
+B1,test,cam,8,1,7,1,0,220,13.8,"{""kind"": ""distance"", ""scale"": 1.287866}",
+B1,test,blur,8,1,7,1,0,220,15.9,,4.565577
+B1,test,cam+blur,8,1,7,1,0,220,15.8,"{""kind"": ""distance"", ""scale"": 1.287866}",4.565577
+B1,test,clean,8,2,7,2,1,92,6.7,,
+B1,test,cam,8,2,7,2,1,96,7.0,"{""kind"": ""orientation"", ""axis"": ""pitch"", ""degrees"": 2.016911}",
+B1,test,blur,8,2,7,2,0,220,17.3,,9.256721
+B1,test,cam+blur,8,2,7,2,0,220,17.6,"{""kind"": ""orientation"", ""axis"": ""pitch"", ""degrees"": 2.016911}",9.256721
+B1,test,clean,8,3,7,3,1,95,6.9,,
+B1,test,cam,8,3,7,3,0,220,13.8,"{""kind"": ""distance"", ""scale"": 1.839622}",
+B1,test,blur,8,3,7,3,1,90,7.3,,2.670519
+B1,test,cam+blur,8,3,7,3,0,220,15.1,"{""kind"": ""distance"", ""scale"": 1.839622}",2.670519
+B1,test,clean,8,4,7,4,0,220,13.7,,
+B1,test,cam,8,4,7,4,1,93,6.9,"{""kind"": ""distance"", ""scale"": 1.054546}",
+B1,test,blur,8,4,7,4,0,220,17.0,,7.950248
+B1,test,cam+blur,8,4,7,4,0,220,17.6,"{""kind"": ""distance"", ""scale"": 1.054546}",7.950248
+B1,test,clean,8,5,7,5,1,86,6.2,,
+B1,test,cam,8,5,7,5,0,220,14.5,"{""kind"": ""orbit"", ""axis"": ""elevation"", ""degrees"": -23.216451}",
+B1,test,blur,8,5,7,5,0,220,15.3,,4.13655
+B1,test,cam+blur,8,5,7,5,0,220,15.5,"{""kind"": ""orbit"", ""axis"": ""elevation"", ""degrees"": -23.216451}",4.13655
+B1,test,clean,8,6,7,6,1,90,6.6,,
+B1,test,cam,8,6,7,6,1,94,6.7,"{""kind"": ""orientation"", ""axis"": ""yaw"", ""degrees"": 2.655626}",
+B1,test,blur,8,6,7,6,0,220,16.7,,6.505466
+B1,test,cam+blur,8,6,7,6,0,220,17.1,"{""kind"": ""orientation"", ""axis"": ""yaw"", ""degrees"": 2.655626}",6.505466
+B1,test,clean,8,7,7,7,1,97,7.4,,
+B1,test,cam,8,7,7,7,1,99,7.5,"{""kind"": ""distance"", ""scale"": 1.081791}",
+B1,test,blur,8,7,7,7,0,220,16.0,,3.747607
+B1,test,cam+blur,8,7,7,7,0,220,15.7,"{""kind"": ""distance"", ""scale"": 1.081791}",3.747607
+B1,test,clean,8,8,7,8,1,114,8.1,,
+B1,test,cam,8,8,7,8,1,102,7.5,"{""kind"": ""orientation"", ""axis"": ""roll"", ""degrees"": 2.954885}",
+B1,test,blur,8,8,7,8,0,220,16.7,,7.067022
+B1,test,cam+blur,8,8,7,8,0,220,17.6,"{""kind"": ""orientation"", ""axis"": ""roll"", ""degrees"": 2.954885}",7.067022
+B1,test,clean,8,9,7,9,1,86,6.3,,
+B1,test,cam,8,9,7,9,0,220,15.0,"{""kind"": ""orbit"", ""axis"": ""azimuth"", ""degrees"": 54.193886}",
+B1,test,blur,8,9,7,9,0,220,16.4,,5.233873
+B1,test,cam+blur,8,9,7,9,0,220,16.9,"{""kind"": ""orbit"", ""axis"": ""azimuth"", ""degrees"": 54.193886}",5.233873
+B1,test,clean,9,0,7,0,1,112,7.6,,
+B1,test,cam,9,0,7,0,0,220,14.4,"{""kind"": ""orientation"", ""axis"": ""yaw"", ""degrees"": -3.672011}",
+B1,test,blur,9,0,7,0,0,220,17.2,,7.523982
+B1,test,cam+blur,9,0,7,0,0,220,17.3,"{""kind"": ""orientation"", ""axis"": ""yaw"", ""degrees"": -3.672011}",7.523982
+B1,test,clean,9,1,7,1,1,122,8.6,,
+B1,test,cam,9,1,7,1,0,220,14.4,"{""kind"": ""orbit"", ""axis"": ""elevation"", ""degrees"": -18.846781}",
+B1,test,blur,9,1,7,1,1,123,9.1,,1.764037
+B1,test,cam+blur,9,1,7,1,0,220,15.1,"{""kind"": ""orbit"", ""axis"": ""elevation"", ""degrees"": -18.846781}",1.764037
+B1,test,clean,9,2,7,2,1,120,8.4,,
+B1,test,cam,9,2,7,2,1,111,7.8,"{""kind"": ""orientation"", ""axis"": ""yaw"", ""degrees"": -2.679674}",
+B1,test,blur,9,2,7,2,0,220,16.4,,5.324082
+B1,test,cam+blur,9,2,7,2,0,220,16.0,"{""kind"": ""orientation"", ""axis"": ""yaw"", ""degrees"": -2.679674}",5.324082
+B1,test,clean,9,3,7,3,1,114,8.0,,
+B1,test,cam,9,3,7,3,1,111,8.0,"{""kind"": ""orientation"", ""axis"": ""pitch"", ""degrees"": -4.843002}",
+B1,test,blur,9,3,7,3,0,220,16.8,,6.808227
+B1,test,cam+blur,9,3,7,3,0,220,17.0,"{""kind"": ""orientation"", ""axis"": ""pitch"", ""degrees"": -4.843002}",6.808227
+B1,test,clean,9,4,7,4,1,115,8.1,,
+B1,test,cam,9,4,7,4,0,220,14.6,"{""kind"": ""orbit"", ""axis"": ""elevation"", ""degrees"": -15.140536}",
+B1,test,blur,9,4,7,4,0,220,15.5,,3.306105
+B1,test,cam+blur,9,4,7,4,0,220,15.7,"{""kind"": ""orbit"", ""axis"": ""elevation"", ""degrees"": -15.140536}",3.306105
+B1,test,clean,9,5,7,5,1,113,8.1,,
+B1,test,cam,9,5,7,5,1,112,8.2,"{""kind"": ""orientation"", ""axis"": ""roll"", ""degrees"": 4.308647}",
+B1,test,blur,9,5,7,5,1,112,8.5,,1.081334
+B1,test,cam+blur,9,5,7,5,1,112,8.9,"{""kind"": ""orientation"", ""axis"": ""roll"", ""degrees"": 4.308647}",1.081334
+B1,test,clean,9,6,7,6,0,220,14.1,,
+B1,test,cam,9,6,7,6,0,220,14.6,"{""kind"": ""orbit"", ""axis"": ""elevation"", ""degrees"": -30.017239}",
+B1,test,blur,9,6,7,6,0,220,17.0,,7.435835
+B1,test,cam+blur,9,6,7,6,0,220,17.0,"{""kind"": ""orbit"", ""axis"": ""elevation"", ""degrees"": -30.017239}",7.435835
+B1,test,clean,9,7,7,7,1,119,8.4,,
+B1,test,cam,9,7,7,7,0,220,14.5,"{""kind"": ""distance"", ""scale"": 1.530409}",
+B1,test,blur,9,7,7,7,1,122,9.0,,1.247154
+B1,test,cam+blur,9,7,7,7,0,220,15.2,"{""kind"": ""distance"", ""scale"": 1.530409}",1.247154
+B1,test,clean,9,8,7,8,1,120,8.4,,
+B1,test,cam,9,8,7,8,1,128,9.2,"{""kind"": ""orientation"", ""axis"": ""pitch"", ""degrees"": 2.032885}",
+B1,test,blur,9,8,7,8,0,220,16.3,,5.116808
+B1,test,cam+blur,9,8,7,8,0,220,16.5,"{""kind"": ""orientation"", ""axis"": ""pitch"", ""degrees"": 2.032885}",5.116808
+B1,test,clean,9,9,7,9,1,118,8.4,,
+B1,test,cam,9,9,7,9,0,220,14.2,"{""kind"": ""orbit"", ""axis"": ""azimuth"", ""degrees"": 32.48476}",
+B1,test,blur,9,9,7,9,0,220,15.5,,3.570319
+B1,test,cam+blur,9,9,7,9,0,220,15.8,"{""kind"": ""orbit"", ""axis"": ""azimuth"", ""degrees"": 32.48476}",3.570319
