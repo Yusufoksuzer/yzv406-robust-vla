@@ -1,0 +1,18 @@
+{
+  "aliased": 0,
+  "blur_sigma": "",
+  "blur_views": "",
+  "camera": "",
+  "condition": "clean",
+  "initial_state_id": 19,
+  "initial_state_sha256": "23860c5c4383c1ac9b96c1c0b3f32cb4d00e4c5930228f075e5d626ec00ae16b",
+  "model": "masked_ta-015",
+  "physical_model": "masked_ta-015",
+  "seconds": 7.675,
+  "seed": 7,
+  "split": "test",
+  "steps": 85,
+  "success": 1,
+  "task_id": 2,
+  "trial_id": 19
+}

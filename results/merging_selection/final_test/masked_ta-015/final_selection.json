@@ -1,0 +1,117 @@
+{
+  "adapter_sha256": {
+    "blur": "af4ed0834ead557514aee56854fc6686559388715374be51d1510f26323eb5cb",
+    "cam": "25b1b972583c0d04ed5efb16170844195bf30eb9a2e0492a9b73134821c4719f"
+  },
+  "base_id": "3194b2813c3f31d144289ec4f07759b0fc522d539f7afc0ba77eaac6a37b7580",
+  "libero_commit": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+  "models": {
+    "average-000": {
+      "config": {
+        "alpha": 1.0,
+        "density": 1.0,
+        "id": "average-000",
+        "method": "average",
+        "threshold": null
+      },
+      "mask_density": null,
+      "nonzero_delta": 357826541,
+      "primary": true,
+      "representative": "average-000",
+      "validation_blur": 0.89,
+      "validation_cam": 0.75
+    },
+    "masked_ta-015": {
+      "config": {
+        "alpha": 1.25,
+        "density": 1.0,
+        "id": "masked_ta-015",
+        "method": "masked_ta",
+        "threshold": 3.0
+      },
+      "mask_density": 0.4166975335760431,
+      "nonzero_delta": 149105445,
+      "primary": true,
+      "representative": "masked_ta-015",
+      "validation_blur": 0.82,
+      "validation_cam": 0.77
+    },
+    "masked_ties-020": {
+      "config": {
+        "alpha": 1.0,
+        "density": 0.2,
+        "id": "masked_ties-020",
+        "method": "masked_ties",
+        "threshold": 1.5
+      },
+      "mask_density": 0.3533701355204041,
+      "nonzero_delta": 126445220,
+      "primary": true,
+      "representative": "ties-006",
+      "validation_blur": 0.89,
+      "validation_cam": 0.81
+    },
+    "masked_ties-021": {
+      "config": {
+        "alpha": 1.0,
+        "density": 0.2,
+        "id": "masked_ties-021",
+        "method": "masked_ties",
+        "threshold": 3.0
+      },
+      "mask_density": 0.35327579931461767,
+      "nonzero_delta": 126411464,
+      "primary": false,
+      "representative": "masked_ties-021",
+      "validation_blur": 0.89,
+      "validation_cam": 0.76
+    },
+    "ta-001": {
+      "config": {
+        "alpha": 0.5,
+        "density": 1.0,
+        "id": "ta-001",
+        "method": "ta",
+        "threshold": null
+      },
+      "mask_density": null,
+      "nonzero_delta": 357826541,
+      "primary": true,
+      "representative": "average-000",
+      "validation_blur": 0.89,
+      "validation_cam": 0.75
+    },
+    "ties-006": {
+      "config": {
+        "alpha": 1.0,
+        "density": 0.2,
+        "id": "ties-006",
+        "method": "ties",
+        "threshold": null
+      },
+      "mask_density": null,
+      "nonzero_delta": 126445220,
+      "primary": true,
+      "representative": "ties-006",
+      "validation_blur": 0.89,
+      "validation_cam": 0.81
+    }
+  },
+  "repo_commit": "08df70098e99f5006a5d5d32b56ea23e0e1b9447",
+  "schema": "final_test_v1",
+  "upstream_commit": "23fa0c9c159e2aa04341cdd3e924f44061311060",
+  "validation": {
+    "logical_completed": 1800,
+    "physical_completed": 1400,
+    "selection_metric": "mean_cam_blur_success",
+    "states": [
+      20,
+      29
+    ],
+    "trials": 10
+  },
+  "vector_sha256": {
+    "blur": "0961d2574de7d551cd4973c0a61f14b864106bcb786bf8f5a4e9223676289c30",
+    "cam": "6482a774c057983afd31c7dd0e046a09b5cbfb90d3d67d93395276859b573aa4"
+  }
+}

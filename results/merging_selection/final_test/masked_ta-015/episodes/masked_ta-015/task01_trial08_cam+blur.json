@@ -1,0 +1,18 @@
+{
+  "aliased": 0,
+  "blur_sigma": 4.326094,
+  "blur_views": "[\"image\"]",
+  "camera": "{\"axis\": \"yaw\", \"degrees\": 3.943481, \"kind\": \"orientation\"}",
+  "condition": "cam+blur",
+  "initial_state_id": 8,
+  "initial_state_sha256": "d5e9a008d6a5e495237b7e587e9517e085b12ed96b42eb5ad04d5b6aac3d2bd3",
+  "model": "masked_ta-015",
+  "physical_model": "masked_ta-015",
+  "seconds": 10.212,
+  "seed": 7,
+  "split": "test",
+  "steps": 106,
+  "success": 1,
+  "task_id": 1,
+  "trial_id": 8
+}

@@ -1,0 +1,18 @@
+{
+  "aliased": 0,
+  "blur_sigma": 9.568424,
+  "blur_views": "[\"image\"]",
+  "camera": "{\"kind\": \"distance\", \"scale\": 1.069021}",
+  "condition": "cam+blur",
+  "initial_state_id": 9,
+  "initial_state_sha256": "88791bd02fbed7970a1e2c45188262b6f949b09802cccb9c4d4b0c6d9a949ac9",
+  "model": "masked_ta-015",
+  "physical_model": "masked_ta-015",
+  "seconds": 22.405,
+  "seed": 7,
+  "split": "test",
+  "steps": 220,
+  "success": 0,
+  "task_id": 3,
+  "trial_id": 9
+}

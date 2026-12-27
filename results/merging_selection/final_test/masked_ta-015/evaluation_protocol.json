@@ -1,0 +1,58 @@
+{
+  "conditions": [
+    "clean",
+    "cam",
+    "blur",
+    "cam+blur"
+  ],
+  "config_sha256": "61574ab78233f23c9ebe9e904707da5fb37379cb2b9735638850e4b28a6c82d2",
+  "driver_sha256": "7d1f580cba995c6931993dc62818b1425fdaf01adb572fe241cda0c9aeba9a66",
+  "environment_reset_seed": 0,
+  "equivalence_sha256": "e2b56d6aea047b9292befd905ad401cf4826aaed86d070a36046bc7de21395dc",
+  "eval_stream": 1000,
+  "gpu": "NVIDIA L4",
+  "harness_sha256": "da4b4bb41021117142e48c0f7fc53a78ba25ee8f194e2781a7f1bad94d18b199",
+  "libero_commit": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+  "official_libero_plus": false,
+  "precision": "bfloat16",
+  "renderer": {
+    "renderer": "NVIDIA L4/PCIe/SSE2",
+    "vendor": "NVIDIA Corporation",
+    "version": "4.6.0 NVIDIA 580.82.07"
+  },
+  "repo_commit": "08df70098e99f5006a5d5d32b56ea23e0e1b9447",
+  "representatives": [
+    "masked_ta-015"
+  ],
+  "scenario_plan_sha256": "b11952b58dd3074dbdda252953f985a095dab7362985d5c779742bdef4b0dc81",
+  "seed": 7,
+  "selection_sha256": "119c36e95ddc8b815b644c48097d131c7caca6be9b5bd8d36928c26f19fb6d66",
+  "split": "test",
+  "suite": "libero_spatial",
+  "tasks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "trials": 20,
+  "upstream_commit": "23fa0c9c159e2aa04341cdd3e924f44061311060",
+  "versions": {
+    "PyOpenGL": "4.0.0",
+    "imageio": "2.38.0",
+    "mujoco": "3.2.3",
+    "numpy": "1.26.4",
+    "opencv-python": "4.10.0.84",
+    "robosuite": "1.4.1",
+    "scipy": "1.13.1",
+    "tensorflow": "2.15.0",
+    "torch": "2.2.0+cu121",
+    "transformers": "4.40.1"
+  }
+}

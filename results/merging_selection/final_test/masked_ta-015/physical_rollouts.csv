@@ -1,0 +1,801 @@
+model,split,condition,task_id,trial_id,seed,initial_state_id,success,steps,seconds,camera,blur_sigma,initial_state_sha256,blur_views,physical_model,aliased
+masked_ta-015,test,clean,0,0,7,0,1,72,14.976,,,23e1126a244264a43b93c4f3747e7a299407ebf2bda2ce6e36eefc1772af852f,,masked_ta-015,0
+masked_ta-015,test,cam,0,0,7,0,1,79,7.326,"{""kind"": ""distance"", ""scale"": 1.33702}",,23e1126a244264a43b93c4f3747e7a299407ebf2bda2ce6e36eefc1772af852f,,masked_ta-015,0
+masked_ta-015,test,blur,0,0,7,0,1,73,7.359,,3.339517,23e1126a244264a43b93c4f3747e7a299407ebf2bda2ce6e36eefc1772af852f,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,0,0,7,0,1,85,8.309,"{""kind"": ""distance"", ""scale"": 1.33702}",3.339517,23e1126a244264a43b93c4f3747e7a299407ebf2bda2ce6e36eefc1772af852f,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,0,1,7,1,1,75,7.177,,,92b27d6efc4a9d5fefec64fce558bdf243c6d7685dcecab4daf2172d45bba292,,masked_ta-015,0
+masked_ta-015,test,cam,0,1,7,1,0,220,16.544,"{""kind"": ""distance"", ""scale"": 1.510271}",,92b27d6efc4a9d5fefec64fce558bdf243c6d7685dcecab4daf2172d45bba292,,masked_ta-015,0
+masked_ta-015,test,blur,0,1,7,1,1,74,7.69,,5.861936,92b27d6efc4a9d5fefec64fce558bdf243c6d7685dcecab4daf2172d45bba292,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,0,1,7,1,1,79,8.064,"{""kind"": ""distance"", ""scale"": 1.510271}",5.861936,92b27d6efc4a9d5fefec64fce558bdf243c6d7685dcecab4daf2172d45bba292,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,0,2,7,2,1,82,7.293,,,ff867947d350ceb45d9205ccce0faed8a528106815a372c0565d02e3984729c5,,masked_ta-015,0
+masked_ta-015,test,cam,0,2,7,2,1,74,6.897,"{""axis"": ""yaw"", ""degrees"": 3.752855, ""kind"": ""orientation""}",,ff867947d350ceb45d9205ccce0faed8a528106815a372c0565d02e3984729c5,,masked_ta-015,0
+masked_ta-015,test,blur,0,2,7,2,1,75,8.108,,7.67234,ff867947d350ceb45d9205ccce0faed8a528106815a372c0565d02e3984729c5,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,0,2,7,2,1,77,8.393,"{""axis"": ""yaw"", ""degrees"": 3.752855, ""kind"": ""orientation""}",7.67234,ff867947d350ceb45d9205ccce0faed8a528106815a372c0565d02e3984729c5,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,0,3,7,3,0,220,16.955,,,f0724a17d22491ca20188239af74e4a54841e75845eecd8e0e5d581751b11bcc,,masked_ta-015,0
+masked_ta-015,test,cam,0,3,7,3,0,220,17.395,"{""axis"": ""azimuth"", ""degrees"": 62.453578, ""kind"": ""orbit""}",,f0724a17d22491ca20188239af74e4a54841e75845eecd8e0e5d581751b11bcc,,masked_ta-015,0
+masked_ta-015,test,blur,0,3,7,3,0,220,18.778,,2.470963,f0724a17d22491ca20188239af74e4a54841e75845eecd8e0e5d581751b11bcc,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,0,3,7,3,0,220,18.931,"{""axis"": ""azimuth"", ""degrees"": 62.453578, ""kind"": ""orbit""}",2.470963,f0724a17d22491ca20188239af74e4a54841e75845eecd8e0e5d581751b11bcc,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,0,4,7,4,1,73,6.951,,,249ab850b9517798cc0b4251925dd1ba98017d5892d21319060b06f01bdbbec3,,masked_ta-015,0
+masked_ta-015,test,cam,0,4,7,4,1,80,7.312,"{""axis"": ""azimuth"", ""degrees"": 68.42046, ""kind"": ""orbit""}",,249ab850b9517798cc0b4251925dd1ba98017d5892d21319060b06f01bdbbec3,,masked_ta-015,0
+masked_ta-015,test,blur,0,4,7,4,1,68,6.997,,3.016917,249ab850b9517798cc0b4251925dd1ba98017d5892d21319060b06f01bdbbec3,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,0,4,7,4,0,220,19.301,"{""axis"": ""azimuth"", ""degrees"": 68.42046, ""kind"": ""orbit""}",3.016917,249ab850b9517798cc0b4251925dd1ba98017d5892d21319060b06f01bdbbec3,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,0,5,7,5,1,74,6.804,,,5fddb0beb61f79fc8d330dae105e4d94dab9c73bfc95500e1abcc7b1d1753643,,masked_ta-015,0
+masked_ta-015,test,cam,0,5,7,5,1,72,6.795,"{""axis"": ""azimuth"", ""degrees"": -18.036203, ""kind"": ""orbit""}",,5fddb0beb61f79fc8d330dae105e4d94dab9c73bfc95500e1abcc7b1d1753643,,masked_ta-015,0
+masked_ta-015,test,blur,0,5,7,5,1,69,7.263,,5.939004,5fddb0beb61f79fc8d330dae105e4d94dab9c73bfc95500e1abcc7b1d1753643,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,0,5,7,5,1,66,7.334,"{""axis"": ""azimuth"", ""degrees"": -18.036203, ""kind"": ""orbit""}",5.939004,5fddb0beb61f79fc8d330dae105e4d94dab9c73bfc95500e1abcc7b1d1753643,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,0,6,7,6,1,73,6.805,,,b4493dd504c8b2d72c68ac124c87d358289a3fb5d5d1472dec57e8071810fe12,,masked_ta-015,0
+masked_ta-015,test,cam,0,6,7,6,1,78,7.314,"{""axis"": ""yaw"", ""degrees"": -4.326792, ""kind"": ""orientation""}",,b4493dd504c8b2d72c68ac124c87d358289a3fb5d5d1472dec57e8071810fe12,,masked_ta-015,0
+masked_ta-015,test,blur,0,6,7,6,1,69,7.038,,2.931471,b4493dd504c8b2d72c68ac124c87d358289a3fb5d5d1472dec57e8071810fe12,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,0,6,7,6,1,75,7.674,"{""axis"": ""yaw"", ""degrees"": -4.326792, ""kind"": ""orientation""}",2.931471,b4493dd504c8b2d72c68ac124c87d358289a3fb5d5d1472dec57e8071810fe12,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,0,7,7,7,1,76,7.015,,,9f96962e11e3f86f1948011edfdc7d624ad1c1bf77c361334efe19f4e93f5d3e,,masked_ta-015,0
+masked_ta-015,test,cam,0,7,7,7,1,80,7.358,"{""kind"": ""distance"", ""scale"": 1.408663}",,9f96962e11e3f86f1948011edfdc7d624ad1c1bf77c361334efe19f4e93f5d3e,,masked_ta-015,0
+masked_ta-015,test,blur,0,7,7,7,0,220,22.299,,9.973332,9f96962e11e3f86f1948011edfdc7d624ad1c1bf77c361334efe19f4e93f5d3e,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,0,7,7,7,0,220,22.917,"{""kind"": ""distance"", ""scale"": 1.408663}",9.973332,9f96962e11e3f86f1948011edfdc7d624ad1c1bf77c361334efe19f4e93f5d3e,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,0,8,7,8,1,78,7.198,,,e3e638d9713fdb0938b270321a532ba05bb0fb0b63719af58c1ed0d58c770f35,,masked_ta-015,0
+masked_ta-015,test,cam,0,8,7,8,1,76,7.065,"{""axis"": ""pitch"", ""degrees"": 4.522571, ""kind"": ""orientation""}",,e3e638d9713fdb0938b270321a532ba05bb0fb0b63719af58c1ed0d58c770f35,,masked_ta-015,0
+masked_ta-015,test,blur,0,8,7,8,1,69,7.148,,4.875534,e3e638d9713fdb0938b270321a532ba05bb0fb0b63719af58c1ed0d58c770f35,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,0,8,7,8,1,75,7.778,"{""axis"": ""pitch"", ""degrees"": 4.522571, ""kind"": ""orientation""}",4.875534,e3e638d9713fdb0938b270321a532ba05bb0fb0b63719af58c1ed0d58c770f35,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,0,9,7,9,1,73,6.829,,,455bc8f499eb97c5494544bfea597231cf3cf2f80fb50b1083b8cbc4c82e67ad,,masked_ta-015,0
+masked_ta-015,test,cam,0,9,7,9,0,220,16.748,"{""kind"": ""distance"", ""scale"": 1.316151}",,455bc8f499eb97c5494544bfea597231cf3cf2f80fb50b1083b8cbc4c82e67ad,,masked_ta-015,0
+masked_ta-015,test,blur,0,9,7,9,1,70,7.519,,7.138229,455bc8f499eb97c5494544bfea597231cf3cf2f80fb50b1083b8cbc4c82e67ad,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,0,9,7,9,1,79,8.485,"{""kind"": ""distance"", ""scale"": 1.316151}",7.138229,455bc8f499eb97c5494544bfea597231cf3cf2f80fb50b1083b8cbc4c82e67ad,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,0,10,7,10,1,71,6.589,,,1b99ba0a8b9248070bb7cd0c45ccfa8992740d5ab1b7aa7774fdf39dbbb4d602,,masked_ta-015,0
+masked_ta-015,test,cam,0,10,7,10,0,220,18.3,"{""axis"": ""elevation"", ""degrees"": 18.050707, ""kind"": ""orbit""}",,1b99ba0a8b9248070bb7cd0c45ccfa8992740d5ab1b7aa7774fdf39dbbb4d602,,masked_ta-015,0
+masked_ta-015,test,blur,0,10,7,10,1,78,8.749,,9.158311,1b99ba0a8b9248070bb7cd0c45ccfa8992740d5ab1b7aa7774fdf39dbbb4d602,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,0,10,7,10,0,220,22.472,"{""axis"": ""elevation"", ""degrees"": 18.050707, ""kind"": ""orbit""}",9.158311,1b99ba0a8b9248070bb7cd0c45ccfa8992740d5ab1b7aa7774fdf39dbbb4d602,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,0,11,7,11,1,66,6.251,,,4b6c0afdc223a5b4e946d57fc033c6930bf43db8d4a42d2367a87a19023aa879,,masked_ta-015,0
+masked_ta-015,test,cam,0,11,7,11,1,73,6.825,"{""axis"": ""roll"", ""degrees"": 9.140889, ""kind"": ""orientation""}",,4b6c0afdc223a5b4e946d57fc033c6930bf43db8d4a42d2367a87a19023aa879,,masked_ta-015,0
+masked_ta-015,test,blur,0,11,7,11,1,73,7.111,,2.191423,4b6c0afdc223a5b4e946d57fc033c6930bf43db8d4a42d2367a87a19023aa879,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,0,11,7,11,1,72,7.147,"{""axis"": ""roll"", ""degrees"": 9.140889, ""kind"": ""orientation""}",2.191423,4b6c0afdc223a5b4e946d57fc033c6930bf43db8d4a42d2367a87a19023aa879,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,0,12,7,12,1,72,6.655,,,4906b92bcd792d336aeeef366c772c125f36b7e889295f3a0ba2ff91e23c8b37,,masked_ta-015,0
+masked_ta-015,test,cam,0,12,7,12,1,72,6.911,"{""axis"": ""elevation"", ""degrees"": -15.320289, ""kind"": ""orbit""}",,4906b92bcd792d336aeeef366c772c125f36b7e889295f3a0ba2ff91e23c8b37,,masked_ta-015,0
+masked_ta-015,test,blur,0,12,7,12,1,103,10.185,,5.970949,4906b92bcd792d336aeeef366c772c125f36b7e889295f3a0ba2ff91e23c8b37,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,0,12,7,12,1,73,7.987,"{""axis"": ""elevation"", ""degrees"": -15.320289, ""kind"": ""orbit""}",5.970949,4906b92bcd792d336aeeef366c772c125f36b7e889295f3a0ba2ff91e23c8b37,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,0,13,7,13,1,136,10.781,,,58880dc18cd40589948deb4216d079661be56773aea18f652a0026277547dfb9,,masked_ta-015,0
+masked_ta-015,test,cam,0,13,7,13,0,220,16.907,"{""axis"": ""azimuth"", ""degrees"": 47.198784, ""kind"": ""orbit""}",,58880dc18cd40589948deb4216d079661be56773aea18f652a0026277547dfb9,,masked_ta-015,0
+masked_ta-015,test,blur,0,13,7,13,1,82,8.959,,8.168508,58880dc18cd40589948deb4216d079661be56773aea18f652a0026277547dfb9,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,0,13,7,13,0,220,20.391,"{""axis"": ""azimuth"", ""degrees"": 47.198784, ""kind"": ""orbit""}",8.168508,58880dc18cd40589948deb4216d079661be56773aea18f652a0026277547dfb9,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,0,14,7,14,1,83,7.494,,,edb7c130cb79d37cf529e839a99331d7685b04d92a1a497f00b67248e98de3fe,,masked_ta-015,0
+masked_ta-015,test,cam,0,14,7,14,1,77,7.073,"{""kind"": ""distance"", ""scale"": 1.221497}",,edb7c130cb79d37cf529e839a99331d7685b04d92a1a497f00b67248e98de3fe,,masked_ta-015,0
+masked_ta-015,test,blur,0,14,7,14,1,91,10.134,,9.913427,edb7c130cb79d37cf529e839a99331d7685b04d92a1a497f00b67248e98de3fe,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,0,14,7,14,1,88,9.827,"{""kind"": ""distance"", ""scale"": 1.221497}",9.913427,edb7c130cb79d37cf529e839a99331d7685b04d92a1a497f00b67248e98de3fe,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,0,15,7,15,1,75,6.976,,,000cba2e6bfaffc3d84d80011ce978c39502487518a6384bee023db29e7ace07,,masked_ta-015,0
+masked_ta-015,test,cam,0,15,7,15,1,73,6.982,"{""axis"": ""pitch"", ""degrees"": -2.057742, ""kind"": ""orientation""}",,000cba2e6bfaffc3d84d80011ce978c39502487518a6384bee023db29e7ace07,,masked_ta-015,0
+masked_ta-015,test,blur,0,15,7,15,1,117,11.307,,5.847561,000cba2e6bfaffc3d84d80011ce978c39502487518a6384bee023db29e7ace07,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,0,15,7,15,1,138,13.936,"{""axis"": ""pitch"", ""degrees"": -2.057742, ""kind"": ""orientation""}",5.847561,000cba2e6bfaffc3d84d80011ce978c39502487518a6384bee023db29e7ace07,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,0,16,7,16,1,76,6.948,,,3eded9807dd79ef0fe7ab0b8c7bc18ddc8049b2c8ddbca79804098cc13740d63,,masked_ta-015,0
+masked_ta-015,test,cam,0,16,7,16,1,75,6.94,"{""axis"": ""yaw"", ""degrees"": -4.9749, ""kind"": ""orientation""}",,3eded9807dd79ef0fe7ab0b8c7bc18ddc8049b2c8ddbca79804098cc13740d63,,masked_ta-015,0
+masked_ta-015,test,blur,0,16,7,16,1,75,7.623,,4.474196,3eded9807dd79ef0fe7ab0b8c7bc18ddc8049b2c8ddbca79804098cc13740d63,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,0,16,7,16,0,220,20.236,"{""axis"": ""yaw"", ""degrees"": -4.9749, ""kind"": ""orientation""}",4.474196,3eded9807dd79ef0fe7ab0b8c7bc18ddc8049b2c8ddbca79804098cc13740d63,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,0,17,7,17,1,64,6.097,,,d86484bd326cfc3a4548ff31867f73e916a4d0a8eed2c10cbbe122126bbe4f3f,,masked_ta-015,0
+masked_ta-015,test,cam,0,17,7,17,1,70,6.691,"{""axis"": ""pitch"", ""degrees"": -3.707061, ""kind"": ""orientation""}",,d86484bd326cfc3a4548ff31867f73e916a4d0a8eed2c10cbbe122126bbe4f3f,,masked_ta-015,0
+masked_ta-015,test,blur,0,17,7,17,1,66,6.8,,3.534708,d86484bd326cfc3a4548ff31867f73e916a4d0a8eed2c10cbbe122126bbe4f3f,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,0,17,7,17,1,73,7.628,"{""axis"": ""pitch"", ""degrees"": -3.707061, ""kind"": ""orientation""}",3.534708,d86484bd326cfc3a4548ff31867f73e916a4d0a8eed2c10cbbe122126bbe4f3f,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,0,18,7,18,1,83,7.592,,,981802bce0d28c5d695ca85d6c9412379f1b0db15319dcbcf84b56efa682fb9b,,masked_ta-015,0
+masked_ta-015,test,cam,0,18,7,18,1,83,7.52,"{""kind"": ""distance"", ""scale"": 1.411355}",,981802bce0d28c5d695ca85d6c9412379f1b0db15319dcbcf84b56efa682fb9b,,masked_ta-015,0
+masked_ta-015,test,blur,0,18,7,18,1,92,10.089,,9.581973,981802bce0d28c5d695ca85d6c9412379f1b0db15319dcbcf84b56efa682fb9b,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,0,18,7,18,1,76,8.849,"{""kind"": ""distance"", ""scale"": 1.411355}",9.581973,981802bce0d28c5d695ca85d6c9412379f1b0db15319dcbcf84b56efa682fb9b,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,0,19,7,19,1,77,7.152,,,98b42bcc66a5737fa3663ca252d6c24ae608101e08274debc0382f4351f7bf34,,masked_ta-015,0
+masked_ta-015,test,cam,0,19,7,19,1,76,7.079,"{""axis"": ""azimuth"", ""degrees"": 42.233882, ""kind"": ""orbit""}",,98b42bcc66a5737fa3663ca252d6c24ae608101e08274debc0382f4351f7bf34,,masked_ta-015,0
+masked_ta-015,test,blur,0,19,7,19,1,75,7.424,,3.341483,98b42bcc66a5737fa3663ca252d6c24ae608101e08274debc0382f4351f7bf34,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,0,19,7,19,0,220,19.056,"{""axis"": ""azimuth"", ""degrees"": 42.233882, ""kind"": ""orbit""}",3.341483,98b42bcc66a5737fa3663ca252d6c24ae608101e08274debc0382f4351f7bf34,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,1,0,7,0,1,109,8.997,,,3a222247cb07d16c67363168b2d58d641e9d9f03ff111f9840745e60a061233a,,masked_ta-015,0
+masked_ta-015,test,cam,1,0,7,0,1,102,8.934,"{""axis"": ""roll"", ""degrees"": -3.813172, ""kind"": ""orientation""}",,3a222247cb07d16c67363168b2d58d641e9d9f03ff111f9840745e60a061233a,,masked_ta-015,0
+masked_ta-015,test,blur,1,0,7,0,1,106,9.338,,1.668832,3a222247cb07d16c67363168b2d58d641e9d9f03ff111f9840745e60a061233a,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,1,0,7,0,0,220,18.734,"{""axis"": ""roll"", ""degrees"": -3.813172, ""kind"": ""orientation""}",1.668832,3a222247cb07d16c67363168b2d58d641e9d9f03ff111f9840745e60a061233a,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,1,1,7,1,1,97,8.53,,,6d50a18c22333425390d69c66478f5a85ca038ac19c661a2dc8922d84682e9dc,,masked_ta-015,0
+masked_ta-015,test,cam,1,1,7,1,0,220,17.028,"{""kind"": ""distance"", ""scale"": 1.826154}",,6d50a18c22333425390d69c66478f5a85ca038ac19c661a2dc8922d84682e9dc,,masked_ta-015,0
+masked_ta-015,test,blur,1,1,7,1,1,98,9.837,,6.917345,6d50a18c22333425390d69c66478f5a85ca038ac19c661a2dc8922d84682e9dc,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,1,1,7,1,0,220,20.258,"{""kind"": ""distance"", ""scale"": 1.826154}",6.917345,6d50a18c22333425390d69c66478f5a85ca038ac19c661a2dc8922d84682e9dc,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,1,2,7,2,1,107,9.059,,,c63601fe2b57c70abc26cfdac89523018a5396ae264f54c59e1cff61cce26733,,masked_ta-015,0
+masked_ta-015,test,cam,1,2,7,2,0,220,17.536,"{""kind"": ""distance"", ""scale"": 1.621409}",,c63601fe2b57c70abc26cfdac89523018a5396ae264f54c59e1cff61cce26733,,masked_ta-015,0
+masked_ta-015,test,blur,1,2,7,2,1,94,9.399,,5.738366,c63601fe2b57c70abc26cfdac89523018a5396ae264f54c59e1cff61cce26733,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,1,2,7,2,0,220,19.766,"{""kind"": ""distance"", ""scale"": 1.621409}",5.738366,c63601fe2b57c70abc26cfdac89523018a5396ae264f54c59e1cff61cce26733,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,1,3,7,3,1,100,8.52,,,b985df6ad276d824eb8ede2c71dd6fd23dab76506456ecf2b8122a9ba6f9c6f1,,masked_ta-015,0
+masked_ta-015,test,cam,1,3,7,3,0,220,17.194,"{""axis"": ""azimuth"", ""degrees"": 19.175659, ""kind"": ""orbit""}",,b985df6ad276d824eb8ede2c71dd6fd23dab76506456ecf2b8122a9ba6f9c6f1,,masked_ta-015,0
+masked_ta-015,test,blur,1,3,7,3,1,93,8.894,,4.658713,b985df6ad276d824eb8ede2c71dd6fd23dab76506456ecf2b8122a9ba6f9c6f1,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,1,3,7,3,1,105,10.176,"{""axis"": ""azimuth"", ""degrees"": 19.175659, ""kind"": ""orbit""}",4.658713,b985df6ad276d824eb8ede2c71dd6fd23dab76506456ecf2b8122a9ba6f9c6f1,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,1,4,7,4,1,105,8.902,,,99559f23597c06ee4878ef242b77a378a206487be926acd12187d8b01a3421de,,masked_ta-015,0
+masked_ta-015,test,cam,1,4,7,4,1,162,13.961,"{""axis"": ""elevation"", ""degrees"": -28.698629, ""kind"": ""orbit""}",,99559f23597c06ee4878ef242b77a378a206487be926acd12187d8b01a3421de,,masked_ta-015,0
+masked_ta-015,test,blur,1,4,7,4,1,107,9.946,,3.708842,99559f23597c06ee4878ef242b77a378a206487be926acd12187d8b01a3421de,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,1,4,7,4,1,198,18.227,"{""axis"": ""elevation"", ""degrees"": -28.698629, ""kind"": ""orbit""}",3.708842,99559f23597c06ee4878ef242b77a378a206487be926acd12187d8b01a3421de,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,1,5,7,5,1,103,8.889,,,f851547c458d7992bc7936063b24023f0be6477af9492c06a7294af488e6280d,,masked_ta-015,0
+masked_ta-015,test,cam,1,5,7,5,1,131,11.168,"{""axis"": ""azimuth"", ""degrees"": -24.091282, ""kind"": ""orbit""}",,f851547c458d7992bc7936063b24023f0be6477af9492c06a7294af488e6280d,,masked_ta-015,0
+masked_ta-015,test,blur,1,5,7,5,1,164,14.661,,3.301957,f851547c458d7992bc7936063b24023f0be6477af9492c06a7294af488e6280d,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,1,5,7,5,1,156,14.492,"{""axis"": ""azimuth"", ""degrees"": -24.091282, ""kind"": ""orbit""}",3.301957,f851547c458d7992bc7936063b24023f0be6477af9492c06a7294af488e6280d,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,1,6,7,6,1,97,8.405,,,5e970dae8864557eb692a135bb9e36fcb96732177d01df43a5af88081f52b595,,masked_ta-015,0
+masked_ta-015,test,cam,1,6,7,6,1,94,8.378,"{""axis"": ""yaw"", ""degrees"": 4.705182, ""kind"": ""orientation""}",,5e970dae8864557eb692a135bb9e36fcb96732177d01df43a5af88081f52b595,,masked_ta-015,0
+masked_ta-015,test,blur,1,6,7,6,1,93,9.431,,5.960527,5e970dae8864557eb692a135bb9e36fcb96732177d01df43a5af88081f52b595,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,1,6,7,6,1,116,11.711,"{""axis"": ""yaw"", ""degrees"": 4.705182, ""kind"": ""orientation""}",5.960527,5e970dae8864557eb692a135bb9e36fcb96732177d01df43a5af88081f52b595,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,1,7,7,7,1,111,9.125,,,ec65b1ca8e49d32a24e92a29c4ca65ae6ac65b22c739403063f8fe2575746332,,masked_ta-015,0
+masked_ta-015,test,cam,1,7,7,7,1,146,12.417,"{""axis"": ""elevation"", ""degrees"": -23.223928, ""kind"": ""orbit""}",,ec65b1ca8e49d32a24e92a29c4ca65ae6ac65b22c739403063f8fe2575746332,,masked_ta-015,0
+masked_ta-015,test,blur,1,7,7,7,1,104,9.622,,4.250618,ec65b1ca8e49d32a24e92a29c4ca65ae6ac65b22c739403063f8fe2575746332,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,1,7,7,7,0,220,18.639,"{""axis"": ""elevation"", ""degrees"": -23.223928, ""kind"": ""orbit""}",4.250618,ec65b1ca8e49d32a24e92a29c4ca65ae6ac65b22c739403063f8fe2575746332,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,1,8,7,8,1,100,8.645,,,d5e9a008d6a5e495237b7e587e9517e085b12ed96b42eb5ad04d5b6aac3d2bd3,,masked_ta-015,0
+masked_ta-015,test,cam,1,8,7,8,1,122,10.185,"{""axis"": ""yaw"", ""degrees"": 3.943481, ""kind"": ""orientation""}",,d5e9a008d6a5e495237b7e587e9517e085b12ed96b42eb5ad04d5b6aac3d2bd3,,masked_ta-015,0
+masked_ta-015,test,blur,1,8,7,8,1,97,9.397,,4.326094,d5e9a008d6a5e495237b7e587e9517e085b12ed96b42eb5ad04d5b6aac3d2bd3,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,1,8,7,8,1,106,10.212,"{""axis"": ""yaw"", ""degrees"": 3.943481, ""kind"": ""orientation""}",4.326094,d5e9a008d6a5e495237b7e587e9517e085b12ed96b42eb5ad04d5b6aac3d2bd3,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,1,9,7,9,1,106,9.044,,,091eed099566662ad2f0716a50049dcedfaaf2b9495bb6b13e07dbb9f9b16634,,masked_ta-015,0
+masked_ta-015,test,cam,1,9,7,9,1,134,11.427,"{""kind"": ""distance"", ""scale"": 1.958136}",,091eed099566662ad2f0716a50049dcedfaaf2b9495bb6b13e07dbb9f9b16634,,masked_ta-015,0
+masked_ta-015,test,blur,1,9,7,9,1,101,9.756,,4.658496,091eed099566662ad2f0716a50049dcedfaaf2b9495bb6b13e07dbb9f9b16634,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,1,9,7,9,0,220,19.525,"{""kind"": ""distance"", ""scale"": 1.958136}",4.658496,091eed099566662ad2f0716a50049dcedfaaf2b9495bb6b13e07dbb9f9b16634,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,1,10,7,10,1,108,9.069,,,f43323de1e915033fabaa8dbb88e8e575430721df51c8c1e4d3e4042d14f9c56,,masked_ta-015,0
+masked_ta-015,test,cam,1,10,7,10,0,220,18.508,"{""axis"": ""azimuth"", ""degrees"": 57.309519, ""kind"": ""orbit""}",,f43323de1e915033fabaa8dbb88e8e575430721df51c8c1e4d3e4042d14f9c56,,masked_ta-015,0
+masked_ta-015,test,blur,1,10,7,10,1,103,9.302,,2.920241,f43323de1e915033fabaa8dbb88e8e575430721df51c8c1e4d3e4042d14f9c56,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,1,10,7,10,0,220,18.042,"{""axis"": ""azimuth"", ""degrees"": 57.309519, ""kind"": ""orbit""}",2.920241,f43323de1e915033fabaa8dbb88e8e575430721df51c8c1e4d3e4042d14f9c56,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,1,11,7,11,1,98,8.502,,,cce80c9c40170e9823809a9bf34e19f989f99b00cf933b96d379bb0369a06da7,,masked_ta-015,0
+masked_ta-015,test,cam,1,11,7,11,1,171,14.005,"{""axis"": ""azimuth"", ""degrees"": 39.102895, ""kind"": ""orbit""}",,cce80c9c40170e9823809a9bf34e19f989f99b00cf933b96d379bb0369a06da7,,masked_ta-015,0
+masked_ta-015,test,blur,1,11,7,11,1,92,8.929,,3.898881,cce80c9c40170e9823809a9bf34e19f989f99b00cf933b96d379bb0369a06da7,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,1,11,7,11,0,220,19.994,"{""axis"": ""azimuth"", ""degrees"": 39.102895, ""kind"": ""orbit""}",3.898881,cce80c9c40170e9823809a9bf34e19f989f99b00cf933b96d379bb0369a06da7,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,1,12,7,12,1,100,8.799,,,22932d0c046b22457a58ab337c8ae9166e8a9018814a1035d7fc848eb0f025ff,,masked_ta-015,0
+masked_ta-015,test,cam,1,12,7,12,0,220,17.073,"{""kind"": ""distance"", ""scale"": 1.403236}",,22932d0c046b22457a58ab337c8ae9166e8a9018814a1035d7fc848eb0f025ff,,masked_ta-015,0
+masked_ta-015,test,blur,1,12,7,12,0,220,21.314,,7.738188,22932d0c046b22457a58ab337c8ae9166e8a9018814a1035d7fc848eb0f025ff,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,1,12,7,12,0,220,20.402,"{""kind"": ""distance"", ""scale"": 1.403236}",7.738188,22932d0c046b22457a58ab337c8ae9166e8a9018814a1035d7fc848eb0f025ff,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,1,13,7,13,1,103,8.838,,,08debdfaa37004a9dc24071fc1d0cc5856d5c04932ba4b20256597845feec428,,masked_ta-015,0
+masked_ta-015,test,cam,1,13,7,13,1,191,16.709,"{""axis"": ""elevation"", ""degrees"": -32.720718, ""kind"": ""orbit""}",,08debdfaa37004a9dc24071fc1d0cc5856d5c04932ba4b20256597845feec428,,masked_ta-015,0
+masked_ta-015,test,blur,1,13,7,13,0,220,20.845,,9.558956,08debdfaa37004a9dc24071fc1d0cc5856d5c04932ba4b20256597845feec428,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,1,13,7,13,0,220,21.081,"{""axis"": ""elevation"", ""degrees"": -32.720718, ""kind"": ""orbit""}",9.558956,08debdfaa37004a9dc24071fc1d0cc5856d5c04932ba4b20256597845feec428,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,1,14,7,14,1,103,8.727,,,87ce869a6907772adb6773ca0f8d2205330ca733b74e116212c9e2d5600c9ff7,,masked_ta-015,0
+masked_ta-015,test,cam,1,14,7,14,1,102,8.805,"{""axis"": ""pitch"", ""degrees"": 3.637265, ""kind"": ""orientation""}",,87ce869a6907772adb6773ca0f8d2205330ca733b74e116212c9e2d5600c9ff7,,masked_ta-015,0
+masked_ta-015,test,blur,1,14,7,14,1,96,9.259,,4.689512,87ce869a6907772adb6773ca0f8d2205330ca733b74e116212c9e2d5600c9ff7,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,1,14,7,14,1,98,9.425,"{""axis"": ""pitch"", ""degrees"": 3.637265, ""kind"": ""orientation""}",4.689512,87ce869a6907772adb6773ca0f8d2205330ca733b74e116212c9e2d5600c9ff7,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,1,15,7,15,1,99,8.567,,,f41dbcee80ec35ca6a72aee3d6c3efdc19505ee53bf6df1ab7eea802bf869d94,,masked_ta-015,0
+masked_ta-015,test,cam,1,15,7,15,1,128,10.945,"{""kind"": ""distance"", ""scale"": 1.881475}",,f41dbcee80ec35ca6a72aee3d6c3efdc19505ee53bf6df1ab7eea802bf869d94,,masked_ta-015,0
+masked_ta-015,test,blur,1,15,7,15,0,220,20.323,,8.328871,f41dbcee80ec35ca6a72aee3d6c3efdc19505ee53bf6df1ab7eea802bf869d94,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,1,15,7,15,0,220,21.192,"{""kind"": ""distance"", ""scale"": 1.881475}",8.328871,f41dbcee80ec35ca6a72aee3d6c3efdc19505ee53bf6df1ab7eea802bf869d94,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,1,16,7,16,1,106,8.912,,,38798642a65018fe2ac7d4040d288d83a9aa151fd7c6ba064c780390ad78eaf2,,masked_ta-015,0
+masked_ta-015,test,cam,1,16,7,16,1,140,12.175,"{""axis"": ""elevation"", ""degrees"": 15.567211, ""kind"": ""orbit""}",,38798642a65018fe2ac7d4040d288d83a9aa151fd7c6ba064c780390ad78eaf2,,masked_ta-015,0
+masked_ta-015,test,blur,1,16,7,16,1,97,8.991,,2.366939,38798642a65018fe2ac7d4040d288d83a9aa151fd7c6ba064c780390ad78eaf2,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,1,16,7,16,1,130,11.849,"{""axis"": ""elevation"", ""degrees"": 15.567211, ""kind"": ""orbit""}",2.366939,38798642a65018fe2ac7d4040d288d83a9aa151fd7c6ba064c780390ad78eaf2,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,1,17,7,17,1,96,8.433,,,6c1a083ef35375674a98de522b6fe97c090ab1f9e63c4e25e29cde365e8ab62f,,masked_ta-015,0
+masked_ta-015,test,cam,1,17,7,17,0,220,16.895,"{""kind"": ""distance"", ""scale"": 1.592029}",,6c1a083ef35375674a98de522b6fe97c090ab1f9e63c4e25e29cde365e8ab62f,,masked_ta-015,0
+masked_ta-015,test,blur,1,17,7,17,1,113,10.845,,3.585008,6c1a083ef35375674a98de522b6fe97c090ab1f9e63c4e25e29cde365e8ab62f,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,1,17,7,17,1,121,11.348,"{""kind"": ""distance"", ""scale"": 1.592029}",3.585008,6c1a083ef35375674a98de522b6fe97c090ab1f9e63c4e25e29cde365e8ab62f,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,1,18,7,18,1,107,9.042,,,4b6d3384704aa57d2e1295111310b74685593cee07652392a0a6106d7f7dedf5,,masked_ta-015,0
+masked_ta-015,test,cam,1,18,7,18,1,112,9.669,"{""axis"": ""pitch"", ""degrees"": 4.908102, ""kind"": ""orientation""}",,4b6d3384704aa57d2e1295111310b74685593cee07652392a0a6106d7f7dedf5,,masked_ta-015,0
+masked_ta-015,test,blur,1,18,7,18,0,220,21.646,,7.515435,4b6d3384704aa57d2e1295111310b74685593cee07652392a0a6106d7f7dedf5,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,1,18,7,18,1,110,11.381,"{""axis"": ""pitch"", ""degrees"": 4.908102, ""kind"": ""orientation""}",7.515435,4b6d3384704aa57d2e1295111310b74685593cee07652392a0a6106d7f7dedf5,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,1,19,7,19,1,102,8.756,,,89bc4229140c28ada951f2c11bc627b750df9e72a488b7408a2b8fc324cd273a,,masked_ta-015,0
+masked_ta-015,test,cam,1,19,7,19,0,220,17.909,"{""kind"": ""distance"", ""scale"": 1.965669}",,89bc4229140c28ada951f2c11bc627b750df9e72a488b7408a2b8fc324cd273a,,masked_ta-015,0
+masked_ta-015,test,blur,1,19,7,19,1,105,10.586,,6.153159,89bc4229140c28ada951f2c11bc627b750df9e72a488b7408a2b8fc324cd273a,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,1,19,7,19,0,220,19.944,"{""kind"": ""distance"", ""scale"": 1.965669}",6.153159,89bc4229140c28ada951f2c11bc627b750df9e72a488b7408a2b8fc324cd273a,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,2,0,7,0,1,95,8.363,,,7e323d2a11596b5b5f966da724cd9b5238d9cab00e090c4e21e03b84be538ff4,,masked_ta-015,0
+masked_ta-015,test,cam,2,0,7,0,1,104,8.868,"{""kind"": ""distance"", ""scale"": 1.171348}",,7e323d2a11596b5b5f966da724cd9b5238d9cab00e090c4e21e03b84be538ff4,,masked_ta-015,0
+masked_ta-015,test,blur,2,0,7,0,1,115,11.62,,6.390274,7e323d2a11596b5b5f966da724cd9b5238d9cab00e090c4e21e03b84be538ff4,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,2,0,7,0,1,96,9.693,"{""kind"": ""distance"", ""scale"": 1.171348}",6.390274,7e323d2a11596b5b5f966da724cd9b5238d9cab00e090c4e21e03b84be538ff4,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,2,1,7,1,1,88,7.703,,,951faa4917c5555a28949a693ca676c7ae8ac70196194f5adb9f1877d959fb1b,,masked_ta-015,0
+masked_ta-015,test,cam,2,1,7,1,1,118,9.767,"{""kind"": ""distance"", ""scale"": 1.732243}",,951faa4917c5555a28949a693ca676c7ae8ac70196194f5adb9f1877d959fb1b,,masked_ta-015,0
+masked_ta-015,test,blur,2,1,7,1,1,88,8.446,,3.93807,951faa4917c5555a28949a693ca676c7ae8ac70196194f5adb9f1877d959fb1b,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,2,1,7,1,1,126,11.467,"{""kind"": ""distance"", ""scale"": 1.732243}",3.93807,951faa4917c5555a28949a693ca676c7ae8ac70196194f5adb9f1877d959fb1b,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,2,2,7,2,1,89,7.935,,,95fddc49cc2f741009b4dc683d6c8e20a671a7097812b99d75ffdc1756f2a6ba,,masked_ta-015,0
+masked_ta-015,test,cam,2,2,7,2,0,220,17.938,"{""axis"": ""roll"", ""degrees"": 4.408877, ""kind"": ""orientation""}",,95fddc49cc2f741009b4dc683d6c8e20a671a7097812b99d75ffdc1756f2a6ba,,masked_ta-015,0
+masked_ta-015,test,blur,2,2,7,2,1,95,8.798,,1.454862,95fddc49cc2f741009b4dc683d6c8e20a671a7097812b99d75ffdc1756f2a6ba,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,2,2,7,2,1,81,8.115,"{""axis"": ""roll"", ""degrees"": 4.408877, ""kind"": ""orientation""}",1.454862,95fddc49cc2f741009b4dc683d6c8e20a671a7097812b99d75ffdc1756f2a6ba,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,2,3,7,3,1,91,8.166,,,9fb035c41a3c47e3ba9750ac037864f189bd81f8f94c6ba9fa7fc679df224996,,masked_ta-015,0
+masked_ta-015,test,cam,2,3,7,3,1,97,8.661,"{""axis"": ""elevation"", ""degrees"": -26.362799, ""kind"": ""orbit""}",,9fb035c41a3c47e3ba9750ac037864f189bd81f8f94c6ba9fa7fc679df224996,,masked_ta-015,0
+masked_ta-015,test,blur,2,3,7,3,1,79,7.59,,2.417391,9fb035c41a3c47e3ba9750ac037864f189bd81f8f94c6ba9fa7fc679df224996,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,2,3,7,3,1,106,9.678,"{""axis"": ""elevation"", ""degrees"": -26.362799, ""kind"": ""orbit""}",2.417391,9fb035c41a3c47e3ba9750ac037864f189bd81f8f94c6ba9fa7fc679df224996,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,2,4,7,4,1,93,8.267,,,280b943641e96e6048297558d8b72c7c0f76eb1544d5464cbae89817638e4144,,masked_ta-015,0
+masked_ta-015,test,cam,2,4,7,4,1,135,11.755,"{""axis"": ""elevation"", ""degrees"": -23.900671, ""kind"": ""orbit""}",,280b943641e96e6048297558d8b72c7c0f76eb1544d5464cbae89817638e4144,,masked_ta-015,0
+masked_ta-015,test,blur,2,4,7,4,1,79,8.315,,7.675747,280b943641e96e6048297558d8b72c7c0f76eb1544d5464cbae89817638e4144,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,2,4,7,4,1,95,9.794,"{""axis"": ""elevation"", ""degrees"": -23.900671, ""kind"": ""orbit""}",7.675747,280b943641e96e6048297558d8b72c7c0f76eb1544d5464cbae89817638e4144,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,2,5,7,5,1,99,8.506,,,c7524a2b809f7377a1945bcf90579c7b4bb6213f4eef816dab9592f139dcefe8,,masked_ta-015,0
+masked_ta-015,test,cam,2,5,7,5,0,220,17.335,"{""axis"": ""elevation"", ""degrees"": -31.386215, ""kind"": ""orbit""}",,c7524a2b809f7377a1945bcf90579c7b4bb6213f4eef816dab9592f139dcefe8,,masked_ta-015,0
+masked_ta-015,test,blur,2,5,7,5,1,160,14.479,,3.957781,c7524a2b809f7377a1945bcf90579c7b4bb6213f4eef816dab9592f139dcefe8,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,2,5,7,5,0,220,19.985,"{""axis"": ""elevation"", ""degrees"": -31.386215, ""kind"": ""orbit""}",3.957781,c7524a2b809f7377a1945bcf90579c7b4bb6213f4eef816dab9592f139dcefe8,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,2,6,7,6,1,93,8.125,,,3a9e771736e91af0a790482235cd07aee2d7cdb9c39c55b57f8a5f11890e524b,,masked_ta-015,0
+masked_ta-015,test,cam,2,6,7,6,1,92,8.212,"{""axis"": ""elevation"", ""degrees"": -15.546648, ""kind"": ""orbit""}",,3a9e771736e91af0a790482235cd07aee2d7cdb9c39c55b57f8a5f11890e524b,,masked_ta-015,0
+masked_ta-015,test,blur,2,6,7,6,1,94,9.191,,4.054518,3a9e771736e91af0a790482235cd07aee2d7cdb9c39c55b57f8a5f11890e524b,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,2,6,7,6,0,220,18.56,"{""axis"": ""elevation"", ""degrees"": -15.546648, ""kind"": ""orbit""}",4.054518,3a9e771736e91af0a790482235cd07aee2d7cdb9c39c55b57f8a5f11890e524b,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,2,7,7,7,1,94,8.264,,,7461afd8f9f1c4cc2fd736559c2736ea4b9bc999aec725e94b04bb85cf08b28c,,masked_ta-015,0
+masked_ta-015,test,cam,2,7,7,7,1,96,8.593,"{""axis"": ""pitch"", ""degrees"": 3.150535, ""kind"": ""orientation""}",,7461afd8f9f1c4cc2fd736559c2736ea4b9bc999aec725e94b04bb85cf08b28c,,masked_ta-015,0
+masked_ta-015,test,blur,2,7,7,7,1,95,8.855,,2.299335,7461afd8f9f1c4cc2fd736559c2736ea4b9bc999aec725e94b04bb85cf08b28c,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,2,7,7,7,0,220,18.35,"{""axis"": ""pitch"", ""degrees"": 3.150535, ""kind"": ""orientation""}",2.299335,7461afd8f9f1c4cc2fd736559c2736ea4b9bc999aec725e94b04bb85cf08b28c,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,2,8,7,8,1,88,7.733,,,33e7158be9efc70021875bfe4e9f07a39d4f5e465755273596e089995ffcf3e1,,masked_ta-015,0
+masked_ta-015,test,cam,2,8,7,8,1,94,8.227,"{""axis"": ""roll"", ""degrees"": -6.436988, ""kind"": ""orientation""}",,33e7158be9efc70021875bfe4e9f07a39d4f5e465755273596e089995ffcf3e1,,masked_ta-015,0
+masked_ta-015,test,blur,2,8,7,8,1,84,8.163,,3.161685,33e7158be9efc70021875bfe4e9f07a39d4f5e465755273596e089995ffcf3e1,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,2,8,7,8,1,85,8.395,"{""axis"": ""roll"", ""degrees"": -6.436988, ""kind"": ""orientation""}",3.161685,33e7158be9efc70021875bfe4e9f07a39d4f5e465755273596e089995ffcf3e1,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,2,9,7,9,1,90,8.127,,,3b6ad798469f6e6b8b00016029aef32d911201556a8f0cfd1317279bcb616d8b,,masked_ta-015,0
+masked_ta-015,test,cam,2,9,7,9,1,89,8.242,"{""axis"": ""yaw"", ""degrees"": 4.805393, ""kind"": ""orientation""}",,3b6ad798469f6e6b8b00016029aef32d911201556a8f0cfd1317279bcb616d8b,,masked_ta-015,0
+masked_ta-015,test,blur,2,9,7,9,1,91,9.46,,7.218118,3b6ad798469f6e6b8b00016029aef32d911201556a8f0cfd1317279bcb616d8b,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,2,9,7,9,0,220,22.392,"{""axis"": ""yaw"", ""degrees"": 4.805393, ""kind"": ""orientation""}",7.218118,3b6ad798469f6e6b8b00016029aef32d911201556a8f0cfd1317279bcb616d8b,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,2,10,7,10,1,88,7.878,,,9d51a964a0f4f2c84147e152e043e8d92614190d838e859625965936db1a1b7b,,masked_ta-015,0
+masked_ta-015,test,cam,2,10,7,10,1,119,9.849,"{""kind"": ""distance"", ""scale"": 1.365161}",,9d51a964a0f4f2c84147e152e043e8d92614190d838e859625965936db1a1b7b,,masked_ta-015,0
+masked_ta-015,test,blur,2,10,7,10,1,90,8.803,,4.522635,9d51a964a0f4f2c84147e152e043e8d92614190d838e859625965936db1a1b7b,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,2,10,7,10,1,92,8.939,"{""kind"": ""distance"", ""scale"": 1.365161}",4.522635,9d51a964a0f4f2c84147e152e043e8d92614190d838e859625965936db1a1b7b,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,2,11,7,11,0,220,16.892,,,61b11b1a42b12ff82bee81905723e74429a5af63eac1317cbfd774f57749e9ef,,masked_ta-015,0
+masked_ta-015,test,cam,2,11,7,11,1,94,8.389,"{""kind"": ""distance"", ""scale"": 1.058679}",,61b11b1a42b12ff82bee81905723e74429a5af63eac1317cbfd774f57749e9ef,,masked_ta-015,0
+masked_ta-015,test,blur,2,11,7,11,1,141,13.287,,5.152027,61b11b1a42b12ff82bee81905723e74429a5af63eac1317cbfd774f57749e9ef,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,2,11,7,11,1,134,12.792,"{""kind"": ""distance"", ""scale"": 1.058679}",5.152027,61b11b1a42b12ff82bee81905723e74429a5af63eac1317cbfd774f57749e9ef,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,2,12,7,12,1,90,8.285,,,ccd13d1bc604d100190da3c2509fa04f73a2bcc6f5b579fc27bb8d7aa017885e,,masked_ta-015,0
+masked_ta-015,test,cam,2,12,7,12,1,89,8.283,"{""axis"": ""yaw"", ""degrees"": 3.479267, ""kind"": ""orientation""}",,ccd13d1bc604d100190da3c2509fa04f73a2bcc6f5b579fc27bb8d7aa017885e,,masked_ta-015,0
+masked_ta-015,test,blur,2,12,7,12,1,102,11.033,,9.684667,ccd13d1bc604d100190da3c2509fa04f73a2bcc6f5b579fc27bb8d7aa017885e,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,2,12,7,12,1,84,9.292,"{""axis"": ""yaw"", ""degrees"": 3.479267, ""kind"": ""orientation""}",9.684667,ccd13d1bc604d100190da3c2509fa04f73a2bcc6f5b579fc27bb8d7aa017885e,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,2,13,7,13,1,92,8.209,,,d443372fd06e4d752c7121cbecabc17a46892e78af1565ad4101d9419dbfdf26,,masked_ta-015,0
+masked_ta-015,test,cam,2,13,7,13,1,122,10.416,"{""kind"": ""distance"", ""scale"": 1.488387}",,d443372fd06e4d752c7121cbecabc17a46892e78af1565ad4101d9419dbfdf26,,masked_ta-015,0
+masked_ta-015,test,blur,2,13,7,13,1,99,10.007,,7.577489,d443372fd06e4d752c7121cbecabc17a46892e78af1565ad4101d9419dbfdf26,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,2,13,7,13,1,98,10.184,"{""kind"": ""distance"", ""scale"": 1.488387}",7.577489,d443372fd06e4d752c7121cbecabc17a46892e78af1565ad4101d9419dbfdf26,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,2,14,7,14,1,93,8.307,,,869d12bc0bd7994cea4b923e8bc47b6b312a97573ef5048a0480ee0c65c3c4c0,,masked_ta-015,0
+masked_ta-015,test,cam,2,14,7,14,1,85,7.965,"{""axis"": ""yaw"", ""degrees"": 4.102563, ""kind"": ""orientation""}",,869d12bc0bd7994cea4b923e8bc47b6b312a97573ef5048a0480ee0c65c3c4c0,,masked_ta-015,0
+masked_ta-015,test,blur,2,14,7,14,0,220,19.508,,3.722024,869d12bc0bd7994cea4b923e8bc47b6b312a97573ef5048a0480ee0c65c3c4c0,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,2,14,7,14,0,220,20.217,"{""axis"": ""yaw"", ""degrees"": 4.102563, ""kind"": ""orientation""}",3.722024,869d12bc0bd7994cea4b923e8bc47b6b312a97573ef5048a0480ee0c65c3c4c0,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,2,15,7,15,1,86,7.686,,,d13d6dbc454947155be6b1b17cd2a50a64b90f1c74834e28d27946cdcc5ecf11,,masked_ta-015,0
+masked_ta-015,test,cam,2,15,7,15,1,94,8.66,"{""axis"": ""roll"", ""degrees"": 3.046543, ""kind"": ""orientation""}",,d13d6dbc454947155be6b1b17cd2a50a64b90f1c74834e28d27946cdcc5ecf11,,masked_ta-015,0
+masked_ta-015,test,blur,2,15,7,15,1,119,11.424,,5.292783,d13d6dbc454947155be6b1b17cd2a50a64b90f1c74834e28d27946cdcc5ecf11,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,2,15,7,15,1,123,12.104,"{""axis"": ""roll"", ""degrees"": 3.046543, ""kind"": ""orientation""}",5.292783,d13d6dbc454947155be6b1b17cd2a50a64b90f1c74834e28d27946cdcc5ecf11,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,2,16,7,16,1,85,7.802,,,91e4a424758e98259616cc2b53069aa67ccea426fba122b31d6032ab29fb4f2d,,masked_ta-015,0
+masked_ta-015,test,cam,2,16,7,16,1,106,9.347,"{""kind"": ""distance"", ""scale"": 1.860195}",,91e4a424758e98259616cc2b53069aa67ccea426fba122b31d6032ab29fb4f2d,,masked_ta-015,0
+masked_ta-015,test,blur,2,16,7,16,1,77,7.86,,5.241151,91e4a424758e98259616cc2b53069aa67ccea426fba122b31d6032ab29fb4f2d,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,2,16,7,16,1,94,9.672,"{""kind"": ""distance"", ""scale"": 1.860195}",5.241151,91e4a424758e98259616cc2b53069aa67ccea426fba122b31d6032ab29fb4f2d,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,2,17,7,17,1,90,8.106,,,5a3b3e7ca4dd1ab94b80fb4cab44aae4047590eacd1a8555408708d5ccea76b4,,masked_ta-015,0
+masked_ta-015,test,cam,2,17,7,17,1,97,8.779,"{""axis"": ""pitch"", ""degrees"": 2.307678, ""kind"": ""orientation""}",,5a3b3e7ca4dd1ab94b80fb4cab44aae4047590eacd1a8555408708d5ccea76b4,,masked_ta-015,0
+masked_ta-015,test,blur,2,17,7,17,1,102,10.905,,9.421004,5a3b3e7ca4dd1ab94b80fb4cab44aae4047590eacd1a8555408708d5ccea76b4,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,2,17,7,17,1,112,11.914,"{""axis"": ""pitch"", ""degrees"": 2.307678, ""kind"": ""orientation""}",9.421004,5a3b3e7ca4dd1ab94b80fb4cab44aae4047590eacd1a8555408708d5ccea76b4,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,2,18,7,18,1,96,8.438,,,196367a07efdacde9f58fa6bfb1551740e290d382b6d25d8d6d430fc1016f36d,,masked_ta-015,0
+masked_ta-015,test,cam,2,18,7,18,1,97,8.738,"{""axis"": ""pitch"", ""degrees"": 2.430123, ""kind"": ""orientation""}",,196367a07efdacde9f58fa6bfb1551740e290d382b6d25d8d6d430fc1016f36d,,masked_ta-015,0
+masked_ta-015,test,blur,2,18,7,18,1,93,8.668,,3.131129,196367a07efdacde9f58fa6bfb1551740e290d382b6d25d8d6d430fc1016f36d,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,2,18,7,18,1,103,9.763,"{""axis"": ""pitch"", ""degrees"": 2.430123, ""kind"": ""orientation""}",3.131129,196367a07efdacde9f58fa6bfb1551740e290d382b6d25d8d6d430fc1016f36d,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,2,19,7,19,1,85,7.675,,,23860c5c4383c1ac9b96c1c0b3f32cb4d00e4c5930228f075e5d626ec00ae16b,,masked_ta-015,0
+masked_ta-015,test,cam,2,19,7,19,0,220,18.552,"{""axis"": ""azimuth"", ""degrees"": -54.619969, ""kind"": ""orbit""}",,23860c5c4383c1ac9b96c1c0b3f32cb4d00e4c5930228f075e5d626ec00ae16b,,masked_ta-015,0
+masked_ta-015,test,blur,2,19,7,19,1,86,8.11,,1.407866,23860c5c4383c1ac9b96c1c0b3f32cb4d00e4c5930228f075e5d626ec00ae16b,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,2,19,7,19,0,220,20.113,"{""axis"": ""azimuth"", ""degrees"": -54.619969, ""kind"": ""orbit""}",1.407866,23860c5c4383c1ac9b96c1c0b3f32cb4d00e4c5930228f075e5d626ec00ae16b,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,3,0,7,0,1,81,7.404,,,d959c6edfc8cdb56022c49d58573fd3b8b4c126e9ace34cd731f8be5be801974,,masked_ta-015,0
+masked_ta-015,test,cam,3,0,7,0,1,108,9.715,"{""kind"": ""distance"", ""scale"": 1.818829}",,d959c6edfc8cdb56022c49d58573fd3b8b4c126e9ace34cd731f8be5be801974,,masked_ta-015,0
+masked_ta-015,test,blur,3,0,7,0,1,79,7.957,,4.884077,d959c6edfc8cdb56022c49d58573fd3b8b4c126e9ace34cd731f8be5be801974,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,3,0,7,0,0,220,19.229,"{""kind"": ""distance"", ""scale"": 1.818829}",4.884077,d959c6edfc8cdb56022c49d58573fd3b8b4c126e9ace34cd731f8be5be801974,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,3,1,7,1,1,79,7.213,,,13ab14164ffb154c6a4e3cbe776950f38c137e98267e0fec5b1f1fa5374258ee,,masked_ta-015,0
+masked_ta-015,test,cam,3,1,7,1,1,92,8.398,"{""axis"": ""roll"", ""degrees"": 8.291356, ""kind"": ""orientation""}",,13ab14164ffb154c6a4e3cbe776950f38c137e98267e0fec5b1f1fa5374258ee,,masked_ta-015,0
+masked_ta-015,test,blur,3,1,7,1,1,79,7.751,,3.824952,13ab14164ffb154c6a4e3cbe776950f38c137e98267e0fec5b1f1fa5374258ee,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,3,1,7,1,1,77,7.793,"{""axis"": ""roll"", ""degrees"": 8.291356, ""kind"": ""orientation""}",3.824952,13ab14164ffb154c6a4e3cbe776950f38c137e98267e0fec5b1f1fa5374258ee,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,3,2,7,2,1,77,7.171,,,8386750fcc191c4339b2bcca12f024a2d773145a1221a819bae1ffab0e3af852,,masked_ta-015,0
+masked_ta-015,test,cam,3,2,7,2,1,98,8.912,"{""kind"": ""distance"", ""scale"": 1.564039}",,8386750fcc191c4339b2bcca12f024a2d773145a1221a819bae1ffab0e3af852,,masked_ta-015,0
+masked_ta-015,test,blur,3,2,7,2,1,72,7.261,,3.956004,8386750fcc191c4339b2bcca12f024a2d773145a1221a819bae1ffab0e3af852,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,3,2,7,2,1,78,8.024,"{""kind"": ""distance"", ""scale"": 1.564039}",3.956004,8386750fcc191c4339b2bcca12f024a2d773145a1221a819bae1ffab0e3af852,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,3,3,7,3,1,85,7.559,,,f178d8862da25ddb62f64faa802f920f89c444244d1ca7979ad429ef5fdce0b2,,masked_ta-015,0
+masked_ta-015,test,cam,3,3,7,3,0,220,17.726,"{""axis"": ""azimuth"", ""degrees"": 28.93258, ""kind"": ""orbit""}",,f178d8862da25ddb62f64faa802f920f89c444244d1ca7979ad429ef5fdce0b2,,masked_ta-015,0
+masked_ta-015,test,blur,3,3,7,3,1,82,7.956,,1.696165,f178d8862da25ddb62f64faa802f920f89c444244d1ca7979ad429ef5fdce0b2,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,3,3,7,3,0,220,18.375,"{""axis"": ""azimuth"", ""degrees"": 28.93258, ""kind"": ""orbit""}",1.696165,f178d8862da25ddb62f64faa802f920f89c444244d1ca7979ad429ef5fdce0b2,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,3,4,7,4,1,93,8.328,,,02827834011e2ef3d163084787ea392178907128709dd8e5faa786634525f4bd,,masked_ta-015,0
+masked_ta-015,test,cam,3,4,7,4,1,86,8.02,"{""kind"": ""distance"", ""scale"": 1.014391}",,02827834011e2ef3d163084787ea392178907128709dd8e5faa786634525f4bd,,masked_ta-015,0
+masked_ta-015,test,blur,3,4,7,4,1,70,7.291,,4.643093,02827834011e2ef3d163084787ea392178907128709dd8e5faa786634525f4bd,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,3,4,7,4,1,70,7.402,"{""kind"": ""distance"", ""scale"": 1.014391}",4.643093,02827834011e2ef3d163084787ea392178907128709dd8e5faa786634525f4bd,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,3,5,7,5,1,84,7.522,,,c24eea69ab4832da9075085e8028f113352e8c79e15dd291d7e256d1cc9c111a,,masked_ta-015,0
+masked_ta-015,test,cam,3,5,7,5,0,220,17.868,"{""axis"": ""azimuth"", ""degrees"": 36.82704, ""kind"": ""orbit""}",,c24eea69ab4832da9075085e8028f113352e8c79e15dd291d7e256d1cc9c111a,,masked_ta-015,0
+masked_ta-015,test,blur,3,5,7,5,1,77,8.235,,7.184836,c24eea69ab4832da9075085e8028f113352e8c79e15dd291d7e256d1cc9c111a,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,3,5,7,5,1,74,8.202,"{""axis"": ""azimuth"", ""degrees"": 36.82704, ""kind"": ""orbit""}",7.184836,c24eea69ab4832da9075085e8028f113352e8c79e15dd291d7e256d1cc9c111a,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,3,6,7,6,1,79,7.235,,,bdefd6f16335e1cf33dbff06e51f4e40fc1b2fdcaa72e47d2fbace6b590cc622,,masked_ta-015,0
+masked_ta-015,test,cam,3,6,7,6,0,220,17.297,"{""kind"": ""distance"", ""scale"": 1.914354}",,bdefd6f16335e1cf33dbff06e51f4e40fc1b2fdcaa72e47d2fbace6b590cc622,,masked_ta-015,0
+masked_ta-015,test,blur,3,6,7,6,0,220,23.557,,9.38114,bdefd6f16335e1cf33dbff06e51f4e40fc1b2fdcaa72e47d2fbace6b590cc622,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,3,6,7,6,0,220,22.846,"{""kind"": ""distance"", ""scale"": 1.914354}",9.38114,bdefd6f16335e1cf33dbff06e51f4e40fc1b2fdcaa72e47d2fbace6b590cc622,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,3,7,7,7,1,90,8.127,,,3811ae41f7cf1d3e5d50805bc6e538df6e241341698eed63dc01073e739782f4,,masked_ta-015,0
+masked_ta-015,test,cam,3,7,7,7,1,188,15.619,"{""kind"": ""distance"", ""scale"": 1.872456}",,3811ae41f7cf1d3e5d50805bc6e538df6e241341698eed63dc01073e739782f4,,masked_ta-015,0
+masked_ta-015,test,blur,3,7,7,7,0,220,23.361,,9.789126,3811ae41f7cf1d3e5d50805bc6e538df6e241341698eed63dc01073e739782f4,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,3,7,7,7,0,220,21.828,"{""kind"": ""distance"", ""scale"": 1.872456}",9.789126,3811ae41f7cf1d3e5d50805bc6e538df6e241341698eed63dc01073e739782f4,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,3,8,7,8,1,80,7.23,,,8c58ec4ba7cb82303b31719154e6302b35dea87a0f910e830244979a221c7dbc,,masked_ta-015,0
+masked_ta-015,test,cam,3,8,7,8,1,79,7.458,"{""axis"": ""elevation"", ""degrees"": -25.034848, ""kind"": ""orbit""}",,8c58ec4ba7cb82303b31719154e6302b35dea87a0f910e830244979a221c7dbc,,masked_ta-015,0
+masked_ta-015,test,blur,3,8,7,8,0,220,24.417,,9.7406,8c58ec4ba7cb82303b31719154e6302b35dea87a0f910e830244979a221c7dbc,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,3,8,7,8,0,220,23.663,"{""axis"": ""elevation"", ""degrees"": -25.034848, ""kind"": ""orbit""}",9.7406,8c58ec4ba7cb82303b31719154e6302b35dea87a0f910e830244979a221c7dbc,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,3,9,7,9,1,79,7.194,,,88791bd02fbed7970a1e2c45188262b6f949b09802cccb9c4d4b0c6d9a949ac9,,masked_ta-015,0
+masked_ta-015,test,cam,3,9,7,9,1,86,8.048,"{""kind"": ""distance"", ""scale"": 1.069021}",,88791bd02fbed7970a1e2c45188262b6f949b09802cccb9c4d4b0c6d9a949ac9,,masked_ta-015,0
+masked_ta-015,test,blur,3,9,7,9,0,220,22.38,,9.568424,88791bd02fbed7970a1e2c45188262b6f949b09802cccb9c4d4b0c6d9a949ac9,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,3,9,7,9,0,220,22.405,"{""kind"": ""distance"", ""scale"": 1.069021}",9.568424,88791bd02fbed7970a1e2c45188262b6f949b09802cccb9c4d4b0c6d9a949ac9,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,3,10,7,10,1,83,7.801,,,b8e02ee5cb874ba0e79ed70303dc8888b179617d65c49a975bbcb187c7682a94,,masked_ta-015,0
+masked_ta-015,test,cam,3,10,7,10,1,86,8.035,"{""axis"": ""pitch"", ""degrees"": 2.063632, ""kind"": ""orientation""}",,b8e02ee5cb874ba0e79ed70303dc8888b179617d65c49a975bbcb187c7682a94,,masked_ta-015,0
+masked_ta-015,test,blur,3,10,7,10,1,81,8.037,,1.836623,b8e02ee5cb874ba0e79ed70303dc8888b179617d65c49a975bbcb187c7682a94,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,3,10,7,10,1,82,8.016,"{""axis"": ""pitch"", ""degrees"": 2.063632, ""kind"": ""orientation""}",1.836623,b8e02ee5cb874ba0e79ed70303dc8888b179617d65c49a975bbcb187c7682a94,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,3,11,7,11,1,80,7.471,,,338785ce32110b9d81d0e5f35f9d94617b58e88536b513944ae7028ae5c8c17a,,masked_ta-015,0
+masked_ta-015,test,cam,3,11,7,11,1,103,9.178,"{""kind"": ""distance"", ""scale"": 1.565836}",,338785ce32110b9d81d0e5f35f9d94617b58e88536b513944ae7028ae5c8c17a,,masked_ta-015,0
+masked_ta-015,test,blur,3,11,7,11,1,78,7.693,,1.756541,338785ce32110b9d81d0e5f35f9d94617b58e88536b513944ae7028ae5c8c17a,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,3,11,7,11,1,96,8.826,"{""kind"": ""distance"", ""scale"": 1.565836}",1.756541,338785ce32110b9d81d0e5f35f9d94617b58e88536b513944ae7028ae5c8c17a,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,3,12,7,12,1,82,7.596,,,107a8580a0da06769b0610ab6c13f0812c58207238450f8023eda90181d870e2,,masked_ta-015,0
+masked_ta-015,test,cam,3,12,7,12,1,92,8.39,"{""axis"": ""elevation"", ""degrees"": -25.564683, ""kind"": ""orbit""}",,107a8580a0da06769b0610ab6c13f0812c58207238450f8023eda90181d870e2,,masked_ta-015,0
+masked_ta-015,test,blur,3,12,7,12,1,79,7.565,,2.540313,107a8580a0da06769b0610ab6c13f0812c58207238450f8023eda90181d870e2,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,3,12,7,12,1,99,9.462,"{""axis"": ""elevation"", ""degrees"": -25.564683, ""kind"": ""orbit""}",2.540313,107a8580a0da06769b0610ab6c13f0812c58207238450f8023eda90181d870e2,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,3,13,7,13,1,81,7.507,,,c3ad1bd50433dcab4262d4db0d2d5c28b8698d6d21bad886b3cb572df1badba1,,masked_ta-015,0
+masked_ta-015,test,cam,3,13,7,13,1,86,7.96,"{""kind"": ""distance"", ""scale"": 1.054262}",,c3ad1bd50433dcab4262d4db0d2d5c28b8698d6d21bad886b3cb572df1badba1,,masked_ta-015,0
+masked_ta-015,test,blur,3,13,7,13,1,80,8.089,,5.038698,c3ad1bd50433dcab4262d4db0d2d5c28b8698d6d21bad886b3cb572df1badba1,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,3,13,7,13,1,79,8.173,"{""kind"": ""distance"", ""scale"": 1.054262}",5.038698,c3ad1bd50433dcab4262d4db0d2d5c28b8698d6d21bad886b3cb572df1badba1,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,3,14,7,14,1,108,9.454,,,447481571d0890b39d1a56bbfe362a0bc51be2d4a2147f057102f6f5bfa26c0e,,masked_ta-015,0
+masked_ta-015,test,cam,3,14,7,14,1,101,9.182,"{""axis"": ""yaw"", ""degrees"": -3.69173, ""kind"": ""orientation""}",,447481571d0890b39d1a56bbfe362a0bc51be2d4a2147f057102f6f5bfa26c0e,,masked_ta-015,0
+masked_ta-015,test,blur,3,14,7,14,1,80,7.977,,3.792034,447481571d0890b39d1a56bbfe362a0bc51be2d4a2147f057102f6f5bfa26c0e,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,3,14,7,14,1,79,8.011,"{""axis"": ""yaw"", ""degrees"": -3.69173, ""kind"": ""orientation""}",3.792034,447481571d0890b39d1a56bbfe362a0bc51be2d4a2147f057102f6f5bfa26c0e,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,3,15,7,15,1,77,7.088,,,3008454ec990c2ac89d799db19554f0dcddc147c6901df90b75465d1cb2e93fc,,masked_ta-015,0
+masked_ta-015,test,cam,3,15,7,15,1,93,8.472,"{""kind"": ""distance"", ""scale"": 1.678432}",,3008454ec990c2ac89d799db19554f0dcddc147c6901df90b75465d1cb2e93fc,,masked_ta-015,0
+masked_ta-015,test,blur,3,15,7,15,1,77,7.805,,4.331975,3008454ec990c2ac89d799db19554f0dcddc147c6901df90b75465d1cb2e93fc,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,3,15,7,15,1,81,8.191,"{""kind"": ""distance"", ""scale"": 1.678432}",4.331975,3008454ec990c2ac89d799db19554f0dcddc147c6901df90b75465d1cb2e93fc,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,3,16,7,16,1,87,7.849,,,169ad4461c62b32d792146cadcf79bc46693d83d0a0d19a412df08c82ef75559,,masked_ta-015,0
+masked_ta-015,test,cam,3,16,7,16,1,86,8.003,"{""kind"": ""distance"", ""scale"": 1.011176}",,169ad4461c62b32d792146cadcf79bc46693d83d0a0d19a412df08c82ef75559,,masked_ta-015,0
+masked_ta-015,test,blur,3,16,7,16,1,77,8.085,,6.049638,169ad4461c62b32d792146cadcf79bc46693d83d0a0d19a412df08c82ef75559,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,3,16,7,16,1,77,8.275,"{""kind"": ""distance"", ""scale"": 1.011176}",6.049638,169ad4461c62b32d792146cadcf79bc46693d83d0a0d19a412df08c82ef75559,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,3,17,7,17,1,82,7.578,,,c82d2fff9ed88b74ac397894b3a3cb2de7510be0e8818f3f101e9588279fc4e7,,masked_ta-015,0
+masked_ta-015,test,cam,3,17,7,17,1,80,7.594,"{""axis"": ""yaw"", ""degrees"": -4.878347, ""kind"": ""orientation""}",,c82d2fff9ed88b74ac397894b3a3cb2de7510be0e8818f3f101e9588279fc4e7,,masked_ta-015,0
+masked_ta-015,test,blur,3,17,7,17,1,83,8.332,,3.051722,c82d2fff9ed88b74ac397894b3a3cb2de7510be0e8818f3f101e9588279fc4e7,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,3,17,7,17,1,76,7.674,"{""axis"": ""yaw"", ""degrees"": -4.878347, ""kind"": ""orientation""}",3.051722,c82d2fff9ed88b74ac397894b3a3cb2de7510be0e8818f3f101e9588279fc4e7,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,3,18,7,18,1,78,7.272,,,bd09707518136df7f6a5b650d305907357c7c4f8374f51b096bfba71fd9e64c5,,masked_ta-015,0
+masked_ta-015,test,cam,3,18,7,18,1,81,7.868,"{""axis"": ""roll"", ""degrees"": -6.191484, ""kind"": ""orientation""}",,bd09707518136df7f6a5b650d305907357c7c4f8374f51b096bfba71fd9e64c5,,masked_ta-015,0
+masked_ta-015,test,blur,3,18,7,18,1,80,8.243,,4.712508,bd09707518136df7f6a5b650d305907357c7c4f8374f51b096bfba71fd9e64c5,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,3,18,7,18,1,78,8.113,"{""axis"": ""roll"", ""degrees"": -6.191484, ""kind"": ""orientation""}",4.712508,bd09707518136df7f6a5b650d305907357c7c4f8374f51b096bfba71fd9e64c5,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,3,19,7,19,1,80,7.401,,,7ff843ce91a96887d369d48ac94f8049871f8a0a09ec5577c8535a8822ec37e8,,masked_ta-015,0
+masked_ta-015,test,cam,3,19,7,19,1,81,7.628,"{""axis"": ""pitch"", ""degrees"": 2.854067, ""kind"": ""orientation""}",,7ff843ce91a96887d369d48ac94f8049871f8a0a09ec5577c8535a8822ec37e8,,masked_ta-015,0
+masked_ta-015,test,blur,3,19,7,19,0,220,22.794,,9.324936,7ff843ce91a96887d369d48ac94f8049871f8a0a09ec5577c8535a8822ec37e8,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,3,19,7,19,0,220,23.268,"{""axis"": ""pitch"", ""degrees"": 2.854067, ""kind"": ""orientation""}",9.324936,7ff843ce91a96887d369d48ac94f8049871f8a0a09ec5577c8535a8822ec37e8,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,4,0,7,0,1,121,10.264,,,09ce03a3f1c49a9da42a7cbe35e6b0524a36b71b0a441cfdc69d63a7f056b487,,masked_ta-015,0
+masked_ta-015,test,cam,4,0,7,0,1,120,10.342,"{""axis"": ""pitch"", ""degrees"": 3.209539, ""kind"": ""orientation""}",,09ce03a3f1c49a9da42a7cbe35e6b0524a36b71b0a441cfdc69d63a7f056b487,,masked_ta-015,0
+masked_ta-015,test,blur,4,0,7,0,1,111,11.583,,8.721547,09ce03a3f1c49a9da42a7cbe35e6b0524a36b71b0a441cfdc69d63a7f056b487,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,4,0,7,0,0,220,22.262,"{""axis"": ""pitch"", ""degrees"": 3.209539, ""kind"": ""orientation""}",8.721547,09ce03a3f1c49a9da42a7cbe35e6b0524a36b71b0a441cfdc69d63a7f056b487,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,4,1,7,1,1,132,10.928,,,8053da7e21fa02e4a5c0518108b99f954474d822a625ddc0487d0036878c34af,,masked_ta-015,0
+masked_ta-015,test,cam,4,1,7,1,0,220,17.552,"{""kind"": ""distance"", ""scale"": 1.959714}",,8053da7e21fa02e4a5c0518108b99f954474d822a625ddc0487d0036878c34af,,masked_ta-015,0
+masked_ta-015,test,blur,4,1,7,1,1,119,10.837,,3.422854,8053da7e21fa02e4a5c0518108b99f954474d822a625ddc0487d0036878c34af,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,4,1,7,1,1,126,11.733,"{""kind"": ""distance"", ""scale"": 1.959714}",3.422854,8053da7e21fa02e4a5c0518108b99f954474d822a625ddc0487d0036878c34af,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,4,2,7,2,1,120,9.961,,,376a9f8146813df2eba43a30dc4884148425437c631b1e8be2e958fa7f66b06b,,masked_ta-015,0
+masked_ta-015,test,cam,4,2,7,2,1,145,12.232,"{""kind"": ""distance"", ""scale"": 1.669413}",,376a9f8146813df2eba43a30dc4884148425437c631b1e8be2e958fa7f66b06b,,masked_ta-015,0
+masked_ta-015,test,blur,4,2,7,2,1,114,11.865,,9.340755,376a9f8146813df2eba43a30dc4884148425437c631b1e8be2e958fa7f66b06b,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,4,2,7,2,1,111,11.777,"{""kind"": ""distance"", ""scale"": 1.669413}",9.340755,376a9f8146813df2eba43a30dc4884148425437c631b1e8be2e958fa7f66b06b,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,4,3,7,3,1,126,10.66,,,8caa58ba87d1cb1139f985a175104d2d146df0190186bc1b84beb81ed4a594fa,,masked_ta-015,0
+masked_ta-015,test,cam,4,3,7,3,1,121,10.547,"{""axis"": ""yaw"", ""degrees"": -2.854299, ""kind"": ""orientation""}",,8caa58ba87d1cb1139f985a175104d2d146df0190186bc1b84beb81ed4a594fa,,masked_ta-015,0
+masked_ta-015,test,blur,4,3,7,3,1,127,11.627,,3.460316,8caa58ba87d1cb1139f985a175104d2d146df0190186bc1b84beb81ed4a594fa,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,4,3,7,3,1,125,11.77,"{""axis"": ""yaw"", ""degrees"": -2.854299, ""kind"": ""orientation""}",3.460316,8caa58ba87d1cb1139f985a175104d2d146df0190186bc1b84beb81ed4a594fa,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,4,4,7,4,1,124,10.412,,,a5619388fd6718ab672a52809486bf59de11a8a7cfdd1eedf4f691a3011d46d3,,masked_ta-015,0
+masked_ta-015,test,cam,4,4,7,4,0,220,18.213,"{""axis"": ""elevation"", ""degrees"": -24.376766, ""kind"": ""orbit""}",,a5619388fd6718ab672a52809486bf59de11a8a7cfdd1eedf4f691a3011d46d3,,masked_ta-015,0
+masked_ta-015,test,blur,4,4,7,4,1,117,10.932,,4.326239,a5619388fd6718ab672a52809486bf59de11a8a7cfdd1eedf4f691a3011d46d3,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,4,4,7,4,0,220,19.55,"{""axis"": ""elevation"", ""degrees"": -24.376766, ""kind"": ""orbit""}",4.326239,a5619388fd6718ab672a52809486bf59de11a8a7cfdd1eedf4f691a3011d46d3,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,4,5,7,5,1,122,10.424,,,306d7d7382a8012bad91b4bc905efbd1e5cbd3f0285d93f9b445e3d8693b6e03,,masked_ta-015,0
+masked_ta-015,test,cam,4,5,7,5,1,137,11.915,"{""kind"": ""distance"", ""scale"": 1.252044}",,306d7d7382a8012bad91b4bc905efbd1e5cbd3f0285d93f9b445e3d8693b6e03,,masked_ta-015,0
+masked_ta-015,test,blur,4,5,7,5,1,129,11.628,,2.991825,306d7d7382a8012bad91b4bc905efbd1e5cbd3f0285d93f9b445e3d8693b6e03,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,4,5,7,5,1,128,11.804,"{""kind"": ""distance"", ""scale"": 1.252044}",2.991825,306d7d7382a8012bad91b4bc905efbd1e5cbd3f0285d93f9b445e3d8693b6e03,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,4,6,7,6,1,120,10.091,,,1a83a4361c0c8819970015e4ed24c156132f4d023b05c98c496350df1361fdfe,,masked_ta-015,0
+masked_ta-015,test,cam,4,6,7,6,0,220,18.38,"{""axis"": ""elevation"", ""degrees"": -25.830576, ""kind"": ""orbit""}",,1a83a4361c0c8819970015e4ed24c156132f4d023b05c98c496350df1361fdfe,,masked_ta-015,0
+masked_ta-015,test,blur,4,6,7,6,1,118,11.027,,4.940792,1a83a4361c0c8819970015e4ed24c156132f4d023b05c98c496350df1361fdfe,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,4,6,7,6,1,139,12.973,"{""axis"": ""elevation"", ""degrees"": -25.830576, ""kind"": ""orbit""}",4.940792,1a83a4361c0c8819970015e4ed24c156132f4d023b05c98c496350df1361fdfe,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,4,7,7,7,1,128,10.627,,,68e3dba8c351f7f427928765e8d3711bbfcc4dab6185eaf28d7cde9380ba3b73,,masked_ta-015,0
+masked_ta-015,test,cam,4,7,7,7,0,220,17.061,"{""kind"": ""distance"", ""scale"": 1.357244}",,68e3dba8c351f7f427928765e8d3711bbfcc4dab6185eaf28d7cde9380ba3b73,,masked_ta-015,0
+masked_ta-015,test,blur,4,7,7,7,1,123,12.734,,9.452,68e3dba8c351f7f427928765e8d3711bbfcc4dab6185eaf28d7cde9380ba3b73,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,4,7,7,7,0,220,21.768,"{""kind"": ""distance"", ""scale"": 1.357244}",9.452,68e3dba8c351f7f427928765e8d3711bbfcc4dab6185eaf28d7cde9380ba3b73,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,4,8,7,8,1,119,10.368,,,64c26ec6685c82410dcbe4ae4cfda2edc5b0f049ffc320246d8c7df717fcb563,,masked_ta-015,0
+masked_ta-015,test,cam,4,8,7,8,1,145,12.062,"{""kind"": ""distance"", ""scale"": 1.355456}",,64c26ec6685c82410dcbe4ae4cfda2edc5b0f049ffc320246d8c7df717fcb563,,masked_ta-015,0
+masked_ta-015,test,blur,4,8,7,8,1,124,11.479,,3.830532,64c26ec6685c82410dcbe4ae4cfda2edc5b0f049ffc320246d8c7df717fcb563,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,4,8,7,8,1,131,12.259,"{""kind"": ""distance"", ""scale"": 1.355456}",3.830532,64c26ec6685c82410dcbe4ae4cfda2edc5b0f049ffc320246d8c7df717fcb563,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,4,9,7,9,1,117,9.946,,,b72c0417dcb0701ad470c0120f0fe56625f8bcbee9c03ee1338fe36b8db439c2,,masked_ta-015,0
+masked_ta-015,test,cam,4,9,7,9,1,113,10.033,"{""axis"": ""yaw"", ""degrees"": -2.573005, ""kind"": ""orientation""}",,b72c0417dcb0701ad470c0120f0fe56625f8bcbee9c03ee1338fe36b8db439c2,,masked_ta-015,0
+masked_ta-015,test,blur,4,9,7,9,1,121,11.368,,3.44302,b72c0417dcb0701ad470c0120f0fe56625f8bcbee9c03ee1338fe36b8db439c2,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,4,9,7,9,1,119,11.176,"{""axis"": ""yaw"", ""degrees"": -2.573005, ""kind"": ""orientation""}",3.44302,b72c0417dcb0701ad470c0120f0fe56625f8bcbee9c03ee1338fe36b8db439c2,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,4,10,7,10,1,125,10.484,,,2fef3e7fc3057fb2cbc4c26c8c35e1bc85c9590bf3cce407376d370e43510627,,masked_ta-015,0
+masked_ta-015,test,cam,4,10,7,10,0,220,17.553,"{""axis"": ""azimuth"", ""degrees"": 39.583159, ""kind"": ""orbit""}",,2fef3e7fc3057fb2cbc4c26c8c35e1bc85c9590bf3cce407376d370e43510627,,masked_ta-015,0
+masked_ta-015,test,blur,4,10,7,10,1,105,10.389,,5.194659,2fef3e7fc3057fb2cbc4c26c8c35e1bc85c9590bf3cce407376d370e43510627,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,4,10,7,10,0,220,20.057,"{""axis"": ""azimuth"", ""degrees"": 39.583159, ""kind"": ""orbit""}",5.194659,2fef3e7fc3057fb2cbc4c26c8c35e1bc85c9590bf3cce407376d370e43510627,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,4,11,7,11,1,120,9.956,,,7c194a3233ea33a0df756ff3daf63032f05e79f14bf694a745fbfeb9fb7b152f,,masked_ta-015,0
+masked_ta-015,test,cam,4,11,7,11,1,120,10.394,"{""axis"": ""yaw"", ""degrees"": -3.205611, ""kind"": ""orientation""}",,7c194a3233ea33a0df756ff3daf63032f05e79f14bf694a745fbfeb9fb7b152f,,masked_ta-015,0
+masked_ta-015,test,blur,4,11,7,11,1,121,11.244,,3.442457,7c194a3233ea33a0df756ff3daf63032f05e79f14bf694a745fbfeb9fb7b152f,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,4,11,7,11,1,118,11.098,"{""axis"": ""yaw"", ""degrees"": -3.205611, ""kind"": ""orientation""}",3.442457,7c194a3233ea33a0df756ff3daf63032f05e79f14bf694a745fbfeb9fb7b152f,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,4,12,7,12,1,125,10.585,,,ab506f6ca0cee245ddc58be256ab57e3dd08ec13ec47f974a2d7c4ca2485adc8,,masked_ta-015,0
+masked_ta-015,test,cam,4,12,7,12,1,143,11.959,"{""kind"": ""distance"", ""scale"": 1.614459}",,ab506f6ca0cee245ddc58be256ab57e3dd08ec13ec47f974a2d7c4ca2485adc8,,masked_ta-015,0
+masked_ta-015,test,blur,4,12,7,12,1,126,12.805,,8.282321,ab506f6ca0cee245ddc58be256ab57e3dd08ec13ec47f974a2d7c4ca2485adc8,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,4,12,7,12,1,128,13.145,"{""kind"": ""distance"", ""scale"": 1.614459}",8.282321,ab506f6ca0cee245ddc58be256ab57e3dd08ec13ec47f974a2d7c4ca2485adc8,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,4,13,7,13,1,135,11.211,,,e60461ed7f12b0fef9af2e7b6801e536db23f0bc4e1c709ca67c23de8b1ddbf2,,masked_ta-015,0
+masked_ta-015,test,cam,4,13,7,13,1,124,10.697,"{""axis"": ""roll"", ""degrees"": 7.889041, ""kind"": ""orientation""}",,e60461ed7f12b0fef9af2e7b6801e536db23f0bc4e1c709ca67c23de8b1ddbf2,,masked_ta-015,0
+masked_ta-015,test,blur,4,13,7,13,1,119,11.828,,7.014898,e60461ed7f12b0fef9af2e7b6801e536db23f0bc4e1c709ca67c23de8b1ddbf2,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,4,13,7,13,1,130,13.15,"{""axis"": ""roll"", ""degrees"": 7.889041, ""kind"": ""orientation""}",7.014898,e60461ed7f12b0fef9af2e7b6801e536db23f0bc4e1c709ca67c23de8b1ddbf2,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,4,14,7,14,1,114,9.861,,,5fa1e9c02b9b316be352b2096b52d22553a4451127dd9b94c363f65636514240,,masked_ta-015,0
+masked_ta-015,test,cam,4,14,7,14,1,122,10.622,"{""axis"": ""yaw"", ""degrees"": -3.68164, ""kind"": ""orientation""}",,5fa1e9c02b9b316be352b2096b52d22553a4451127dd9b94c363f65636514240,,masked_ta-015,0
+masked_ta-015,test,blur,4,14,7,14,1,109,10.283,,3.497762,5fa1e9c02b9b316be352b2096b52d22553a4451127dd9b94c363f65636514240,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,4,14,7,14,1,108,10.342,"{""axis"": ""yaw"", ""degrees"": -3.68164, ""kind"": ""orientation""}",3.497762,5fa1e9c02b9b316be352b2096b52d22553a4451127dd9b94c363f65636514240,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,4,15,7,15,1,117,9.943,,,29ffd2b0c90cbbd43311503391083171a9906f6aba4b03d719e05073e0d6fb2f,,masked_ta-015,0
+masked_ta-015,test,cam,4,15,7,15,0,220,17.019,"{""kind"": ""distance"", ""scale"": 1.670691}",,29ffd2b0c90cbbd43311503391083171a9906f6aba4b03d719e05073e0d6fb2f,,masked_ta-015,0
+masked_ta-015,test,blur,4,15,7,15,1,115,11.801,,8.056739,29ffd2b0c90cbbd43311503391083171a9906f6aba4b03d719e05073e0d6fb2f,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,4,15,7,15,1,117,12.435,"{""kind"": ""distance"", ""scale"": 1.670691}",8.056739,29ffd2b0c90cbbd43311503391083171a9906f6aba4b03d719e05073e0d6fb2f,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,4,16,7,16,1,119,10.22,,,38f8719ffe4b40398e5c4252afd116be433536fcd504d195580143e0fcd23610,,masked_ta-015,0
+masked_ta-015,test,cam,4,16,7,16,1,126,10.902,"{""axis"": ""pitch"", ""degrees"": 2.202697, ""kind"": ""orientation""}",,38f8719ffe4b40398e5c4252afd116be433536fcd504d195580143e0fcd23610,,masked_ta-015,0
+masked_ta-015,test,blur,4,16,7,16,1,116,12.025,,8.327579,38f8719ffe4b40398e5c4252afd116be433536fcd504d195580143e0fcd23610,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,4,16,7,16,1,116,11.963,"{""axis"": ""pitch"", ""degrees"": 2.202697, ""kind"": ""orientation""}",8.327579,38f8719ffe4b40398e5c4252afd116be433536fcd504d195580143e0fcd23610,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,4,17,7,17,1,129,10.908,,,4b16dea36be2c9ad9e8fce81c14711d7fd07b5fc10d78a8690dc743603da5cc6,,masked_ta-015,0
+masked_ta-015,test,cam,4,17,7,17,1,121,10.48,"{""axis"": ""roll"", ""degrees"": 2.264053, ""kind"": ""orientation""}",,4b16dea36be2c9ad9e8fce81c14711d7fd07b5fc10d78a8690dc743603da5cc6,,masked_ta-015,0
+masked_ta-015,test,blur,4,17,7,17,1,128,11.322,,1.404831,4b16dea36be2c9ad9e8fce81c14711d7fd07b5fc10d78a8690dc743603da5cc6,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,4,17,7,17,1,124,11.307,"{""axis"": ""roll"", ""degrees"": 2.264053, ""kind"": ""orientation""}",1.404831,4b16dea36be2c9ad9e8fce81c14711d7fd07b5fc10d78a8690dc743603da5cc6,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,4,18,7,18,1,126,10.717,,,9f602de18ee7b5de8318944c2ad8d6a20b031df77eb2b106a5f41541f6ccf86d,,masked_ta-015,0
+masked_ta-015,test,cam,4,18,7,18,1,129,10.905,"{""axis"": ""pitch"", ""degrees"": 3.379635, ""kind"": ""orientation""}",,9f602de18ee7b5de8318944c2ad8d6a20b031df77eb2b106a5f41541f6ccf86d,,masked_ta-015,0
+masked_ta-015,test,blur,4,18,7,18,1,118,11.275,,4.848848,9f602de18ee7b5de8318944c2ad8d6a20b031df77eb2b106a5f41541f6ccf86d,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,4,18,7,18,1,120,11.597,"{""axis"": ""pitch"", ""degrees"": 3.379635, ""kind"": ""orientation""}",4.848848,9f602de18ee7b5de8318944c2ad8d6a20b031df77eb2b106a5f41541f6ccf86d,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,4,19,7,19,1,118,10.059,,,23eacd28e5aa652bd74c6a72875c604dff5dba5ef6349522e8812214c4ebb9f5,,masked_ta-015,0
+masked_ta-015,test,cam,4,19,7,19,1,130,11.131,"{""kind"": ""distance"", ""scale"": 1.046317}",,23eacd28e5aa652bd74c6a72875c604dff5dba5ef6349522e8812214c4ebb9f5,,masked_ta-015,0
+masked_ta-015,test,blur,4,19,7,19,1,151,14.623,,7.282825,23eacd28e5aa652bd74c6a72875c604dff5dba5ef6349522e8812214c4ebb9f5,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,4,19,7,19,0,220,21.209,"{""kind"": ""distance"", ""scale"": 1.046317}",7.282825,23eacd28e5aa652bd74c6a72875c604dff5dba5ef6349522e8812214c4ebb9f5,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,5,0,7,0,1,86,7.883,,,1e3f9d2abed9adcf10fa92bbb0f16dd85883e5bb19b9c51023c785d25c505ccc,,masked_ta-015,0
+masked_ta-015,test,cam,5,0,7,0,1,91,8.574,"{""kind"": ""distance"", ""scale"": 1.102141}",,1e3f9d2abed9adcf10fa92bbb0f16dd85883e5bb19b9c51023c785d25c505ccc,,masked_ta-015,0
+masked_ta-015,test,blur,5,0,7,0,1,94,9.186,,3.894975,1e3f9d2abed9adcf10fa92bbb0f16dd85883e5bb19b9c51023c785d25c505ccc,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,5,0,7,0,1,87,8.615,"{""kind"": ""distance"", ""scale"": 1.102141}",3.894975,1e3f9d2abed9adcf10fa92bbb0f16dd85883e5bb19b9c51023c785d25c505ccc,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,5,1,7,1,1,86,7.961,,,b92e5e20f4c7a7121270dceeae2c631ad4140f9cf9939f952378361ea18fd7b0,,masked_ta-015,0
+masked_ta-015,test,cam,5,1,7,1,0,220,17.721,"{""axis"": ""roll"", ""degrees"": -2.753619, ""kind"": ""orientation""}",,b92e5e20f4c7a7121270dceeae2c631ad4140f9cf9939f952378361ea18fd7b0,,masked_ta-015,0
+masked_ta-015,test,blur,5,1,7,1,1,90,9.341,,5.488802,b92e5e20f4c7a7121270dceeae2c631ad4140f9cf9939f952378361ea18fd7b0,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,5,1,7,1,1,94,9.829,"{""axis"": ""roll"", ""degrees"": -2.753619, ""kind"": ""orientation""}",5.488802,b92e5e20f4c7a7121270dceeae2c631ad4140f9cf9939f952378361ea18fd7b0,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,5,2,7,2,1,90,8.499,,,3fbfe25d86b4265a8f83dbba1e22a0aa13032e148b59b7d25a3daa65b5888857,,masked_ta-015,0
+masked_ta-015,test,cam,5,2,7,2,1,82,7.913,"{""axis"": ""pitch"", ""degrees"": -3.335964, ""kind"": ""orientation""}",,3fbfe25d86b4265a8f83dbba1e22a0aa13032e148b59b7d25a3daa65b5888857,,masked_ta-015,0
+masked_ta-015,test,blur,5,2,7,2,1,85,8.441,,3.479018,3fbfe25d86b4265a8f83dbba1e22a0aa13032e148b59b7d25a3daa65b5888857,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,5,2,7,2,1,94,9.579,"{""axis"": ""pitch"", ""degrees"": -3.335964, ""kind"": ""orientation""}",3.479018,3fbfe25d86b4265a8f83dbba1e22a0aa13032e148b59b7d25a3daa65b5888857,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,5,3,7,3,1,101,9.252,,,fda7ea1d04a06d52b6db8836f46a7187fa6652c5546e94580aa2352121d95105,,masked_ta-015,0
+masked_ta-015,test,cam,5,3,7,3,1,97,9.096,"{""axis"": ""pitch"", ""degrees"": 2.845153, ""kind"": ""orientation""}",,fda7ea1d04a06d52b6db8836f46a7187fa6652c5546e94580aa2352121d95105,,masked_ta-015,0
+masked_ta-015,test,blur,5,3,7,3,1,83,8.433,,4.104113,fda7ea1d04a06d52b6db8836f46a7187fa6652c5546e94580aa2352121d95105,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,5,3,7,3,1,82,8.453,"{""axis"": ""pitch"", ""degrees"": 2.845153, ""kind"": ""orientation""}",4.104113,fda7ea1d04a06d52b6db8836f46a7187fa6652c5546e94580aa2352121d95105,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,5,4,7,4,1,84,7.953,,,f4b6ff428885a991bc01625aa9b089df4f3b8c725372d4f300f486374adfcb9c,,masked_ta-015,0
+masked_ta-015,test,cam,5,4,7,4,1,84,7.868,"{""axis"": ""elevation"", ""degrees"": -22.590885, ""kind"": ""orbit""}",,f4b6ff428885a991bc01625aa9b089df4f3b8c725372d4f300f486374adfcb9c,,masked_ta-015,0
+masked_ta-015,test,blur,5,4,7,4,0,220,21.599,,7.658159,f4b6ff428885a991bc01625aa9b089df4f3b8c725372d4f300f486374adfcb9c,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,5,4,7,4,1,94,10.373,"{""axis"": ""elevation"", ""degrees"": -22.590885, ""kind"": ""orbit""}",7.658159,f4b6ff428885a991bc01625aa9b089df4f3b8c725372d4f300f486374adfcb9c,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,5,5,7,5,1,82,7.674,,,b7b15c0ae915bce4d18800db8670f9ddbd385a58f8ddb15b0b9403316b7a613e,,masked_ta-015,0
+masked_ta-015,test,cam,5,5,7,5,1,87,8.382,"{""axis"": ""pitch"", ""degrees"": -4.850708, ""kind"": ""orientation""}",,b7b15c0ae915bce4d18800db8670f9ddbd385a58f8ddb15b0b9403316b7a613e,,masked_ta-015,0
+masked_ta-015,test,blur,5,5,7,5,1,81,7.928,,1.53311,b7b15c0ae915bce4d18800db8670f9ddbd385a58f8ddb15b0b9403316b7a613e,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,5,5,7,5,1,105,10.762,"{""axis"": ""pitch"", ""degrees"": -4.850708, ""kind"": ""orientation""}",1.53311,b7b15c0ae915bce4d18800db8670f9ddbd385a58f8ddb15b0b9403316b7a613e,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,5,6,7,6,1,87,7.638,,,44fc37c698b912d35aed42819ae97117b46682604c5f219ef53e01afb7920f14,,masked_ta-015,0
+masked_ta-015,test,cam,5,6,7,6,0,220,19.156,"{""kind"": ""distance"", ""scale"": 1.995694}",,44fc37c698b912d35aed42819ae97117b46682604c5f219ef53e01afb7920f14,,masked_ta-015,0
+masked_ta-015,test,blur,5,6,7,6,1,81,8.085,,3.958709,44fc37c698b912d35aed42819ae97117b46682604c5f219ef53e01afb7920f14,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,5,6,7,6,1,112,10.661,"{""kind"": ""distance"", ""scale"": 1.995694}",3.958709,44fc37c698b912d35aed42819ae97117b46682604c5f219ef53e01afb7920f14,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,5,7,7,7,1,82,7.461,,,fb78ddd5b36ff3e70b3ec60e07d40a833d681175df6175766c75b699f2350aad,,masked_ta-015,0
+masked_ta-015,test,cam,5,7,7,7,0,220,18.77,"{""kind"": ""distance"", ""scale"": 1.65235}",,fb78ddd5b36ff3e70b3ec60e07d40a833d681175df6175766c75b699f2350aad,,masked_ta-015,0
+masked_ta-015,test,blur,5,7,7,7,1,94,10.244,,8.062834,fb78ddd5b36ff3e70b3ec60e07d40a833d681175df6175766c75b699f2350aad,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,5,7,7,7,0,220,21.573,"{""kind"": ""distance"", ""scale"": 1.65235}",8.062834,fb78ddd5b36ff3e70b3ec60e07d40a833d681175df6175766c75b699f2350aad,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,5,8,7,8,1,81,7.52,,,a240ef8528b8264b7e0d80a738e45059d0603830ce0376ccb5c3393c0b94b175,,masked_ta-015,0
+masked_ta-015,test,cam,5,8,7,8,1,134,11.131,"{""kind"": ""distance"", ""scale"": 1.524639}",,a240ef8528b8264b7e0d80a738e45059d0603830ce0376ccb5c3393c0b94b175,,masked_ta-015,0
+masked_ta-015,test,blur,5,8,7,8,1,88,9.314,,6.806444,a240ef8528b8264b7e0d80a738e45059d0603830ce0376ccb5c3393c0b94b175,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,5,8,7,8,0,220,20.882,"{""kind"": ""distance"", ""scale"": 1.524639}",6.806444,a240ef8528b8264b7e0d80a738e45059d0603830ce0376ccb5c3393c0b94b175,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,5,9,7,9,1,90,8.131,,,b211a9f88ad2359bb97548efdcae1defd2fbd17d840797c0bb195e9985801e97,,masked_ta-015,0
+masked_ta-015,test,cam,5,9,7,9,1,88,8.339,"{""axis"": ""elevation"", ""degrees"": -17.802753, ""kind"": ""orbit""}",,b211a9f88ad2359bb97548efdcae1defd2fbd17d840797c0bb195e9985801e97,,masked_ta-015,0
+masked_ta-015,test,blur,5,9,7,9,1,86,8.631,,4.137471,b211a9f88ad2359bb97548efdcae1defd2fbd17d840797c0bb195e9985801e97,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,5,9,7,9,1,78,7.962,"{""axis"": ""elevation"", ""degrees"": -17.802753, ""kind"": ""orbit""}",4.137471,b211a9f88ad2359bb97548efdcae1defd2fbd17d840797c0bb195e9985801e97,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,5,10,7,10,1,87,7.746,,,7f3400a0a9c8292b807b9237912dcadd7810fb874a60aa1faf1730bdab470ebd,,masked_ta-015,0
+masked_ta-015,test,cam,5,10,7,10,1,88,8.319,"{""axis"": ""pitch"", ""degrees"": -4.60498, ""kind"": ""orientation""}",,7f3400a0a9c8292b807b9237912dcadd7810fb874a60aa1faf1730bdab470ebd,,masked_ta-015,0
+masked_ta-015,test,blur,5,10,7,10,1,94,9.43,,3.785523,7f3400a0a9c8292b807b9237912dcadd7810fb874a60aa1faf1730bdab470ebd,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,5,10,7,10,0,220,19.548,"{""axis"": ""pitch"", ""degrees"": -4.60498, ""kind"": ""orientation""}",3.785523,7f3400a0a9c8292b807b9237912dcadd7810fb874a60aa1faf1730bdab470ebd,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,5,11,7,11,1,87,8.11,,,af243b8ab9dc54bdca158c2c691f63f445a22cea43940844d563f5b663ca8570,,masked_ta-015,0
+masked_ta-015,test,cam,5,11,7,11,1,78,7.487,"{""axis"": ""elevation"", ""degrees"": -21.838627, ""kind"": ""orbit""}",,af243b8ab9dc54bdca158c2c691f63f445a22cea43940844d563f5b663ca8570,,masked_ta-015,0
+masked_ta-015,test,blur,5,11,7,11,1,74,7.779,,3.382925,af243b8ab9dc54bdca158c2c691f63f445a22cea43940844d563f5b663ca8570,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,5,11,7,11,0,220,19.056,"{""axis"": ""elevation"", ""degrees"": -21.838627, ""kind"": ""orbit""}",3.382925,af243b8ab9dc54bdca158c2c691f63f445a22cea43940844d563f5b663ca8570,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,5,12,7,12,1,84,7.795,,,085925f82a584264c3fd1d632bfdfbe9ebc3e4853b089e95154950e290f77a18,,masked_ta-015,0
+masked_ta-015,test,cam,5,12,7,12,1,92,8.642,"{""axis"": ""azimuth"", ""degrees"": -39.423833, ""kind"": ""orbit""}",,085925f82a584264c3fd1d632bfdfbe9ebc3e4853b089e95154950e290f77a18,,masked_ta-015,0
+masked_ta-015,test,blur,5,12,7,12,1,86,8.697,,4.234216,085925f82a584264c3fd1d632bfdfbe9ebc3e4853b089e95154950e290f77a18,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,5,12,7,12,0,220,21.119,"{""axis"": ""azimuth"", ""degrees"": -39.423833, ""kind"": ""orbit""}",4.234216,085925f82a584264c3fd1d632bfdfbe9ebc3e4853b089e95154950e290f77a18,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,5,13,7,13,1,81,7.773,,,b9a8c2e63e3cfbcac1fb0162d0979b7a9f9465e083523b71034655011be3a036,,masked_ta-015,0
+masked_ta-015,test,cam,5,13,7,13,1,105,9.451,"{""kind"": ""distance"", ""scale"": 1.758717}",,b9a8c2e63e3cfbcac1fb0162d0979b7a9f9465e083523b71034655011be3a036,,masked_ta-015,0
+masked_ta-015,test,blur,5,13,7,13,1,78,7.896,,3.005342,b9a8c2e63e3cfbcac1fb0162d0979b7a9f9465e083523b71034655011be3a036,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,5,13,7,13,0,220,19.506,"{""kind"": ""distance"", ""scale"": 1.758717}",3.005342,b9a8c2e63e3cfbcac1fb0162d0979b7a9f9465e083523b71034655011be3a036,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,5,14,7,14,1,88,7.89,,,0b9871a65d4865b5e0e378b05bfb010c5028449ec8b3a6f8f526c700cd342e07,,masked_ta-015,0
+masked_ta-015,test,cam,5,14,7,14,1,87,8.236,"{""axis"": ""pitch"", ""degrees"": -3.542006, ""kind"": ""orientation""}",,0b9871a65d4865b5e0e378b05bfb010c5028449ec8b3a6f8f526c700cd342e07,,masked_ta-015,0
+masked_ta-015,test,blur,5,14,7,14,1,86,8.148,,1.111119,0b9871a65d4865b5e0e378b05bfb010c5028449ec8b3a6f8f526c700cd342e07,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,5,14,7,14,1,87,8.563,"{""axis"": ""pitch"", ""degrees"": -3.542006, ""kind"": ""orientation""}",1.111119,0b9871a65d4865b5e0e378b05bfb010c5028449ec8b3a6f8f526c700cd342e07,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,5,15,7,15,1,86,7.942,,,cbd55e5f8cdd16bcc43e94f7387ae1194500d3332b8d6da10a9a9f322c8152f3,,masked_ta-015,0
+masked_ta-015,test,cam,5,15,7,15,1,96,8.82,"{""kind"": ""distance"", ""scale"": 1.084584}",,cbd55e5f8cdd16bcc43e94f7387ae1194500d3332b8d6da10a9a9f322c8152f3,,masked_ta-015,0
+masked_ta-015,test,blur,5,15,7,15,1,85,8.488,,2.936991,cbd55e5f8cdd16bcc43e94f7387ae1194500d3332b8d6da10a9a9f322c8152f3,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,5,15,7,15,1,95,9.063,"{""kind"": ""distance"", ""scale"": 1.084584}",2.936991,cbd55e5f8cdd16bcc43e94f7387ae1194500d3332b8d6da10a9a9f322c8152f3,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,5,16,7,16,1,88,7.736,,,c56238680ae29aecdbe9a04ef08e7a7e861b07a809eb4b92637c710dcbc70e14,,masked_ta-015,0
+masked_ta-015,test,cam,5,16,7,16,1,87,8.204,"{""axis"": ""elevation"", ""degrees"": -19.489085, ""kind"": ""orbit""}",,c56238680ae29aecdbe9a04ef08e7a7e861b07a809eb4b92637c710dcbc70e14,,masked_ta-015,0
+masked_ta-015,test,blur,5,16,7,16,1,86,8.097,,2.119518,c56238680ae29aecdbe9a04ef08e7a7e861b07a809eb4b92637c710dcbc70e14,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,5,16,7,16,1,83,8.298,"{""axis"": ""elevation"", ""degrees"": -19.489085, ""kind"": ""orbit""}",2.119518,c56238680ae29aecdbe9a04ef08e7a7e861b07a809eb4b92637c710dcbc70e14,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,5,17,7,17,1,80,7.402,,,e54924afae12e07cd98c5e61fda5e8c33dd13e52662f4fad3cff9dd1ce8b0d41,,masked_ta-015,0
+masked_ta-015,test,cam,5,17,7,17,1,84,8.184,"{""axis"": ""elevation"", ""degrees"": -15.025634, ""kind"": ""orbit""}",,e54924afae12e07cd98c5e61fda5e8c33dd13e52662f4fad3cff9dd1ce8b0d41,,masked_ta-015,0
+masked_ta-015,test,blur,5,17,7,17,1,86,9.181,,5.996209,e54924afae12e07cd98c5e61fda5e8c33dd13e52662f4fad3cff9dd1ce8b0d41,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,5,17,7,17,1,134,13.684,"{""axis"": ""elevation"", ""degrees"": -15.025634, ""kind"": ""orbit""}",5.996209,e54924afae12e07cd98c5e61fda5e8c33dd13e52662f4fad3cff9dd1ce8b0d41,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,5,18,7,18,1,93,8.452,,,3883767c567e8f9f6db8f3fabe5bc5faefb5dc7667b203dc10808e1e7f32b7dc,,masked_ta-015,0
+masked_ta-015,test,cam,5,18,7,18,1,89,8.207,"{""axis"": ""elevation"", ""degrees"": -33.603435, ""kind"": ""orbit""}",,3883767c567e8f9f6db8f3fabe5bc5faefb5dc7667b203dc10808e1e7f32b7dc,,masked_ta-015,0
+masked_ta-015,test,blur,5,18,7,18,0,220,21.536,,9.048177,3883767c567e8f9f6db8f3fabe5bc5faefb5dc7667b203dc10808e1e7f32b7dc,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,5,18,7,18,1,83,9.546,"{""axis"": ""elevation"", ""degrees"": -33.603435, ""kind"": ""orbit""}",9.048177,3883767c567e8f9f6db8f3fabe5bc5faefb5dc7667b203dc10808e1e7f32b7dc,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,5,19,7,19,1,95,8.348,,,4eaf75af0eb6e0d9502b857a9aa31751c1e91ccb960acf3819e13d814c85917c,,masked_ta-015,0
+masked_ta-015,test,cam,5,19,7,19,1,94,8.786,"{""axis"": ""yaw"", ""degrees"": -3.074224, ""kind"": ""orientation""}",,4eaf75af0eb6e0d9502b857a9aa31751c1e91ccb960acf3819e13d814c85917c,,masked_ta-015,0
+masked_ta-015,test,blur,5,19,7,19,0,220,19.337,,6.115013,4eaf75af0eb6e0d9502b857a9aa31751c1e91ccb960acf3819e13d814c85917c,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,5,19,7,19,0,220,20.379,"{""axis"": ""yaw"", ""degrees"": -3.074224, ""kind"": ""orientation""}",6.115013,4eaf75af0eb6e0d9502b857a9aa31751c1e91ccb960acf3819e13d814c85917c,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,6,0,7,0,1,109,9.239,,,041b54d42352e1c61e93936cbff80f53119da327af86ba5dabf1faf7234377c3,,masked_ta-015,0
+masked_ta-015,test,cam,6,0,7,0,1,110,9.588,"{""axis"": ""yaw"", ""degrees"": -2.688168, ""kind"": ""orientation""}",,041b54d42352e1c61e93936cbff80f53119da327af86ba5dabf1faf7234377c3,,masked_ta-015,0
+masked_ta-015,test,blur,6,0,7,0,1,102,9.167,,1.895716,041b54d42352e1c61e93936cbff80f53119da327af86ba5dabf1faf7234377c3,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,6,0,7,0,1,99,9.272,"{""axis"": ""yaw"", ""degrees"": -2.688168, ""kind"": ""orientation""}",1.895716,041b54d42352e1c61e93936cbff80f53119da327af86ba5dabf1faf7234377c3,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,6,1,7,1,1,111,9.147,,,5ef5d9f621cf616f581b36f10128eb370e4311405a351286d7241f2c48aa6a1a,,masked_ta-015,0
+masked_ta-015,test,cam,6,1,7,1,1,109,9.298,"{""axis"": ""yaw"", ""degrees"": -2.813259, ""kind"": ""orientation""}",,5ef5d9f621cf616f581b36f10128eb370e4311405a351286d7241f2c48aa6a1a,,masked_ta-015,0
+masked_ta-015,test,blur,6,1,7,1,1,92,9.607,,7.390397,5ef5d9f621cf616f581b36f10128eb370e4311405a351286d7241f2c48aa6a1a,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,6,1,7,1,1,90,9.48,"{""axis"": ""yaw"", ""degrees"": -2.813259, ""kind"": ""orientation""}",7.390397,5ef5d9f621cf616f581b36f10128eb370e4311405a351286d7241f2c48aa6a1a,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,6,2,7,2,1,96,8.363,,,4fc0c54770ae6eb24387c1766c888ba3dbc25b918f1d768c31574e756223ae83,,masked_ta-015,0
+masked_ta-015,test,cam,6,2,7,2,1,108,9.266,"{""kind"": ""distance"", ""scale"": 1.160015}",,4fc0c54770ae6eb24387c1766c888ba3dbc25b918f1d768c31574e756223ae83,,masked_ta-015,0
+masked_ta-015,test,blur,6,2,7,2,1,95,8.583,,1.644056,4fc0c54770ae6eb24387c1766c888ba3dbc25b918f1d768c31574e756223ae83,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,6,2,7,2,1,107,10.107,"{""kind"": ""distance"", ""scale"": 1.160015}",1.644056,4fc0c54770ae6eb24387c1766c888ba3dbc25b918f1d768c31574e756223ae83,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,6,3,7,3,1,94,8.108,,,a60ee43d724ea764433f75ed0e63707b5cd33b4271fbabf4e457c8b7a74f33ab,,masked_ta-015,0
+masked_ta-015,test,cam,6,3,7,3,0,220,17.644,"{""kind"": ""distance"", ""scale"": 1.478834}",,a60ee43d724ea764433f75ed0e63707b5cd33b4271fbabf4e457c8b7a74f33ab,,masked_ta-015,0
+masked_ta-015,test,blur,6,3,7,3,1,94,9.395,,5.874042,a60ee43d724ea764433f75ed0e63707b5cd33b4271fbabf4e457c8b7a74f33ab,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,6,3,7,3,1,96,9.566,"{""kind"": ""distance"", ""scale"": 1.478834}",5.874042,a60ee43d724ea764433f75ed0e63707b5cd33b4271fbabf4e457c8b7a74f33ab,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,6,4,7,4,1,99,8.482,,,86c25d0077b70151d408c576f0d1884374c80871136d6deae3d35df28f0f2dd2,,masked_ta-015,0
+masked_ta-015,test,cam,6,4,7,4,1,100,8.816,"{""axis"": ""pitch"", ""degrees"": -2.284558, ""kind"": ""orientation""}",,86c25d0077b70151d408c576f0d1884374c80871136d6deae3d35df28f0f2dd2,,masked_ta-015,0
+masked_ta-015,test,blur,6,4,7,4,1,86,8.55,,5.287225,86c25d0077b70151d408c576f0d1884374c80871136d6deae3d35df28f0f2dd2,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,6,4,7,4,1,90,9.169,"{""axis"": ""pitch"", ""degrees"": -2.284558, ""kind"": ""orientation""}",5.287225,86c25d0077b70151d408c576f0d1884374c80871136d6deae3d35df28f0f2dd2,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,6,5,7,5,1,110,9.353,,,bb7c87661a34708bb0b98ee09437ea709af8e4e3c44188c714ef8ebff1ce3a21,,masked_ta-015,0
+masked_ta-015,test,cam,6,5,7,5,0,220,17.156,"{""kind"": ""distance"", ""scale"": 1.561066}",,bb7c87661a34708bb0b98ee09437ea709af8e4e3c44188c714ef8ebff1ce3a21,,masked_ta-015,0
+masked_ta-015,test,blur,6,5,7,5,0,220,21.219,,7.985723,bb7c87661a34708bb0b98ee09437ea709af8e4e3c44188c714ef8ebff1ce3a21,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,6,5,7,5,1,101,10.596,"{""kind"": ""distance"", ""scale"": 1.561066}",7.985723,bb7c87661a34708bb0b98ee09437ea709af8e4e3c44188c714ef8ebff1ce3a21,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,6,6,7,6,1,108,9.111,,,bafd299399dac6e998e0683db0150b23e8f38770793d4d56a13d963cab3c4078,,masked_ta-015,0
+masked_ta-015,test,cam,6,6,7,6,1,122,10.316,"{""kind"": ""distance"", ""scale"": 1.358234}",,bafd299399dac6e998e0683db0150b23e8f38770793d4d56a13d963cab3c4078,,masked_ta-015,0
+masked_ta-015,test,blur,6,6,7,6,1,99,9.501,,4.049558,bafd299399dac6e998e0683db0150b23e8f38770793d4d56a13d963cab3c4078,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,6,6,7,6,1,107,10.002,"{""kind"": ""distance"", ""scale"": 1.358234}",4.049558,bafd299399dac6e998e0683db0150b23e8f38770793d4d56a13d963cab3c4078,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,6,7,7,7,1,98,8.549,,,0d10141cc3e10bf346d77e403ec92e6925e30e5275657abc335bf71f417e62f8,,masked_ta-015,0
+masked_ta-015,test,cam,6,7,7,7,0,220,17.054,"{""axis"": ""azimuth"", ""degrees"": 71.783588, ""kind"": ""orbit""}",,0d10141cc3e10bf346d77e403ec92e6925e30e5275657abc335bf71f417e62f8,,masked_ta-015,0
+masked_ta-015,test,blur,6,7,7,7,1,97,10.369,,9.857272,0d10141cc3e10bf346d77e403ec92e6925e30e5275657abc335bf71f417e62f8,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,6,7,7,7,1,107,11.659,"{""axis"": ""azimuth"", ""degrees"": 71.783588, ""kind"": ""orbit""}",9.857272,0d10141cc3e10bf346d77e403ec92e6925e30e5275657abc335bf71f417e62f8,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,6,8,7,8,1,112,9.49,,,4eecee8a714176a333d067a007476e4a4cba7b94da609bbbdf4e968208f4f1cc,,masked_ta-015,0
+masked_ta-015,test,cam,6,8,7,8,1,179,14.879,"{""axis"": ""azimuth"", ""degrees"": -48.170654, ""kind"": ""orbit""}",,4eecee8a714176a333d067a007476e4a4cba7b94da609bbbdf4e968208f4f1cc,,masked_ta-015,0
+masked_ta-015,test,blur,6,8,7,8,1,98,10.084,,7.270503,4eecee8a714176a333d067a007476e4a4cba7b94da609bbbdf4e968208f4f1cc,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,6,8,7,8,0,220,22.504,"{""axis"": ""azimuth"", ""degrees"": -48.170654, ""kind"": ""orbit""}",7.270503,4eecee8a714176a333d067a007476e4a4cba7b94da609bbbdf4e968208f4f1cc,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,6,9,7,9,1,101,8.656,,,ea886ee234e73ba852a1f0abb5552d0c94ead0eccf55af1a7861d41754a3eecd,,masked_ta-015,0
+masked_ta-015,test,cam,6,9,7,9,0,220,17.229,"{""axis"": ""azimuth"", ""degrees"": 26.123458, ""kind"": ""orbit""}",,ea886ee234e73ba852a1f0abb5552d0c94ead0eccf55af1a7861d41754a3eecd,,masked_ta-015,0
+masked_ta-015,test,blur,6,9,7,9,0,220,21.0,,8.4787,ea886ee234e73ba852a1f0abb5552d0c94ead0eccf55af1a7861d41754a3eecd,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,6,9,7,9,1,92,9.987,"{""axis"": ""azimuth"", ""degrees"": 26.123458, ""kind"": ""orbit""}",8.4787,ea886ee234e73ba852a1f0abb5552d0c94ead0eccf55af1a7861d41754a3eecd,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,6,10,7,10,1,109,9.422,,,1fafa5c1c00286efea4458a940b00d329a9e3a08588932043fe132f79d1c0d12,,masked_ta-015,0
+masked_ta-015,test,cam,6,10,7,10,1,145,12.137,"{""kind"": ""distance"", ""scale"": 1.67385}",,1fafa5c1c00286efea4458a940b00d329a9e3a08588932043fe132f79d1c0d12,,masked_ta-015,0
+masked_ta-015,test,blur,6,10,7,10,1,92,9.481,,7.229641,1fafa5c1c00286efea4458a940b00d329a9e3a08588932043fe132f79d1c0d12,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,6,10,7,10,1,109,11.024,"{""kind"": ""distance"", ""scale"": 1.67385}",7.229641,1fafa5c1c00286efea4458a940b00d329a9e3a08588932043fe132f79d1c0d12,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,6,11,7,11,1,102,8.762,,,a4d84a373e95c3a6b135cde54587b1b804d42f29165221c055965c7d36e1947b,,masked_ta-015,0
+masked_ta-015,test,cam,6,11,7,11,0,220,16.827,"{""kind"": ""distance"", ""scale"": 1.472482}",,a4d84a373e95c3a6b135cde54587b1b804d42f29165221c055965c7d36e1947b,,masked_ta-015,0
+masked_ta-015,test,blur,6,11,7,11,1,95,9.58,,6.34079,a4d84a373e95c3a6b135cde54587b1b804d42f29165221c055965c7d36e1947b,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,6,11,7,11,1,102,10.492,"{""kind"": ""distance"", ""scale"": 1.472482}",6.34079,a4d84a373e95c3a6b135cde54587b1b804d42f29165221c055965c7d36e1947b,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,6,12,7,12,1,98,8.373,,,fff8997950060490895599b5d1e7d95f7d122b5a7cf4916e222bfb5b65e6c992,,masked_ta-015,0
+masked_ta-015,test,cam,6,12,7,12,1,103,9.046,"{""axis"": ""pitch"", ""degrees"": -3.223357, ""kind"": ""orientation""}",,fff8997950060490895599b5d1e7d95f7d122b5a7cf4916e222bfb5b65e6c992,,masked_ta-015,0
+masked_ta-015,test,blur,6,12,7,12,1,95,8.948,,2.222116,fff8997950060490895599b5d1e7d95f7d122b5a7cf4916e222bfb5b65e6c992,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,6,12,7,12,1,104,9.569,"{""axis"": ""pitch"", ""degrees"": -3.223357, ""kind"": ""orientation""}",2.222116,fff8997950060490895599b5d1e7d95f7d122b5a7cf4916e222bfb5b65e6c992,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,6,13,7,13,1,108,9.158,,,ee5c0db8917a6cbceff204b051abb1cb7e5c7b42bcb5b60b5998d127220051fb,,masked_ta-015,0
+masked_ta-015,test,cam,6,13,7,13,1,101,8.858,"{""axis"": ""yaw"", ""degrees"": -4.069277, ""kind"": ""orientation""}",,ee5c0db8917a6cbceff204b051abb1cb7e5c7b42bcb5b60b5998d127220051fb,,masked_ta-015,0
+masked_ta-015,test,blur,6,13,7,13,1,98,9.178,,2.909918,ee5c0db8917a6cbceff204b051abb1cb7e5c7b42bcb5b60b5998d127220051fb,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,6,13,7,13,1,100,9.478,"{""axis"": ""yaw"", ""degrees"": -4.069277, ""kind"": ""orientation""}",2.909918,ee5c0db8917a6cbceff204b051abb1cb7e5c7b42bcb5b60b5998d127220051fb,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,6,14,7,14,1,111,9.742,,,14569795bdcea42acb5ca5fa5883d58289abd1ce5b4a934f928710af2d48a63d,,masked_ta-015,0
+masked_ta-015,test,cam,6,14,7,14,1,106,9.234,"{""axis"": ""pitch"", ""degrees"": 4.220263, ""kind"": ""orientation""}",,14569795bdcea42acb5ca5fa5883d58289abd1ce5b4a934f928710af2d48a63d,,masked_ta-015,0
+masked_ta-015,test,blur,6,14,7,14,1,95,9.456,,6.220824,14569795bdcea42acb5ca5fa5883d58289abd1ce5b4a934f928710af2d48a63d,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,6,14,7,14,1,93,9.597,"{""axis"": ""pitch"", ""degrees"": 4.220263, ""kind"": ""orientation""}",6.220824,14569795bdcea42acb5ca5fa5883d58289abd1ce5b4a934f928710af2d48a63d,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,6,15,7,15,1,103,8.812,,,52c534a58dc56d351fb0e6fef876ae82fe59d34b56a4821a5b3d0f0215932442,,masked_ta-015,0
+masked_ta-015,test,cam,6,15,7,15,1,111,9.54,"{""kind"": ""distance"", ""scale"": 1.177511}",,52c534a58dc56d351fb0e6fef876ae82fe59d34b56a4821a5b3d0f0215932442,,masked_ta-015,0
+masked_ta-015,test,blur,6,15,7,15,1,115,11.992,,8.582188,52c534a58dc56d351fb0e6fef876ae82fe59d34b56a4821a5b3d0f0215932442,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,6,15,7,15,1,102,10.752,"{""kind"": ""distance"", ""scale"": 1.177511}",8.582188,52c534a58dc56d351fb0e6fef876ae82fe59d34b56a4821a5b3d0f0215932442,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,6,16,7,16,1,100,8.667,,,19f3b9922254e77967e745921e03d9f09ae2bdae85c0720a5a3d9ec0878a40e7,,masked_ta-015,0
+masked_ta-015,test,cam,6,16,7,16,0,220,16.703,"{""axis"": ""azimuth"", ""degrees"": 61.626889, ""kind"": ""orbit""}",,19f3b9922254e77967e745921e03d9f09ae2bdae85c0720a5a3d9ec0878a40e7,,masked_ta-015,0
+masked_ta-015,test,blur,6,16,7,16,1,95,10.04,,9.338456,19f3b9922254e77967e745921e03d9f09ae2bdae85c0720a5a3d9ec0878a40e7,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,6,16,7,16,0,220,21.122,"{""axis"": ""azimuth"", ""degrees"": 61.626889, ""kind"": ""orbit""}",9.338456,19f3b9922254e77967e745921e03d9f09ae2bdae85c0720a5a3d9ec0878a40e7,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,6,17,7,17,1,99,8.734,,,bf293c06f8e61b9ae15af39f0adcf2d51fc1f7d1308fc3857401208ae5b3ee41,,masked_ta-015,0
+masked_ta-015,test,cam,6,17,7,17,1,97,8.653,"{""axis"": ""pitch"", ""degrees"": -4.85289, ""kind"": ""orientation""}",,bf293c06f8e61b9ae15af39f0adcf2d51fc1f7d1308fc3857401208ae5b3ee41,,masked_ta-015,0
+masked_ta-015,test,blur,6,17,7,17,1,98,8.936,,1.478725,bf293c06f8e61b9ae15af39f0adcf2d51fc1f7d1308fc3857401208ae5b3ee41,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,6,17,7,17,1,94,8.816,"{""axis"": ""pitch"", ""degrees"": -4.85289, ""kind"": ""orientation""}",1.478725,bf293c06f8e61b9ae15af39f0adcf2d51fc1f7d1308fc3857401208ae5b3ee41,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,6,18,7,18,1,108,9.24,,,e1712ebe049d9ab1154f1def5bd7d5159894aad788697ff5a8bfea3a1e50b776,,masked_ta-015,0
+masked_ta-015,test,cam,6,18,7,18,0,220,17.733,"{""axis"": ""azimuth"", ""degrees"": 42.467666, ""kind"": ""orbit""}",,e1712ebe049d9ab1154f1def5bd7d5159894aad788697ff5a8bfea3a1e50b776,,masked_ta-015,0
+masked_ta-015,test,blur,6,18,7,18,1,107,11.687,,9.966176,e1712ebe049d9ab1154f1def5bd7d5159894aad788697ff5a8bfea3a1e50b776,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,6,18,7,18,0,220,22.459,"{""axis"": ""azimuth"", ""degrees"": 42.467666, ""kind"": ""orbit""}",9.966176,e1712ebe049d9ab1154f1def5bd7d5159894aad788697ff5a8bfea3a1e50b776,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,6,19,7,19,1,98,8.569,,,184bc0a68e08e0c6fbf190ff22cee368f120c3f860912d26ee22fcfb9d5bb9cf,,masked_ta-015,0
+masked_ta-015,test,cam,6,19,7,19,1,95,8.45,"{""axis"": ""azimuth"", ""degrees"": 50.971617, ""kind"": ""orbit""}",,184bc0a68e08e0c6fbf190ff22cee368f120c3f860912d26ee22fcfb9d5bb9cf,,masked_ta-015,0
+masked_ta-015,test,blur,6,19,7,19,0,220,20.685,,8.114799,184bc0a68e08e0c6fbf190ff22cee368f120c3f860912d26ee22fcfb9d5bb9cf,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,6,19,7,19,1,172,16.839,"{""axis"": ""azimuth"", ""degrees"": 50.971617, ""kind"": ""orbit""}",8.114799,184bc0a68e08e0c6fbf190ff22cee368f120c3f860912d26ee22fcfb9d5bb9cf,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,7,0,7,0,1,106,9.245,,,a99bfa6d5aa9467250d1359588bc44c43c3c01044ad848b4c70eccdd9ae4adb4,,masked_ta-015,0
+masked_ta-015,test,cam,7,0,7,0,1,115,10.702,"{""axis"": ""yaw"", ""degrees"": 3.567577, ""kind"": ""orientation""}",,a99bfa6d5aa9467250d1359588bc44c43c3c01044ad848b4c70eccdd9ae4adb4,,masked_ta-015,0
+masked_ta-015,test,blur,7,0,7,0,1,109,10.177,,1.243037,a99bfa6d5aa9467250d1359588bc44c43c3c01044ad848b4c70eccdd9ae4adb4,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,7,0,7,0,1,118,11.215,"{""axis"": ""yaw"", ""degrees"": 3.567577, ""kind"": ""orientation""}",1.243037,a99bfa6d5aa9467250d1359588bc44c43c3c01044ad848b4c70eccdd9ae4adb4,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,7,1,7,1,1,112,9.711,,,93dc91f428bbe7675cc4e055398e86ee74b8a51a096f0e91b2903a94c8ac917d,,masked_ta-015,0
+masked_ta-015,test,cam,7,1,7,1,1,121,10.615,"{""kind"": ""distance"", ""scale"": 1.601195}",,93dc91f428bbe7675cc4e055398e86ee74b8a51a096f0e91b2903a94c8ac917d,,masked_ta-015,0
+masked_ta-015,test,blur,7,1,7,1,1,109,10.438,,2.199806,93dc91f428bbe7675cc4e055398e86ee74b8a51a096f0e91b2903a94c8ac917d,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,7,1,7,1,0,220,19.685,"{""kind"": ""distance"", ""scale"": 1.601195}",2.199806,93dc91f428bbe7675cc4e055398e86ee74b8a51a096f0e91b2903a94c8ac917d,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,7,2,7,2,1,126,10.941,,,d30e4ba797bf5121c11367054f81916441fce5469075ffde718e3d6089ae877c,,masked_ta-015,0
+masked_ta-015,test,cam,7,2,7,2,0,220,17.441,"{""axis"": ""azimuth"", ""degrees"": 48.317715, ""kind"": ""orbit""}",,d30e4ba797bf5121c11367054f81916441fce5469075ffde718e3d6089ae877c,,masked_ta-015,0
+masked_ta-015,test,blur,7,2,7,2,1,125,11.644,,3.00431,d30e4ba797bf5121c11367054f81916441fce5469075ffde718e3d6089ae877c,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,7,2,7,2,1,138,13.006,"{""axis"": ""azimuth"", ""degrees"": 48.317715, ""kind"": ""orbit""}",3.00431,d30e4ba797bf5121c11367054f81916441fce5469075ffde718e3d6089ae877c,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,7,3,7,3,0,220,17.544,,,306c9d6d082c8065148d75e602092d29fb725ce68a4fe4906314a4939599e9df,,masked_ta-015,0
+masked_ta-015,test,cam,7,3,7,3,1,106,9.707,"{""axis"": ""roll"", ""degrees"": 2.434538, ""kind"": ""orientation""}",,306c9d6d082c8065148d75e602092d29fb725ce68a4fe4906314a4939599e9df,,masked_ta-015,0
+masked_ta-015,test,blur,7,3,7,3,0,220,20.66,,8.302914,306c9d6d082c8065148d75e602092d29fb725ce68a4fe4906314a4939599e9df,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,7,3,7,3,0,220,21.651,"{""axis"": ""roll"", ""degrees"": 2.434538, ""kind"": ""orientation""}",8.302914,306c9d6d082c8065148d75e602092d29fb725ce68a4fe4906314a4939599e9df,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,7,4,7,4,1,122,10.842,,,511e254fea5c6e944655758b1e56a0f131bf781b5f12d3736a020792f3a09ce3,,masked_ta-015,0
+masked_ta-015,test,cam,7,4,7,4,1,134,11.792,"{""kind"": ""distance"", ""scale"": 1.764223}",,511e254fea5c6e944655758b1e56a0f131bf781b5f12d3736a020792f3a09ce3,,masked_ta-015,0
+masked_ta-015,test,blur,7,4,7,4,1,118,11.746,,5.748749,511e254fea5c6e944655758b1e56a0f131bf781b5f12d3736a020792f3a09ce3,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,7,4,7,4,0,220,21.712,"{""kind"": ""distance"", ""scale"": 1.764223}",5.748749,511e254fea5c6e944655758b1e56a0f131bf781b5f12d3736a020792f3a09ce3,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,7,5,7,5,1,111,10.188,,,4f19610fe36695426af3179b25d2c4ee476fc7c40e19a3e78e7ff86531569791,,masked_ta-015,0
+masked_ta-015,test,cam,7,5,7,5,1,108,10.033,"{""axis"": ""roll"", ""degrees"": 3.221279, ""kind"": ""orientation""}",,4f19610fe36695426af3179b25d2c4ee476fc7c40e19a3e78e7ff86531569791,,masked_ta-015,0
+masked_ta-015,test,blur,7,5,7,5,0,220,22.117,,8.825969,4f19610fe36695426af3179b25d2c4ee476fc7c40e19a3e78e7ff86531569791,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,7,5,7,5,0,220,22.553,"{""axis"": ""roll"", ""degrees"": 3.221279, ""kind"": ""orientation""}",8.825969,4f19610fe36695426af3179b25d2c4ee476fc7c40e19a3e78e7ff86531569791,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,7,6,7,6,1,161,13.639,,,a6a8e546299f22abf37b54e9c1f630b500567a07efabcef4a244a4276a9625e1,,masked_ta-015,0
+masked_ta-015,test,cam,7,6,7,6,0,220,19.005,"{""axis"": ""yaw"", ""degrees"": -2.009182, ""kind"": ""orientation""}",,a6a8e546299f22abf37b54e9c1f630b500567a07efabcef4a244a4276a9625e1,,masked_ta-015,0
+masked_ta-015,test,blur,7,6,7,6,1,147,15.34,,7.843324,a6a8e546299f22abf37b54e9c1f630b500567a07efabcef4a244a4276a9625e1,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,7,6,7,6,0,220,22.48,"{""axis"": ""yaw"", ""degrees"": -2.009182, ""kind"": ""orientation""}",7.843324,a6a8e546299f22abf37b54e9c1f630b500567a07efabcef4a244a4276a9625e1,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,7,7,7,7,1,113,10.368,,,901aa890d62f755d2247414ae888350dd38f1cd82598b8f9a58462f7797927a2,,masked_ta-015,0
+masked_ta-015,test,cam,7,7,7,7,1,116,10.603,"{""kind"": ""distance"", ""scale"": 1.135189}",,901aa890d62f755d2247414ae888350dd38f1cd82598b8f9a58462f7797927a2,,masked_ta-015,0
+masked_ta-015,test,blur,7,7,7,7,1,118,11.304,,2.944573,901aa890d62f755d2247414ae888350dd38f1cd82598b8f9a58462f7797927a2,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,7,7,7,7,1,116,11.407,"{""kind"": ""distance"", ""scale"": 1.135189}",2.944573,901aa890d62f755d2247414ae888350dd38f1cd82598b8f9a58462f7797927a2,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,7,8,7,8,1,122,10.764,,,6f8641c86c81752a1c59b5bd2d9d75deadf5a4998992fb9dd3aecff92b1bf421,,masked_ta-015,0
+masked_ta-015,test,cam,7,8,7,8,1,127,10.848,"{""axis"": ""azimuth"", ""degrees"": 66.695559, ""kind"": ""orbit""}",,6f8641c86c81752a1c59b5bd2d9d75deadf5a4998992fb9dd3aecff92b1bf421,,masked_ta-015,0
+masked_ta-015,test,blur,7,8,7,8,1,117,11.297,,4.827664,6f8641c86c81752a1c59b5bd2d9d75deadf5a4998992fb9dd3aecff92b1bf421,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,7,8,7,8,0,220,22.774,"{""axis"": ""azimuth"", ""degrees"": 66.695559, ""kind"": ""orbit""}",4.827664,6f8641c86c81752a1c59b5bd2d9d75deadf5a4998992fb9dd3aecff92b1bf421,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,7,9,7,9,1,103,9.193,,,9dfb92540cac8f79ff3a6ddc47a6c3aa20ab1de308ac4578e051fe54aa3cc7b5,,masked_ta-015,0
+masked_ta-015,test,cam,7,9,7,9,0,220,16.923,"{""axis"": ""azimuth"", ""degrees"": -29.571141, ""kind"": ""orbit""}",,9dfb92540cac8f79ff3a6ddc47a6c3aa20ab1de308ac4578e051fe54aa3cc7b5,,masked_ta-015,0
+masked_ta-015,test,blur,7,9,7,9,0,220,21.256,,9.87233,9dfb92540cac8f79ff3a6ddc47a6c3aa20ab1de308ac4578e051fe54aa3cc7b5,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,7,9,7,9,0,220,21.195,"{""axis"": ""azimuth"", ""degrees"": -29.571141, ""kind"": ""orbit""}",9.87233,9dfb92540cac8f79ff3a6ddc47a6c3aa20ab1de308ac4578e051fe54aa3cc7b5,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,7,10,7,10,0,220,17.573,,,9de33f2fea3d44ab825560ba25357d5b1af75372ebf303802350ca3ee73d2074,,masked_ta-015,0
+masked_ta-015,test,cam,7,10,7,10,0,220,17.229,"{""kind"": ""distance"", ""scale"": 1.780117}",,9de33f2fea3d44ab825560ba25357d5b1af75372ebf303802350ca3ee73d2074,,masked_ta-015,0
+masked_ta-015,test,blur,7,10,7,10,0,220,19.793,,5.742836,9de33f2fea3d44ab825560ba25357d5b1af75372ebf303802350ca3ee73d2074,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,7,10,7,10,0,220,20.055,"{""kind"": ""distance"", ""scale"": 1.780117}",5.742836,9de33f2fea3d44ab825560ba25357d5b1af75372ebf303802350ca3ee73d2074,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,7,11,7,11,1,123,10.888,,,cb5454881925de55482ceead3ac4512df361755d5c738ca176018a1dea2a56f1,,masked_ta-015,0
+masked_ta-015,test,cam,7,11,7,11,0,220,16.833,"{""kind"": ""distance"", ""scale"": 1.815042}",,cb5454881925de55482ceead3ac4512df361755d5c738ca176018a1dea2a56f1,,masked_ta-015,0
+masked_ta-015,test,blur,7,11,7,11,0,220,18.551,,2.89499,cb5454881925de55482ceead3ac4512df361755d5c738ca176018a1dea2a56f1,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,7,11,7,11,0,220,19.202,"{""kind"": ""distance"", ""scale"": 1.815042}",2.89499,cb5454881925de55482ceead3ac4512df361755d5c738ca176018a1dea2a56f1,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,7,12,7,12,1,106,9.706,,,00e3e5a80d0936d37da6305b155ad69a16e558dbf37e2beee5f856a99c55d3db,,masked_ta-015,0
+masked_ta-015,test,cam,7,12,7,12,1,97,9.0,"{""axis"": ""azimuth"", ""degrees"": 20.434571, ""kind"": ""orbit""}",,00e3e5a80d0936d37da6305b155ad69a16e558dbf37e2beee5f856a99c55d3db,,masked_ta-015,0
+masked_ta-015,test,blur,7,12,7,12,1,113,10.839,,1.308405,00e3e5a80d0936d37da6305b155ad69a16e558dbf37e2beee5f856a99c55d3db,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,7,12,7,12,1,115,11.156,"{""axis"": ""azimuth"", ""degrees"": 20.434571, ""kind"": ""orbit""}",1.308405,00e3e5a80d0936d37da6305b155ad69a16e558dbf37e2beee5f856a99c55d3db,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,7,13,7,13,1,121,11.194,,,dcd558d26fb8052272d6164149286d8d1287fca7d5048bb76c183e97b0b31aac,,masked_ta-015,0
+masked_ta-015,test,cam,7,13,7,13,1,152,13.998,"{""axis"": ""pitch"", ""degrees"": 2.777471, ""kind"": ""orientation""}",,dcd558d26fb8052272d6164149286d8d1287fca7d5048bb76c183e97b0b31aac,,masked_ta-015,0
+masked_ta-015,test,blur,7,13,7,13,1,147,15.057,,8.380514,dcd558d26fb8052272d6164149286d8d1287fca7d5048bb76c183e97b0b31aac,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,7,13,7,13,0,220,23.791,"{""axis"": ""pitch"", ""degrees"": 2.777471, ""kind"": ""orientation""}",8.380514,dcd558d26fb8052272d6164149286d8d1287fca7d5048bb76c183e97b0b31aac,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,7,14,7,14,1,149,13.525,,,72336760d2e6c01bba4bd2ce003345bd5fba210f62ed806bebc10d24f1ecab40,,masked_ta-015,0
+masked_ta-015,test,cam,7,14,7,14,1,208,18.854,"{""kind"": ""distance"", ""scale"": 1.063442}",,72336760d2e6c01bba4bd2ce003345bd5fba210f62ed806bebc10d24f1ecab40,,masked_ta-015,0
+masked_ta-015,test,blur,7,14,7,14,1,108,10.892,,6.305708,72336760d2e6c01bba4bd2ce003345bd5fba210f62ed806bebc10d24f1ecab40,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,7,14,7,14,0,220,23.268,"{""kind"": ""distance"", ""scale"": 1.063442}",6.305708,72336760d2e6c01bba4bd2ce003345bd5fba210f62ed806bebc10d24f1ecab40,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,7,15,7,15,1,129,11.419,,,efa7c33e50602b31982bd05495e1f75435dd05b4c6d78760e668529f380cf570,,masked_ta-015,0
+masked_ta-015,test,cam,7,15,7,15,1,109,9.97,"{""axis"": ""roll"", ""degrees"": 7.135279, ""kind"": ""orientation""}",,efa7c33e50602b31982bd05495e1f75435dd05b4c6d78760e668529f380cf570,,masked_ta-015,0
+masked_ta-015,test,blur,7,15,7,15,1,117,10.796,,1.505782,efa7c33e50602b31982bd05495e1f75435dd05b4c6d78760e668529f380cf570,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,7,15,7,15,1,104,10.015,"{""axis"": ""roll"", ""degrees"": 7.135279, ""kind"": ""orientation""}",1.505782,efa7c33e50602b31982bd05495e1f75435dd05b4c6d78760e668529f380cf570,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,7,16,7,16,0,220,18.49,,,39c9a80239bfed1cc0390a59dc4b94ebf5cab91131f29fb6e853c5d84ebef4f5,,masked_ta-015,0
+masked_ta-015,test,cam,7,16,7,16,1,118,10.549,"{""axis"": ""yaw"", ""degrees"": 3.962834, ""kind"": ""orientation""}",,39c9a80239bfed1cc0390a59dc4b94ebf5cab91131f29fb6e853c5d84ebef4f5,,masked_ta-015,0
+masked_ta-015,test,blur,7,16,7,16,1,110,10.78,,4.717833,39c9a80239bfed1cc0390a59dc4b94ebf5cab91131f29fb6e853c5d84ebef4f5,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,7,16,7,16,1,117,12.029,"{""axis"": ""yaw"", ""degrees"": 3.962834, ""kind"": ""orientation""}",4.717833,39c9a80239bfed1cc0390a59dc4b94ebf5cab91131f29fb6e853c5d84ebef4f5,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,7,17,7,17,1,140,11.975,,,ff91274b0c8c1941a2f7aabd15a292218cde74e257f18c8016367ef00df69198,,masked_ta-015,0
+masked_ta-015,test,cam,7,17,7,17,1,112,10.079,"{""axis"": ""roll"", ""degrees"": 9.005309, ""kind"": ""orientation""}",,ff91274b0c8c1941a2f7aabd15a292218cde74e257f18c8016367ef00df69198,,masked_ta-015,0
+masked_ta-015,test,blur,7,17,7,17,1,158,16.573,,7.051507,ff91274b0c8c1941a2f7aabd15a292218cde74e257f18c8016367ef00df69198,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,7,17,7,17,1,142,15.18,"{""axis"": ""roll"", ""degrees"": 9.005309, ""kind"": ""orientation""}",7.051507,ff91274b0c8c1941a2f7aabd15a292218cde74e257f18c8016367ef00df69198,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,7,18,7,18,1,111,10.163,,,ecb85ffc2474161273a7efab58305909ea6b30dc10d3fd01213fdd5c889aab59,,masked_ta-015,0
+masked_ta-015,test,cam,7,18,7,18,1,118,11.0,"{""axis"": ""roll"", ""degrees"": -4.673298, ""kind"": ""orientation""}",,ecb85ffc2474161273a7efab58305909ea6b30dc10d3fd01213fdd5c889aab59,,masked_ta-015,0
+masked_ta-015,test,blur,7,18,7,18,1,118,11.856,,4.818664,ecb85ffc2474161273a7efab58305909ea6b30dc10d3fd01213fdd5c889aab59,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,7,18,7,18,1,119,12.015,"{""axis"": ""roll"", ""degrees"": -4.673298, ""kind"": ""orientation""}",4.818664,ecb85ffc2474161273a7efab58305909ea6b30dc10d3fd01213fdd5c889aab59,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,7,19,7,19,1,103,9.046,,,3da29a7623daefd0dd113d9fa7379c9806b81ae030a5fa48a2e676b36eaee192,,masked_ta-015,0
+masked_ta-015,test,cam,7,19,7,19,1,120,10.646,"{""kind"": ""distance"", ""scale"": 1.857371}",,3da29a7623daefd0dd113d9fa7379c9806b81ae030a5fa48a2e676b36eaee192,,masked_ta-015,0
+masked_ta-015,test,blur,7,19,7,19,1,105,10.133,,3.170592,3da29a7623daefd0dd113d9fa7379c9806b81ae030a5fa48a2e676b36eaee192,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,7,19,7,19,0,220,19.956,"{""kind"": ""distance"", ""scale"": 1.857371}",3.170592,3da29a7623daefd0dd113d9fa7379c9806b81ae030a5fa48a2e676b36eaee192,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,8,0,7,0,1,98,8.423,,,1990b075e2d58150bd415624de4094286f0e95c40bb1825e7cb1b58cf2102e50,,masked_ta-015,0
+masked_ta-015,test,cam,8,0,7,0,1,93,8.359,"{""axis"": ""yaw"", ""degrees"": -3.409254, ""kind"": ""orientation""}",,1990b075e2d58150bd415624de4094286f0e95c40bb1825e7cb1b58cf2102e50,,masked_ta-015,0
+masked_ta-015,test,blur,8,0,7,0,1,112,11.776,,9.819074,1990b075e2d58150bd415624de4094286f0e95c40bb1825e7cb1b58cf2102e50,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,8,0,7,0,1,115,12.393,"{""axis"": ""yaw"", ""degrees"": -3.409254, ""kind"": ""orientation""}",9.819074,1990b075e2d58150bd415624de4094286f0e95c40bb1825e7cb1b58cf2102e50,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,8,1,7,1,1,94,8.118,,,30d43959db55cc4246188361d877e41ffba5b17d05d6a1308d93c2ed4f801f8e,,masked_ta-015,0
+masked_ta-015,test,cam,8,1,7,1,1,110,9.482,"{""kind"": ""distance"", ""scale"": 1.287866}",,30d43959db55cc4246188361d877e41ffba5b17d05d6a1308d93c2ed4f801f8e,,masked_ta-015,0
+masked_ta-015,test,blur,8,1,7,1,0,220,19.695,,4.565577,30d43959db55cc4246188361d877e41ffba5b17d05d6a1308d93c2ed4f801f8e,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,8,1,7,1,1,90,8.973,"{""kind"": ""distance"", ""scale"": 1.287866}",4.565577,30d43959db55cc4246188361d877e41ffba5b17d05d6a1308d93c2ed4f801f8e,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,8,2,7,2,0,220,16.385,,,44669049d59cf80d24cd20a9b3a54695c36471c4622b8c77f917e16a7cdb27e5,,masked_ta-015,0
+masked_ta-015,test,cam,8,2,7,2,1,88,7.874,"{""axis"": ""pitch"", ""degrees"": 2.016911, ""kind"": ""orientation""}",,44669049d59cf80d24cd20a9b3a54695c36471c4622b8c77f917e16a7cdb27e5,,masked_ta-015,0
+masked_ta-015,test,blur,8,2,7,2,1,96,10.138,,9.256721,44669049d59cf80d24cd20a9b3a54695c36471c4622b8c77f917e16a7cdb27e5,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,8,2,7,2,1,106,11.39,"{""axis"": ""pitch"", ""degrees"": 2.016911, ""kind"": ""orientation""}",9.256721,44669049d59cf80d24cd20a9b3a54695c36471c4622b8c77f917e16a7cdb27e5,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,8,3,7,3,1,91,8.181,,,13bd471cd09756d0f01749b76ff68a667f64ddccb97f713f96455f7a02c2b499,,masked_ta-015,0
+masked_ta-015,test,cam,8,3,7,3,1,103,8.94,"{""kind"": ""distance"", ""scale"": 1.839622}",,13bd471cd09756d0f01749b76ff68a667f64ddccb97f713f96455f7a02c2b499,,masked_ta-015,0
+masked_ta-015,test,blur,8,3,7,3,1,94,8.89,,2.670519,13bd471cd09756d0f01749b76ff68a667f64ddccb97f713f96455f7a02c2b499,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,8,3,7,3,1,119,11.014,"{""kind"": ""distance"", ""scale"": 1.839622}",2.670519,13bd471cd09756d0f01749b76ff68a667f64ddccb97f713f96455f7a02c2b499,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,8,4,7,4,0,220,16.285,,,7ad01d718f5932c32b78f890c9283339f7def2dec9f63cac6fabfd45d32076ed,,masked_ta-015,0
+masked_ta-015,test,cam,8,4,7,4,0,220,16.414,"{""kind"": ""distance"", ""scale"": 1.054546}",,7ad01d718f5932c32b78f890c9283339f7def2dec9f63cac6fabfd45d32076ed,,masked_ta-015,0
+masked_ta-015,test,blur,8,4,7,4,0,220,20.169,,7.950248,7ad01d718f5932c32b78f890c9283339f7def2dec9f63cac6fabfd45d32076ed,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,8,4,7,4,0,220,20.662,"{""kind"": ""distance"", ""scale"": 1.054546}",7.950248,7ad01d718f5932c32b78f890c9283339f7def2dec9f63cac6fabfd45d32076ed,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,8,5,7,5,1,87,7.698,,,45d877f0c48eccd58638ffea5a95bc0d83f87df85a32297d3b84ca23ea1d98fc,,masked_ta-015,0
+masked_ta-015,test,cam,8,5,7,5,1,86,7.619,"{""axis"": ""elevation"", ""degrees"": -23.216451, ""kind"": ""orbit""}",,45d877f0c48eccd58638ffea5a95bc0d83f87df85a32297d3b84ca23ea1d98fc,,masked_ta-015,0
+masked_ta-015,test,blur,8,5,7,5,1,87,8.564,,4.13655,45d877f0c48eccd58638ffea5a95bc0d83f87df85a32297d3b84ca23ea1d98fc,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,8,5,7,5,1,95,9.304,"{""axis"": ""elevation"", ""degrees"": -23.216451, ""kind"": ""orbit""}",4.13655,45d877f0c48eccd58638ffea5a95bc0d83f87df85a32297d3b84ca23ea1d98fc,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,8,6,7,6,1,87,7.783,,,0c5e0e3b1d940c27652e1edb38db1d4fe4a331581ab69e4ba9eac2d0b903ed82,,masked_ta-015,0
+masked_ta-015,test,cam,8,6,7,6,1,86,7.746,"{""axis"": ""yaw"", ""degrees"": 2.655626, ""kind"": ""orientation""}",,0c5e0e3b1d940c27652e1edb38db1d4fe4a331581ab69e4ba9eac2d0b903ed82,,masked_ta-015,0
+masked_ta-015,test,blur,8,6,7,6,1,89,9.289,,6.505466,0c5e0e3b1d940c27652e1edb38db1d4fe4a331581ab69e4ba9eac2d0b903ed82,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,8,6,7,6,1,86,9.155,"{""axis"": ""yaw"", ""degrees"": 2.655626, ""kind"": ""orientation""}",6.505466,0c5e0e3b1d940c27652e1edb38db1d4fe4a331581ab69e4ba9eac2d0b903ed82,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,8,7,7,7,1,90,8.199,,,6b6489d5f28217d4fe72ebb472d732bad035ac9c999ccc154b6f0ed592966a45,,masked_ta-015,0
+masked_ta-015,test,cam,8,7,7,7,1,91,8.298,"{""kind"": ""distance"", ""scale"": 1.081791}",,6b6489d5f28217d4fe72ebb472d732bad035ac9c999ccc154b6f0ed592966a45,,masked_ta-015,0
+masked_ta-015,test,blur,8,7,7,7,1,86,8.541,,3.747607,6b6489d5f28217d4fe72ebb472d732bad035ac9c999ccc154b6f0ed592966a45,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,8,7,7,7,1,88,8.621,"{""kind"": ""distance"", ""scale"": 1.081791}",3.747607,6b6489d5f28217d4fe72ebb472d732bad035ac9c999ccc154b6f0ed592966a45,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,8,8,7,8,1,100,8.435,,,a24679717109402ce88b22bba2fc39d15f29bb9456e3d732bee23c807e75b505,,masked_ta-015,0
+masked_ta-015,test,cam,8,8,7,8,1,92,8.104,"{""axis"": ""roll"", ""degrees"": 2.954885, ""kind"": ""orientation""}",,a24679717109402ce88b22bba2fc39d15f29bb9456e3d732bee23c807e75b505,,masked_ta-015,0
+masked_ta-015,test,blur,8,8,7,8,1,97,9.857,,7.067022,a24679717109402ce88b22bba2fc39d15f29bb9456e3d732bee23c807e75b505,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,8,8,7,8,1,88,9.234,"{""axis"": ""roll"", ""degrees"": 2.954885, ""kind"": ""orientation""}",7.067022,a24679717109402ce88b22bba2fc39d15f29bb9456e3d732bee23c807e75b505,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,8,9,7,9,1,87,7.601,,,7e8f834724bf3314a6c0e5ad312364af302c99013d04379f01f66c2021921634,,masked_ta-015,0
+masked_ta-015,test,cam,8,9,7,9,1,146,11.694,"{""axis"": ""azimuth"", ""degrees"": 54.193886, ""kind"": ""orbit""}",,7e8f834724bf3314a6c0e5ad312364af302c99013d04379f01f66c2021921634,,masked_ta-015,0
+masked_ta-015,test,blur,8,9,7,9,1,88,8.617,,5.233873,7e8f834724bf3314a6c0e5ad312364af302c99013d04379f01f66c2021921634,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,8,9,7,9,0,220,19.744,"{""axis"": ""azimuth"", ""degrees"": 54.193886, ""kind"": ""orbit""}",5.233873,7e8f834724bf3314a6c0e5ad312364af302c99013d04379f01f66c2021921634,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,8,10,7,10,1,95,8.271,,,6f9f4617040a8641e4a79309d2b08c250787461fd2a32bd0148d75737e4bb5e9,,masked_ta-015,0
+masked_ta-015,test,cam,8,10,7,10,1,94,8.336,"{""axis"": ""roll"", ""degrees"": 2.475491, ""kind"": ""orientation""}",,6f9f4617040a8641e4a79309d2b08c250787461fd2a32bd0148d75737e4bb5e9,,masked_ta-015,0
+masked_ta-015,test,blur,8,10,7,10,1,100,10.222,,7.406161,6f9f4617040a8641e4a79309d2b08c250787461fd2a32bd0148d75737e4bb5e9,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,8,10,7,10,1,104,10.762,"{""axis"": ""roll"", ""degrees"": 2.475491, ""kind"": ""orientation""}",7.406161,6f9f4617040a8641e4a79309d2b08c250787461fd2a32bd0148d75737e4bb5e9,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,8,11,7,11,1,86,7.439,,,3a5b03bf31d462db596fb14217085f7210dcbd5f596fd7f1de01bc0c70aad11e,,masked_ta-015,0
+masked_ta-015,test,cam,8,11,7,11,1,85,7.827,"{""axis"": ""elevation"", ""degrees"": 18.16635, ""kind"": ""orbit""}",,3a5b03bf31d462db596fb14217085f7210dcbd5f596fd7f1de01bc0c70aad11e,,masked_ta-015,0
+masked_ta-015,test,blur,8,11,7,11,1,101,10.71,,9.787649,3a5b03bf31d462db596fb14217085f7210dcbd5f596fd7f1de01bc0c70aad11e,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,8,11,7,11,0,220,22.173,"{""axis"": ""elevation"", ""degrees"": 18.16635, ""kind"": ""orbit""}",9.787649,3a5b03bf31d462db596fb14217085f7210dcbd5f596fd7f1de01bc0c70aad11e,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,8,12,7,12,1,85,7.615,,,cea04391c8279b284b4db873cfa72f4e672a4981bc453413f18d962400f7d7c4,,masked_ta-015,0
+masked_ta-015,test,cam,8,12,7,12,0,220,16.631,"{""kind"": ""distance"", ""scale"": 1.385629}",,cea04391c8279b284b4db873cfa72f4e672a4981bc453413f18d962400f7d7c4,,masked_ta-015,0
+masked_ta-015,test,blur,8,12,7,12,1,87,8.067,,1.839655,cea04391c8279b284b4db873cfa72f4e672a4981bc453413f18d962400f7d7c4,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,8,12,7,12,1,93,8.613,"{""kind"": ""distance"", ""scale"": 1.385629}",1.839655,cea04391c8279b284b4db873cfa72f4e672a4981bc453413f18d962400f7d7c4,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,8,13,7,13,1,86,7.565,,,76de05f07e8198a6c0f0f5f7dc9bf55166be799a1031b14b6c1bcf02be0cebb6,,masked_ta-015,0
+masked_ta-015,test,cam,8,13,7,13,0,220,16.983,"{""axis"": ""yaw"", ""degrees"": 4.808979, ""kind"": ""orientation""}",,76de05f07e8198a6c0f0f5f7dc9bf55166be799a1031b14b6c1bcf02be0cebb6,,masked_ta-015,0
+masked_ta-015,test,blur,8,13,7,13,1,84,8.744,,5.324309,76de05f07e8198a6c0f0f5f7dc9bf55166be799a1031b14b6c1bcf02be0cebb6,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,8,13,7,13,0,220,20.437,"{""axis"": ""yaw"", ""degrees"": 4.808979, ""kind"": ""orientation""}",5.324309,76de05f07e8198a6c0f0f5f7dc9bf55166be799a1031b14b6c1bcf02be0cebb6,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,8,14,7,14,1,86,7.562,,,ed4cada21d64d7319e29e98c1c711c4d8dada20093cadc26549e49b0d666b7fb,,masked_ta-015,0
+masked_ta-015,test,cam,8,14,7,14,1,97,8.53,"{""kind"": ""distance"", ""scale"": 1.306827}",,ed4cada21d64d7319e29e98c1c711c4d8dada20093cadc26549e49b0d666b7fb,,masked_ta-015,0
+masked_ta-015,test,blur,8,14,7,14,0,220,18.617,,2.799346,ed4cada21d64d7319e29e98c1c711c4d8dada20093cadc26549e49b0d666b7fb,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,8,14,7,14,1,96,8.971,"{""kind"": ""distance"", ""scale"": 1.306827}",2.799346,ed4cada21d64d7319e29e98c1c711c4d8dada20093cadc26549e49b0d666b7fb,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,8,15,7,15,1,89,8.09,,,303c739a13b65219d174c198fb8c4a9a651d333125e140f7ee33c172660d624b,,masked_ta-015,0
+masked_ta-015,test,cam,8,15,7,15,0,220,18.188,"{""axis"": ""azimuth"", ""degrees"": -43.000197, ""kind"": ""orbit""}",,303c739a13b65219d174c198fb8c4a9a651d333125e140f7ee33c172660d624b,,masked_ta-015,0
+masked_ta-015,test,blur,8,15,7,15,0,220,20.706,,7.07979,303c739a13b65219d174c198fb8c4a9a651d333125e140f7ee33c172660d624b,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,8,15,7,15,1,94,10.048,"{""axis"": ""azimuth"", ""degrees"": -43.000197, ""kind"": ""orbit""}",7.07979,303c739a13b65219d174c198fb8c4a9a651d333125e140f7ee33c172660d624b,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,8,16,7,16,1,92,8.137,,,4b637926812a10fa01b6cb15e57d2842599c52eb4bf480b9d9fe782a4e0fe957,,masked_ta-015,0
+masked_ta-015,test,cam,8,16,7,16,1,96,8.366,"{""axis"": ""yaw"", ""degrees"": -4.406865, ""kind"": ""orientation""}",,4b637926812a10fa01b6cb15e57d2842599c52eb4bf480b9d9fe782a4e0fe957,,masked_ta-015,0
+masked_ta-015,test,blur,8,16,7,16,1,96,9.597,,6.629902,4b637926812a10fa01b6cb15e57d2842599c52eb4bf480b9d9fe782a4e0fe957,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,8,16,7,16,1,96,9.885,"{""axis"": ""yaw"", ""degrees"": -4.406865, ""kind"": ""orientation""}",6.629902,4b637926812a10fa01b6cb15e57d2842599c52eb4bf480b9d9fe782a4e0fe957,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,8,17,7,17,1,93,8.198,,,40c1d56837756646fba43d668a1bce4478091145496c80d4a5ec0382812ad3fa,,masked_ta-015,0
+masked_ta-015,test,cam,8,17,7,17,1,85,7.907,"{""axis"": ""yaw"", ""degrees"": -4.333552, ""kind"": ""orientation""}",,40c1d56837756646fba43d668a1bce4478091145496c80d4a5ec0382812ad3fa,,masked_ta-015,0
+masked_ta-015,test,blur,8,17,7,17,1,88,9.16,,6.497272,40c1d56837756646fba43d668a1bce4478091145496c80d4a5ec0382812ad3fa,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,8,17,7,17,1,107,11.251,"{""axis"": ""yaw"", ""degrees"": -4.333552, ""kind"": ""orientation""}",6.497272,40c1d56837756646fba43d668a1bce4478091145496c80d4a5ec0382812ad3fa,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,8,18,7,18,1,87,7.588,,,515632abada09e33d74d5a2374d745be3fea9e7ccc4b216420fa37a8117b2ace,,masked_ta-015,0
+masked_ta-015,test,cam,8,18,7,18,0,220,18.119,"{""axis"": ""elevation"", ""degrees"": 18.100135, ""kind"": ""orbit""}",,515632abada09e33d74d5a2374d745be3fea9e7ccc4b216420fa37a8117b2ace,,masked_ta-015,0
+masked_ta-015,test,blur,8,18,7,18,1,90,8.392,,2.745391,515632abada09e33d74d5a2374d745be3fea9e7ccc4b216420fa37a8117b2ace,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,8,18,7,18,1,90,8.833,"{""axis"": ""elevation"", ""degrees"": 18.100135, ""kind"": ""orbit""}",2.745391,515632abada09e33d74d5a2374d745be3fea9e7ccc4b216420fa37a8117b2ace,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,8,19,7,19,1,99,8.627,,,abd5003c3b8c6b58e8dce6977ef1664fb1df3bb59f74e495d3af1774cab60455,,masked_ta-015,0
+masked_ta-015,test,cam,8,19,7,19,1,99,8.831,"{""axis"": ""yaw"", ""degrees"": -2.838063, ""kind"": ""orientation""}",,abd5003c3b8c6b58e8dce6977ef1664fb1df3bb59f74e495d3af1774cab60455,,masked_ta-015,0
+masked_ta-015,test,blur,8,19,7,19,0,220,20.804,,9.708659,abd5003c3b8c6b58e8dce6977ef1664fb1df3bb59f74e495d3af1774cab60455,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,8,19,7,19,0,220,21.361,"{""axis"": ""yaw"", ""degrees"": -2.838063, ""kind"": ""orientation""}",9.708659,abd5003c3b8c6b58e8dce6977ef1664fb1df3bb59f74e495d3af1774cab60455,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,9,0,7,0,1,158,12.478,,,3ac2cc1d37b71fb8d187b21f763470365470229711411bc4483ce7b2392deff3,,masked_ta-015,0
+masked_ta-015,test,cam,9,0,7,0,1,120,10.499,"{""axis"": ""yaw"", ""degrees"": -3.672011, ""kind"": ""orientation""}",,3ac2cc1d37b71fb8d187b21f763470365470229711411bc4483ce7b2392deff3,,masked_ta-015,0
+masked_ta-015,test,blur,9,0,7,0,0,220,21.258,,7.523982,3ac2cc1d37b71fb8d187b21f763470365470229711411bc4483ce7b2392deff3,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,9,0,7,0,0,220,20.886,"{""axis"": ""yaw"", ""degrees"": -3.672011, ""kind"": ""orientation""}",7.523982,3ac2cc1d37b71fb8d187b21f763470365470229711411bc4483ce7b2392deff3,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,9,1,7,1,1,123,10.272,,,ceeacf25563071db4097b3e2ee13d29cb10e9595cacac2f1814222927fc82b91,,masked_ta-015,0
+masked_ta-015,test,cam,9,1,7,1,0,220,17.109,"{""axis"": ""elevation"", ""degrees"": -18.846781, ""kind"": ""orbit""}",,ceeacf25563071db4097b3e2ee13d29cb10e9595cacac2f1814222927fc82b91,,masked_ta-015,0
+masked_ta-015,test,blur,9,1,7,1,1,130,11.4,,1.764037,ceeacf25563071db4097b3e2ee13d29cb10e9595cacac2f1814222927fc82b91,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,9,1,7,1,0,220,17.937,"{""axis"": ""elevation"", ""degrees"": -18.846781, ""kind"": ""orbit""}",1.764037,ceeacf25563071db4097b3e2ee13d29cb10e9595cacac2f1814222927fc82b91,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,9,2,7,2,1,111,9.491,,,0521ebea9306118f5d12b31289b34be42ce4c7033d9d906e4e922987d8d0215c,,masked_ta-015,0
+masked_ta-015,test,cam,9,2,7,2,0,220,17.091,"{""axis"": ""yaw"", ""degrees"": -2.679674, ""kind"": ""orientation""}",,0521ebea9306118f5d12b31289b34be42ce4c7033d9d906e4e922987d8d0215c,,masked_ta-015,0
+masked_ta-015,test,blur,9,2,7,2,1,123,11.814,,5.324082,0521ebea9306118f5d12b31289b34be42ce4c7033d9d906e4e922987d8d0215c,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,9,2,7,2,0,220,19.357,"{""axis"": ""yaw"", ""degrees"": -2.679674, ""kind"": ""orientation""}",5.324082,0521ebea9306118f5d12b31289b34be42ce4c7033d9d906e4e922987d8d0215c,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,9,3,7,3,1,118,9.707,,,aa0fcbd52b1960826d57636a02267e78567e92f1d7651a8e2d3694ec17f34e82,,masked_ta-015,0
+masked_ta-015,test,cam,9,3,7,3,0,220,18.141,"{""axis"": ""pitch"", ""degrees"": -4.843002, ""kind"": ""orientation""}",,aa0fcbd52b1960826d57636a02267e78567e92f1d7651a8e2d3694ec17f34e82,,masked_ta-015,0
+masked_ta-015,test,blur,9,3,7,3,1,113,11.357,,6.808227,aa0fcbd52b1960826d57636a02267e78567e92f1d7651a8e2d3694ec17f34e82,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,9,3,7,3,0,220,20.305,"{""axis"": ""pitch"", ""degrees"": -4.843002, ""kind"": ""orientation""}",6.808227,aa0fcbd52b1960826d57636a02267e78567e92f1d7651a8e2d3694ec17f34e82,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,9,4,7,4,1,112,9.357,,,f7138d08a57980bcac5304d6627e6d5c30b64296e845b79715170592cc7043a5,,masked_ta-015,0
+masked_ta-015,test,cam,9,4,7,4,0,220,17.164,"{""axis"": ""elevation"", ""degrees"": -15.140536, ""kind"": ""orbit""}",,f7138d08a57980bcac5304d6627e6d5c30b64296e845b79715170592cc7043a5,,masked_ta-015,0
+masked_ta-015,test,blur,9,4,7,4,1,122,11.435,,3.306105,f7138d08a57980bcac5304d6627e6d5c30b64296e845b79715170592cc7043a5,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,9,4,7,4,0,220,18.671,"{""axis"": ""elevation"", ""degrees"": -15.140536, ""kind"": ""orbit""}",3.306105,f7138d08a57980bcac5304d6627e6d5c30b64296e845b79715170592cc7043a5,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,9,5,7,5,1,119,10.125,,,9aebc76cdc89ac38cb698bd05ee7c0d5d627b72242ad814b6291166e1edda5c5,,masked_ta-015,0
+masked_ta-015,test,cam,9,5,7,5,1,119,9.991,"{""axis"": ""roll"", ""degrees"": 4.308647, ""kind"": ""orientation""}",,9aebc76cdc89ac38cb698bd05ee7c0d5d627b72242ad814b6291166e1edda5c5,,masked_ta-015,0
+masked_ta-015,test,blur,9,5,7,5,1,119,10.417,,1.081334,9aebc76cdc89ac38cb698bd05ee7c0d5d627b72242ad814b6291166e1edda5c5,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,9,5,7,5,1,112,10.106,"{""axis"": ""roll"", ""degrees"": 4.308647, ""kind"": ""orientation""}",1.081334,9aebc76cdc89ac38cb698bd05ee7c0d5d627b72242ad814b6291166e1edda5c5,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,9,6,7,6,0,220,16.529,,,cae665f125dece5b0b1fcaba3f8fa07b7d0e71932ce1a1c185ed9c48e2c8e521,,masked_ta-015,0
+masked_ta-015,test,cam,9,6,7,6,0,220,17.216,"{""axis"": ""elevation"", ""degrees"": -30.017239, ""kind"": ""orbit""}",,cae665f125dece5b0b1fcaba3f8fa07b7d0e71932ce1a1c185ed9c48e2c8e521,,masked_ta-015,0
+masked_ta-015,test,blur,9,6,7,6,0,220,19.997,,7.435835,cae665f125dece5b0b1fcaba3f8fa07b7d0e71932ce1a1c185ed9c48e2c8e521,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,9,6,7,6,0,220,20.563,"{""axis"": ""elevation"", ""degrees"": -30.017239, ""kind"": ""orbit""}",7.435835,cae665f125dece5b0b1fcaba3f8fa07b7d0e71932ce1a1c185ed9c48e2c8e521,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,9,7,7,7,1,122,10.243,,,04719162b138690b88a9000c068ea933fc7963cfc1bcaeeb6301c8b31c9036b4,,masked_ta-015,0
+masked_ta-015,test,cam,9,7,7,7,0,220,17.07,"{""kind"": ""distance"", ""scale"": 1.530409}",,04719162b138690b88a9000c068ea933fc7963cfc1bcaeeb6301c8b31c9036b4,,masked_ta-015,0
+masked_ta-015,test,blur,9,7,7,7,1,120,10.361,,1.247154,04719162b138690b88a9000c068ea933fc7963cfc1bcaeeb6301c8b31c9036b4,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,9,7,7,7,0,220,17.848,"{""kind"": ""distance"", ""scale"": 1.530409}",1.247154,04719162b138690b88a9000c068ea933fc7963cfc1bcaeeb6301c8b31c9036b4,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,9,8,7,8,1,127,10.347,,,4486eab13a4d8df0f58a0a20d363aa30c4bf484beaef86709f7255cf457e56cb,,masked_ta-015,0
+masked_ta-015,test,cam,9,8,7,8,1,122,10.286,"{""axis"": ""pitch"", ""degrees"": 2.032885, ""kind"": ""orientation""}",,4486eab13a4d8df0f58a0a20d363aa30c4bf484beaef86709f7255cf457e56cb,,masked_ta-015,0
+masked_ta-015,test,blur,9,8,7,8,0,220,18.792,,5.116808,4486eab13a4d8df0f58a0a20d363aa30c4bf484beaef86709f7255cf457e56cb,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,9,8,7,8,0,220,18.992,"{""axis"": ""pitch"", ""degrees"": 2.032885, ""kind"": ""orientation""}",5.116808,4486eab13a4d8df0f58a0a20d363aa30c4bf484beaef86709f7255cf457e56cb,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,9,9,7,9,1,123,10.158,,,2e34f9cde05f02fd21d88e8414f63f82ca36899adf73274dc10338f41b80987e,,masked_ta-015,0
+masked_ta-015,test,cam,9,9,7,9,0,220,17.032,"{""axis"": ""azimuth"", ""degrees"": 32.48476, ""kind"": ""orbit""}",,2e34f9cde05f02fd21d88e8414f63f82ca36899adf73274dc10338f41b80987e,,masked_ta-015,0
+masked_ta-015,test,blur,9,9,7,9,1,125,11.156,,3.570319,2e34f9cde05f02fd21d88e8414f63f82ca36899adf73274dc10338f41b80987e,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,9,9,7,9,0,220,18.48,"{""axis"": ""azimuth"", ""degrees"": 32.48476, ""kind"": ""orbit""}",3.570319,2e34f9cde05f02fd21d88e8414f63f82ca36899adf73274dc10338f41b80987e,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,9,10,7,10,1,122,10.154,,,8e8581ad45aeedb8d74c4e29c85d5460a6664bcde34615dc7eb579e35a26603d,,masked_ta-015,0
+masked_ta-015,test,cam,9,10,7,10,1,111,9.653,"{""axis"": ""yaw"", ""degrees"": 2.842414, ""kind"": ""orientation""}",,8e8581ad45aeedb8d74c4e29c85d5460a6664bcde34615dc7eb579e35a26603d,,masked_ta-015,0
+masked_ta-015,test,blur,9,10,7,10,1,110,10.922,,6.279946,8e8581ad45aeedb8d74c4e29c85d5460a6664bcde34615dc7eb579e35a26603d,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,9,10,7,10,1,110,11.3,"{""axis"": ""yaw"", ""degrees"": 2.842414, ""kind"": ""orientation""}",6.279946,8e8581ad45aeedb8d74c4e29c85d5460a6664bcde34615dc7eb579e35a26603d,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,9,11,7,11,1,121,10.143,,,b47c3c5c71db6a719bdd33e4995ecbfe5eee04653ceda74fa102dd8a1003b1c8,,masked_ta-015,0
+masked_ta-015,test,cam,9,11,7,11,1,125,10.701,"{""axis"": ""roll"", ""degrees"": -6.497623, ""kind"": ""orientation""}",,b47c3c5c71db6a719bdd33e4995ecbfe5eee04653ceda74fa102dd8a1003b1c8,,masked_ta-015,0
+masked_ta-015,test,blur,9,11,7,11,1,124,12.525,,8.108991,b47c3c5c71db6a719bdd33e4995ecbfe5eee04653ceda74fa102dd8a1003b1c8,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,9,11,7,11,1,117,12.204,"{""axis"": ""roll"", ""degrees"": -6.497623, ""kind"": ""orientation""}",8.108991,b47c3c5c71db6a719bdd33e4995ecbfe5eee04653ceda74fa102dd8a1003b1c8,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,9,12,7,12,1,112,9.587,,,0e94f3b8c90f0edbcc961278672f25922cd200cf7654b50463f75609fae98471,,masked_ta-015,0
+masked_ta-015,test,cam,9,12,7,12,0,220,17.165,"{""axis"": ""roll"", ""degrees"": -9.927119, ""kind"": ""orientation""}",,0e94f3b8c90f0edbcc961278672f25922cd200cf7654b50463f75609fae98471,,masked_ta-015,0
+masked_ta-015,test,blur,9,12,7,12,1,126,12.972,,8.2957,0e94f3b8c90f0edbcc961278672f25922cd200cf7654b50463f75609fae98471,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,9,12,7,12,0,220,21.66,"{""axis"": ""roll"", ""degrees"": -9.927119, ""kind"": ""orientation""}",8.2957,0e94f3b8c90f0edbcc961278672f25922cd200cf7654b50463f75609fae98471,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,9,13,7,13,1,120,9.895,,,b4ac0fad8e8e50c3b4241bd161a130402df1173949f744e5fd09eeb47ae2a392,,masked_ta-015,0
+masked_ta-015,test,cam,9,13,7,13,0,220,18.13,"{""axis"": ""elevation"", ""degrees"": 17.764384, ""kind"": ""orbit""}",,b4ac0fad8e8e50c3b4241bd161a130402df1173949f744e5fd09eeb47ae2a392,,masked_ta-015,0
+masked_ta-015,test,blur,9,13,7,13,1,111,11.669,,9.6585,b4ac0fad8e8e50c3b4241bd161a130402df1173949f744e5fd09eeb47ae2a392,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,9,13,7,13,0,220,21.915,"{""axis"": ""elevation"", ""degrees"": 17.764384, ""kind"": ""orbit""}",9.6585,b4ac0fad8e8e50c3b4241bd161a130402df1173949f744e5fd09eeb47ae2a392,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,9,14,7,14,1,120,9.786,,,6a5cbf242cbfe5320a36a4ebc824d3f465e78454b6ffb3d32cf5fa7c2a93d419,,masked_ta-015,0
+masked_ta-015,test,cam,9,14,7,14,1,127,10.728,"{""axis"": ""roll"", ""degrees"": 5.507805, ""kind"": ""orientation""}",,6a5cbf242cbfe5320a36a4ebc824d3f465e78454b6ffb3d32cf5fa7c2a93d419,,masked_ta-015,0
+masked_ta-015,test,blur,9,14,7,14,1,122,10.663,,1.685792,6a5cbf242cbfe5320a36a4ebc824d3f465e78454b6ffb3d32cf5fa7c2a93d419,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,9,14,7,14,1,120,10.788,"{""axis"": ""roll"", ""degrees"": 5.507805, ""kind"": ""orientation""}",1.685792,6a5cbf242cbfe5320a36a4ebc824d3f465e78454b6ffb3d32cf5fa7c2a93d419,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,9,15,7,15,1,120,10.035,,,acb67f94a95903608db18fa7b590df56cd52e4c9a68943a0fde5f1fa0ce2f890,,masked_ta-015,0
+masked_ta-015,test,cam,9,15,7,15,0,220,17.112,"{""axis"": ""azimuth"", ""degrees"": 37.389459, ""kind"": ""orbit""}",,acb67f94a95903608db18fa7b590df56cd52e4c9a68943a0fde5f1fa0ce2f890,,masked_ta-015,0
+masked_ta-015,test,blur,9,15,7,15,1,119,11.07,,4.489019,acb67f94a95903608db18fa7b590df56cd52e4c9a68943a0fde5f1fa0ce2f890,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,9,15,7,15,0,220,18.907,"{""axis"": ""azimuth"", ""degrees"": 37.389459, ""kind"": ""orbit""}",4.489019,acb67f94a95903608db18fa7b590df56cd52e4c9a68943a0fde5f1fa0ce2f890,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,9,16,7,16,0,220,17.118,,,645b9140aecb15fb571f36099e9adf7445a8685840ea26354073cc0efdfdbbd3,,masked_ta-015,0
+masked_ta-015,test,cam,9,16,7,16,1,124,10.937,"{""axis"": ""roll"", ""degrees"": -5.425865, ""kind"": ""orientation""}",,645b9140aecb15fb571f36099e9adf7445a8685840ea26354073cc0efdfdbbd3,,masked_ta-015,0
+masked_ta-015,test,blur,9,16,7,16,1,114,10.284,,1.347548,645b9140aecb15fb571f36099e9adf7445a8685840ea26354073cc0efdfdbbd3,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,9,16,7,16,1,194,17.067,"{""axis"": ""roll"", ""degrees"": -5.425865, ""kind"": ""orientation""}",1.347548,645b9140aecb15fb571f36099e9adf7445a8685840ea26354073cc0efdfdbbd3,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,9,17,7,17,1,119,10.059,,,703b6dd46d15f051e10fc3d07383f147b8db99de48404f6030ee34d251828039,,masked_ta-015,0
+masked_ta-015,test,cam,9,17,7,17,1,162,13.652,"{""axis"": ""roll"", ""degrees"": -8.269921, ""kind"": ""orientation""}",,703b6dd46d15f051e10fc3d07383f147b8db99de48404f6030ee34d251828039,,masked_ta-015,0
+masked_ta-015,test,blur,9,17,7,17,1,128,13.4,,9.605272,703b6dd46d15f051e10fc3d07383f147b8db99de48404f6030ee34d251828039,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,9,17,7,17,1,144,14.899,"{""axis"": ""roll"", ""degrees"": -8.269921, ""kind"": ""orientation""}",9.605272,703b6dd46d15f051e10fc3d07383f147b8db99de48404f6030ee34d251828039,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,9,18,7,18,1,121,10.21,,,a807b15b6ceec4f2f00eca373610cd7bc5f9b1704da23c3e53124629b02963a7,,masked_ta-015,0
+masked_ta-015,test,cam,9,18,7,18,1,110,9.603,"{""axis"": ""roll"", ""degrees"": 7.611021, ""kind"": ""orientation""}",,a807b15b6ceec4f2f00eca373610cd7bc5f9b1704da23c3e53124629b02963a7,,masked_ta-015,0
+masked_ta-015,test,blur,9,18,7,18,1,118,12.626,,9.960303,a807b15b6ceec4f2f00eca373610cd7bc5f9b1704da23c3e53124629b02963a7,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,9,18,7,18,1,114,12.553,"{""axis"": ""roll"", ""degrees"": 7.611021, ""kind"": ""orientation""}",9.960303,a807b15b6ceec4f2f00eca373610cd7bc5f9b1704da23c3e53124629b02963a7,"[""image""]",masked_ta-015,0
+masked_ta-015,test,clean,9,19,7,19,1,130,10.638,,,07fa77ffcd7f5bc6310976cc86ae9cd0a0daaac726c4b5bcf61981a564e0810a,,masked_ta-015,0
+masked_ta-015,test,cam,9,19,7,19,0,220,16.989,"{""axis"": ""azimuth"", ""degrees"": -17.749483, ""kind"": ""orbit""}",,07fa77ffcd7f5bc6310976cc86ae9cd0a0daaac726c4b5bcf61981a564e0810a,,masked_ta-015,0
+masked_ta-015,test,blur,9,19,7,19,1,118,11.578,,6.669386,07fa77ffcd7f5bc6310976cc86ae9cd0a0daaac726c4b5bcf61981a564e0810a,"[""image""]",masked_ta-015,0
+masked_ta-015,test,cam+blur,9,19,7,19,1,131,13.15,"{""axis"": ""azimuth"", ""degrees"": -17.749483, ""kind"": ""orbit""}",6.669386,07fa77ffcd7f5bc6310976cc86ae9cd0a0daaac726c4b5bcf61981a564e0810a,"[""image""]",masked_ta-015,0

@@ -1,0 +1,18 @@
+{
+  "aliased": 0,
+  "blur_sigma": "",
+  "blur_views": "",
+  "camera": "{\"axis\": \"elevation\", \"degrees\": 18.16635, \"kind\": \"orbit\"}",
+  "condition": "cam",
+  "initial_state_id": 11,
+  "initial_state_sha256": "3a5b03bf31d462db596fb14217085f7210dcbd5f596fd7f1de01bc0c70aad11e",
+  "model": "masked_ta-015",
+  "physical_model": "masked_ta-015",
+  "seconds": 7.827,
+  "seed": 7,
+  "split": "test",
+  "steps": 85,
+  "success": 1,
+  "task_id": 8,
+  "trial_id": 11
+}

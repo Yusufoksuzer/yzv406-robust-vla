@@ -1,0 +1,5 @@
+model,split,condition,successes,n,sr,physical_model,aliased
+masked_ta-015,test,blur,169,200,0.845,masked_ta-015,0
+masked_ta-015,test,cam,145,200,0.725,masked_ta-015,0
+masked_ta-015,test,cam+blur,125,200,0.625,masked_ta-015,0
+masked_ta-015,test,clean,191,200,0.955,masked_ta-015,0
